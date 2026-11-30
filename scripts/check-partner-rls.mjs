@@ -12,6 +12,14 @@ const rls = readFileSync(
   join(root, "supabase/migrations/20261119_partner_rls.sql"),
   "utf8",
 );
+const familyRls = readFileSync(
+  join(root, "supabase/migrations/20261130_partner_link_events_anon_insert.sql"),
+  "utf8",
+);
+const familySeed = readFileSync(
+  join(root, "supabase/migrations/20261130_partner_family_codes_seed.sql"),
+  "utf8",
+);
 const seed = readFileSync(
   join(root, "supabase/migrations/20261119_partner_house_codes_seed.sql"),
   "utf8",
@@ -66,5 +74,24 @@ for (const code of ["PRM-P8Y7R2EP", "VEN-Y0FDJB9F", "STU-W1HK44BA"]) {
   assert.match(seed, new RegExp(code));
 }
 assert.match(checkSql, /pg_policies/);
+
+assert.match(familyRls, /policy partner_link_events_anon_insert/);
+assert.match(familyRls, /to anon/);
+assert.match(familyRls, /for insert/);
+assert.match(familyRls, /revoke select on table public\.partner_link_events from anon/);
+assert.doesNotMatch(
+  familyRls,
+  /grant select on table public\.partner_link_events to anon/,
+);
+for (const code of [
+  "NIN-FAMILY",
+  "ASU-FAMILY",
+  "AGSA-FAMILY",
+  "AFROBEAT-FAMILY",
+  "SUYA-FAMILY",
+  "CULTURE-FAMILY",
+]) {
+  assert.match(familySeed, new RegExp(code));
+}
 
 console.log("\ncheck-partner-rls.mjs: ok");

@@ -1,6 +1,7 @@
 import { Search, Sparkles } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import DirectoryShell from "../directory/DirectoryShell";
+import PartnerWelcomeBanner from "../directory/PartnerWelcomeBanner";
 import {
   BOROUGH_CHIPS,
   DIRECTORY_TABS,
@@ -176,6 +177,7 @@ export default function NycDirectoryPage() {
 
   return (
     <DirectoryShell active="nyc">
+      <PartnerWelcomeBanner />
       <section className="dir-hero">
         <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/30 bg-[#1C132B]/70 px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#D6B26A]">
           <Sparkles className="h-3.5 w-3.5" aria-hidden />

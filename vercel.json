@@ -1,7 +1,19 @@
 {
   "redirects": [
     { "source": "/contact", "destination": "/support", "permanent": true },
-    { "source": "/contact/:path*", "destination": "/support", "permanent": true }
+    { "source": "/contact/:path*", "destination": "/support", "permanent": true },
+    { "source": "/nin", "destination": "/nyc?ref=NIN-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=nin", "statusCode": 302 },
+    { "source": "/NIN", "destination": "/nyc?ref=NIN-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=nin", "statusCode": 302 },
+    { "source": "/nyu-asu", "destination": "/nyc?ref=ASU-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=nyu-asu", "statusCode": 302 },
+    { "source": "/NYU-ASU", "destination": "/nyc?ref=ASU-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=nyu-asu", "statusCode": 302 },
+    { "source": "/agsa", "destination": "/nyc?ref=AGSA-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=agsa", "statusCode": 302 },
+    { "source": "/AGSA", "destination": "/nyc?ref=AGSA-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=agsa", "statusCode": 302 },
+    { "source": "/afrobeat-nights", "destination": "/nyc?ref=AFROBEAT-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=afrobeat-nights", "statusCode": 302 },
+    { "source": "/AFROBEAT-NIGHTS", "destination": "/nyc?ref=AFROBEAT-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=afrobeat-nights", "statusCode": 302 },
+    { "source": "/brooklyn-suya", "destination": "/nyc?ref=SUYA-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=brooklyn-suya", "statusCode": 302 },
+    { "source": "/BROOKLYN-SUYA", "destination": "/nyc?ref=SUYA-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=brooklyn-suya", "statusCode": 302 },
+    { "source": "/dept-of-culture", "destination": "/nyc?ref=CULTURE-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=dept-of-culture", "statusCode": 302 },
+    { "source": "/DEPT-OF-CULTURE", "destination": "/nyc?ref=CULTURE-FAMILY&utm_source=partner&utm_medium=link&utm_campaign=dept-of-culture", "statusCode": 302 }
   ],
   "rewrites": [
     { "source": "/api/:path*", "destination": "/api/:path*" },

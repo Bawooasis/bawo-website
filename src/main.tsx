@@ -16,6 +16,9 @@ import {
   PartnerLinkPreviewPage,
 } from './pages/UiPreviewPages.tsx';
 import './index.css';
+import { capturePartnerLanding } from './directory/partnerAttribution';
+
+capturePartnerLanding();
 
 const path = window.location.pathname.replace(/\/+$/, '') || '/';
 const hostname = window.location.hostname.toLowerCase();

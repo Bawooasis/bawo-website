@@ -15,11 +15,16 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return res.status(500).json({ error: "Server configuration error" });
   }
 
-  const { email, name } = req.body ?? {};
+  const { email, name, ref } = req.body ?? {};
 
   if (!email || typeof email !== "string") {
     return res.status(400).json({ error: "Email is required" });
   }
+
+  const partnerRef =
+    typeof ref === "string" && /^[A-Z0-9-]{3,40}$/.test(ref.trim().toUpperCase())
+      ? ref.trim().toUpperCase()
+      : "";
 
   const subscriberHash = createHash("md5")
     .update(email.toLowerCase())
@@ -29,24 +34,37 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (name && typeof name === "string") {
     mergeFields.FNAME = name;
   }
+  if (partnerRef) {
+    mergeFields.PARTNER = partnerRef;
+  }
 
+  const authHeader = `Basic ${Buffer.from(`anystring:${apiKey}`).toString("base64")}`;
   const url = `https://${server}.api.mailchimp.com/3.0/lists/${audienceId}/members/${subscriberHash}`;
 
-  try {
-    const response = await fetch(url, {
+  const upsert = (fields: Record<string, string>) =>
+    fetch(url, {
       method: "PUT",
       headers: {
-        Authorization: `Basic ${Buffer.from(`anystring:${apiKey}`).toString("base64")}`,
+        Authorization: authHeader,
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
         email_address: email,
         status_if_new: "subscribed",
-        merge_fields: mergeFields,
+        merge_fields: fields,
       }),
     });
 
-    const data = (await response.json()) as { id?: string; message?: string; title?: string; status?: number | string };
+  try {
+    let response = await upsert(mergeFields);
+    let data = (await response.json()) as MailchimpBody;
+
+    if (!response.ok && partnerRef && isMissingPartnerMergeField(data)) {
+      const withoutPartner = { ...mergeFields };
+      delete withoutPartner.PARTNER;
+      response = await upsert(withoutPartner);
+      data = (await response.json()) as MailchimpBody;
+    }
 
     if (!response.ok) {
       console.error("Mailchimp API error:", data);
@@ -57,9 +75,42 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       return res.status(response.status).json({ error: message });
     }
 
+    if (partnerRef) {
+      const tagResponse = await fetch(`${url}/tags`, {
+        method: "POST",
+        headers: {
+          Authorization: authHeader,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          tags: [{ name: `partner:${partnerRef}`, status: "active" }],
+        }),
+      });
+      if (!tagResponse.ok) {
+        console.error("Mailchimp partner tag failed:", tagResponse.status);
+      }
+    }
+
     return res.status(200).json({ success: true, status: data.status });
   } catch (err) {
     console.error("Mailchimp request failed:", err);
     return res.status(500).json({ error: "Internal server error" });
   }
+}
+
+type MailchimpBody = {
+  id?: string;
+  message?: string;
+  title?: string;
+  detail?: string;
+  status?: number | string;
+  errors?: Array<{ field?: string }>;
+};
+
+function isMissingPartnerMergeField(data: MailchimpBody): boolean {
+  if (data.errors?.some((error) => error.field?.toUpperCase() === "PARTNER")) {
+    return true;
+  }
+  const detail = `${data.title || ""} ${data.detail || ""}`.toLowerCase();
+  return detail.includes("merge field");
 }

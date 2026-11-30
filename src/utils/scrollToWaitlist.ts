@@ -1,5 +1,8 @@
+import { trackJoinClickFromCta } from "../directory/partnerAttribution";
+
 /** Scroll to the on-site Join BawoSocial email signup. */
 export function scrollToWaitlist(): void {
+  trackJoinClickFromCta();
   const target =
     document.getElementById("join") ||
     document.getElementById("early-access") ||

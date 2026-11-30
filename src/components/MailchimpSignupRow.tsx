@@ -1,4 +1,9 @@
 import { useState } from "react";
+import {
+  storedPartnerRef,
+  trackJoinClick,
+  trackWaitlistSignup,
+} from "../directory/partnerAttribution";
 
 type MailchimpSignupRowProps = {
   className?: string;
@@ -35,12 +40,14 @@ export default function MailchimpSignupRow({
 
     setStatus("loading");
     setMessage("");
+    trackJoinClick();
 
     try {
+      const ref = storedPartnerRef();
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify(ref ? { email, ref } : { email }),
       });
 
       const data = await res.json();
@@ -54,6 +61,7 @@ export default function MailchimpSignupRow({
       setStatus("success");
       setMessage("You're on the list! Check your inbox.");
       setEmail("");
+      trackWaitlistSignup();
     } catch {
       setStatus("error");
       setMessage("Network error. Please try again.");
