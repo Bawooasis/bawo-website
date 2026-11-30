@@ -6,6 +6,7 @@ import {
   partnerQrSvg,
   partnerRefUrl,
 } from "../directory/qr";
+import PartnerEventStats from "./PartnerEventStats";
 import { EmptyState } from "./PortalUi";
 
 /**
@@ -14,7 +15,7 @@ import { EmptyState } from "./PortalUi";
  * BawoSocial house promoter code from src/directory/partnerCodes.ts.
  */
 export default function PartnerLinkPanel() {
-  const [tablesReady] = useState(false);
+  const [tablesReady] = useState(true);
   const house = houseCodeFor("promoter");
   const sampleLink = useMemo(
     () => partnerRefUrl(house.code, house.partnerType),
@@ -139,5 +140,65 @@ export default function PartnerLinkPanel() {
     );
   }
 
-  return null;
+  return (
+    <div className="portal-stack">
+      <section className="portal-panel">
+        <div className="portal-panel-heading">
+          <div>
+            <span className="portal-kicker">Partner link</span>
+            <h2>Family partner results</h2>
+          </div>
+          <Link2 aria-hidden />
+        </div>
+        <PartnerEventStats />
+      </section>
+
+      <section className="portal-panel">
+        <div className="portal-panel-heading">
+          <div>
+            <span className="portal-kicker">Preview</span>
+            <h2>Partner QR · {house.code}</h2>
+          </div>
+        </div>
+        <p className="portal-muted" style={{ marginBottom: "1rem" }}>
+          {sampleLink}
+        </p>
+        <div
+          style={{
+            display: "flex",
+            gap: "1rem",
+            flexWrap: "wrap",
+            alignItems: "center",
+          }}
+        >
+          {pngUrl ? (
+            <img
+              src={pngUrl}
+              alt={`QR code for ${sampleLink}`}
+              width={200}
+              height={200}
+              style={{
+                borderRadius: 0,
+                background: "#fff",
+                padding: 12,
+                imageRendering: "pixelated",
+              }}
+            />
+          ) : null}
+          <div style={{ display: "grid", gap: "0.5rem" }}>
+            <button type="button" className="portal-btn" onClick={downloadPng}>
+              <Download aria-hidden /> Download PNG
+            </button>
+            <button
+              type="button"
+              className="portal-btn portal-btn-ghost"
+              onClick={downloadSvg}
+            >
+              <Download aria-hidden /> Download SVG
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
 }

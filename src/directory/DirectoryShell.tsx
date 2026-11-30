@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import SiteLogo from "../components/SiteLogo";
+import { trackJoinClickFromCta } from "./partnerAttribution";
 import { scrollToWaitlist } from "../utils/scrollToWaitlist";
 import "./directory.css";
 
@@ -23,6 +24,7 @@ export default function DirectoryShell({
   joinOnPage = false,
 }: DirectoryShellProps) {
   const onJoin = () => {
+    trackJoinClickFromCta();
     if (joinOnPage) {
       const el =
         document.getElementById("join") ||
