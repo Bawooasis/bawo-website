@@ -1174,16 +1174,16 @@ a.bawo-cta-quiet:active {
   }
 }
 
-/* Glassmorphism — recipes.glassCard / surface.glass */
+/* Solid obsidian panel — 2026 surface, no frost */
 .glass-card {
-  background: rgba(42, 20, 56, 0.32);
-  border: 1px solid rgba(58, 29, 72, 0.48);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: #100c14;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   box-shadow:
-    0 8px 32px rgba(14, 10, 20, 0.35),
-    inset 0 1px 0 rgba(255, 140, 66, 0.08);
-  border-radius: var(--bawo-glass-card-radius, 1rem);
+    0 18px 40px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(184, 115, 51, 0.5);
+  border-radius: 1.25rem;
 }
 
 /* Primary CTA — native `recipes.liquidGlassCTA` / pressed / disabled / text */

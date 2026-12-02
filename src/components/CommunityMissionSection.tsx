@@ -24,13 +24,16 @@ export default function CommunityMissionSection() {
         </p>
       </div>
 
-      <ul className="mx-auto mt-10 md:mt-12 grid max-w-5xl gap-10 md:gap-12 sm:grid-cols-3">
+      <ul className="mx-auto mt-10 md:mt-12 grid max-w-5xl gap-4 sm:grid-cols-3">
         {pillars.map(({ title: pillarTitle, description }) => (
-          <li key={pillarTitle} className="feature-card space-y-2 text-center sm:text-left">
+          <li
+            key={pillarTitle}
+            className="feature-card glass-card space-y-2 px-5 py-6 sm:px-6 sm:py-7 text-center sm:text-left"
+          >
             <h3 className="font-display text-lg md:text-xl font-bold text-white">
               {pillarTitle}
             </h3>
-            <p className="text-sm text-white/65 font-museo-medium leading-relaxed">
+            <p className="text-sm text-white/72 font-museo-medium leading-relaxed">
               {description}
             </p>
           </li>
