@@ -38,7 +38,7 @@ export type LegalSection = {
 
 export const PRIVACY_PAGE = {
   title: "Privacy Policy",
-  updated: "November 2026",
+  updated: "December 2026",
   intro:
     "This Privacy Policy explains how BawoSocial Inc. (“BawoSocial”, “we”, “us”) collects, uses, stores, and shares information when you use joinbawo.com and the BawoSocial iOS app. BawoSocial is operated from the United States, with a New York focus for our NYC community launch.",
   sections: [
@@ -52,16 +52,28 @@ export const PRIVACY_PAGE = {
     {
       heading: "Information we collect",
       paragraphs: [
-        "Depending on how you use BawoSocial, we may collect the following categories of information.",
+        "Depending on how you use BawoSocial, we may collect the following categories of information. This information is linked to your account. We do not use it for tracking or advertising.",
+        "Payment card details are handled by Stripe and are not collected by BawoSocial. We do not collect physical address or gameplay content.",
       ],
       bullets: [
-        "Account details such as email address, phone number, and name",
-        "Profile information such as a profile photo and public profile fields you choose to share",
-        "Location information while the app is in use, when you allow location access, so we can show nearby places and local context",
-        "Content you create or send, including posts, messages, comments, circle activity, and similar community content",
-        "Saved places, favorites, and similar preferences you store in the app",
-        "Support requests and emails you send to BawoSocial",
-        "Device, usage, diagnostics, analytics, and crash data, including data collected through tools such as Sentry and PostHog when those tools are enabled in the app or site",
+        "Name",
+        "Email address",
+        "Phone number",
+        "Precise location, while the app is in use and when you allow location access, so we can show nearby places and events",
+        "Coarse location, while the app is in use and when you allow location access",
+        "Contacts, for friend matching: phone numbers from your address book are hashed on your device before they are sent",
+        "Photos or videos you upload, such as profile photos, posts, flyers, and short video",
+        "Audio data, such as voice notes and Go Live",
+        "Emails or text messages, including in-app chat and direct messages",
+        "Other user content you create or send, including posts, comments, Circle activity, and reports",
+        "User ID",
+        "Device ID, including push notification tokens and identifiers used by crash tools such as Sentry",
+        "Purchase history for event tickets processed through Stripe",
+        "Product interaction",
+        "Crash data",
+        "Performance data",
+        "Sensitive information: religion or faith details, which are optional, private by default, and can be skipped during onboarding",
+        "Other data: date of birth, used to confirm you are 18 or older",
       ],
     },
     {
@@ -74,7 +86,7 @@ export const PRIVACY_PAGE = {
     {
       heading: "Processors and service providers",
       paragraphs: [
-        "We use trusted processors to run BawoSocial. Supabase provides authentication, database, and related backend processing for account and app data. Analytics and crash reporting providers such as Sentry and PostHog may process diagnostics and usage data when enabled. These providers act on our instructions and only as needed to provide their services.",
+        "We use trusted processors to run BawoSocial. Supabase provides authentication, database, and related backend processing for account and app data. Analytics and crash reporting providers such as Sentry and PostHog may process diagnostics and usage data when enabled. These providers act on our instructions and only as needed to provide their services. Stripe processes event-ticket payments. Payment card details are entered in Stripe and are not collected by BawoSocial.",
       ],
     },
     {
