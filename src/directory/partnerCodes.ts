@@ -50,3 +50,88 @@ export function houseCodeFor(type: PartnerApplicantType): HousePartnerCode {
 }
 
 export const ALL_HOUSE_PARTNER_CODES = Object.values(HOUSE_PARTNER_CODES);
+
+/**
+ * Vanity-link partners. Ids match supabase/migrations/20261130_partner_family_codes_seed.sql.
+ * House kit codes above stay as they are.
+ */
+export type FamilyPartner = {
+  id: string;
+  slug: string;
+  code: string;
+  displayName: string;
+  partnerType: PartnerApplicantType;
+};
+
+export const FAMILY_PARTNERS: readonly FamilyPartner[] = [
+  {
+    id: "d7a65930-35a5-4a19-a7ad-498d74164970",
+    slug: "nin",
+    code: "NIN-FAMILY",
+    displayName: "NIN",
+    partnerType: "promoter",
+  },
+  {
+    id: "53e3e80a-15a6-4aca-af01-257f3a4c87f8",
+    slug: "nyu-asu",
+    code: "ASU-FAMILY",
+    displayName: "NYU ASU",
+    partnerType: "student_society",
+  },
+  {
+    id: "39447690-fd88-4be9-a952-b369daf04c81",
+    slug: "agsa",
+    code: "AGSA-FAMILY",
+    displayName: "NYU AGSA",
+    partnerType: "student_society",
+  },
+  {
+    id: "281796cd-7caa-4374-af60-55a3a35d1cbe",
+    slug: "afrobeat-nights",
+    code: "AFROBEAT-FAMILY",
+    displayName: "Afrobeat Nights NYC",
+    partnerType: "promoter",
+  },
+  {
+    id: "6a7005ec-ff49-440f-a945-e56ce94794a0",
+    slug: "brooklyn-suya",
+    code: "SUYA-FAMILY",
+    displayName: "Brooklyn Suya",
+    partnerType: "venue",
+  },
+  {
+    id: "ae493227-c650-44e7-a9ba-dae54584ea83",
+    slug: "dept-of-culture",
+    code: "CULTURE-FAMILY",
+    displayName: "Dept of Culture",
+    partnerType: "promoter",
+  },
+];
+
+export function familyPartnerByCode(
+  code: string | null | undefined,
+): FamilyPartner | undefined {
+  if (!code) return undefined;
+  const normalized = code.trim().toUpperCase();
+  return FAMILY_PARTNERS.find((partner) => partner.code === normalized);
+}
+
+export function familyPartnerBySlug(
+  slug: string | null | undefined,
+): FamilyPartner | undefined {
+  if (!slug) return undefined;
+  return FAMILY_PARTNERS.find(
+    (partner) => partner.slug === slug.trim().toLowerCase(),
+  );
+}
+
+/** Landing path after a vanity redirect. Query order is intentional. */
+export function familyVanityDestination(partner: FamilyPartner): string {
+  const params = new URLSearchParams({
+    ref: partner.code,
+    utm_source: "partner",
+    utm_medium: "link",
+    utm_campaign: partner.slug,
+  });
+  return `/nyc?${params.toString()}`;
+}

@@ -1,6 +1,7 @@
 import { Activity, Building2, CalendarDays, Target, Users } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { loadGrowthSnapshot } from "../directory/data";
+import PartnerEventStats from "./PartnerEventStats";
 import { MetricCard } from "./PortalUi";
 
 type GrowthPanelProps = {
@@ -67,6 +68,7 @@ export default function GrowthPanel({
     return daysSince(oldest?.created_at) ?? 0;
   }, [recent]);
 
+  const tablesReady = true;
   const activeTarget =
     SUPPLY_TARGETS.find((t) => launchDay <= t.day) || SUPPLY_TARGETS[2];
 
@@ -174,19 +176,21 @@ export default function GrowthPanel({
         )}
       </section>
 
-      <section className="portal-panel portal-callout">
-        <div>
-          <span className="portal-kicker">Attribution</span>
-          <h2>Sign-ups by source</h2>
-          <p>Tracking starts soon — partner ref / UTM columns are not live yet.</p>
+      <section className="portal-panel">
+        <div className="portal-panel-heading">
+          <div>
+            <span className="portal-kicker">Attribution</span>
+            <h2>Partner links</h2>
+          </div>
         </div>
+        {tablesReady ? <PartnerEventStats /> : null}
       </section>
 
       <section className="portal-panel portal-callout">
         <div>
           <span className="portal-kicker">Activation</span>
           <h2>7-day activation</h2>
-          <p>Tracking starts soon — needs first meaningful action timestamps.</p>
+          <p>Needs app build.</p>
         </div>
       </section>
 
@@ -194,7 +198,7 @@ export default function GrowthPanel({
         <div>
           <span className="portal-kicker">Retention</span>
           <h2>4-week retention</h2>
-          <p>Tracking starts soon — cohort retention columns are not provisioned yet.</p>
+          <p>Needs app build.</p>
         </div>
       </section>
     </div>

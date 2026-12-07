@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import DirectoryShell from "../directory/DirectoryShell";
 import { loadEventBySlug } from "../directory/data";
 import type { EventRecord } from "../directory/types";
+import { hasSharedByPartner } from "../directory/partnerAttribution";
 import { scrollToWaitlist } from "../utils/scrollToWaitlist";
 
 type EventPageProps = {
@@ -31,10 +32,10 @@ export default function EventPage({ slug }: EventPageProps) {
   const [event, setEvent] = useState<EventRecord | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const sharedByPartner = useMemo(() => {
-    const params = new URLSearchParams(window.location.search);
-    return Boolean(params.get("ref"));
-  }, []);
+  const sharedByPartner = useMemo(
+    () => hasSharedByPartner(window.location.search),
+    [],
+  );
 
   useEffect(() => {
     let cancelled = false;
