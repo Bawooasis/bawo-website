@@ -188,7 +188,7 @@ function App() {
               href="/businesses"
               className="bawo-hero-cinematic__pill bawo-hero-cinematic__pill--business"
             >
-              <Building2 className="h-3.5 w-3.5 text-[#D6B26A] shrink-0" aria-hidden />
+              <Building2 className="h-3 w-3 text-[#D6B26A] shrink-0" aria-hidden />
               <span>Partner with us</span>
             </a>
             <button
@@ -222,7 +222,7 @@ function App() {
                     See events
                   </a>
                   <a href="/businesses" className="bawo-hero-cinematic__pill bawo-hero-cinematic__pill--business">
-                    <Building2 className="h-3.5 w-3.5 text-[#D6B26A]" aria-hidden />
+                    <Building2 className="h-3 w-3 text-[#D6B26A]" aria-hidden />
                     <span>Partner with us</span>
                   </a>
                 </div>
