@@ -2,33 +2,33 @@ import { IMAGES } from "./images";
 
 export const CONTENT = {
   partnerWithUs: {
-    headline: "Already in Nigerians in New York or a campus group?",
-    body: "We’re built to work with you — list your events, get your members answers faster. Own a Nigerian restaurant, buka, salon, market, or business in NYC? Sign in to claim your listing and update your storefront.",
+    headline: "Already gathering people in New York?",
+    body: "We’re built to work with you — list your events, get your members answers faster. Own a Nigerian restaurant, Caribbean kitchen, buka, salon, market, or business in NYC? Sign in to claim your listing and update your storefront.",
     ctaLabel: "Partner with us",
     inquiryEmail:
       import.meta.env.VITE_B2B_CONTACT_EMAIL || "Axadegbenro@gmail.com",
-    emailSubject: "BawoSocial Nigerian Business & Community Partner",
+    emailSubject: "BawoSocial Business & Community Partner",
   },
 
   communityMission: {
-    title: "Businesses, events and Circles in one place.",
+    title: "People, places, and nights in one home.",
     subtitle:
-      "BawoSocial is the easiest place for Nigerians in NYC (and friends of the culture) to find verified Nigerian businesses, join specific Circles, and see this week’s Owambe & Afrobeats events — without scrolling through WhatsApp groups.",
+      "BawoSocial is for Black and Afro community in NYC. Find people to gather with, places that feel like home — including Nigerian restaurants and Caribbean kitchens — and this week’s Owambe & Afrobeats events.",
     pillars: [
       {
-        title: "Explore Verified Nigerian Spots",
+        title: "Explore Verified Spots",
         description:
-          "Discover verified Nigerian restaurants, bukas, suya spots, lounges, African grocery markets, salons, churches, mosques, and professional services across NYC, or sign in to claim your own business.",
+          "Discover verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, lounges, grocery markets, salons, churches, mosques, and professional services across NYC, or sign in to claim your own business.",
       },
       {
-        title: "Curated Nigerian Events & Owambe",
+        title: "Curated Events & Owambe",
         description:
-          "From Afrobeats nights, Owambe parties, and Nigerian Independence Day celebrations to supper clubs, rooftop linkups, and Nigerian founders mixers across all five boroughs.",
+          "From Afrobeats nights, Owambe parties, and Independence Day celebrations to supper clubs, rooftop linkups, and professional mixers across all five boroughs.",
       },
       {
-        title: "Community Circles & Safe Spaces",
+        title: "Circles with a purpose",
         description:
-          "Join active circles like New to NYC, Safe Space for the Girls, Brotherhood NYC, Nigerian Food & Chop NYC, Mental Wellness & Support, and Faith & Reflection with real feeds, voice notes, and daily gist.",
+          "Join Circles like New to NYC, Safe Space for the Girls, Brotherhood NYC, Nigerian Food & Chop NYC, and Faith & Reflection — each one answers why we gather, who’s in it, and the next hang.",
       },
     ],
   },
@@ -36,22 +36,21 @@ export const CONTENT = {
   // Hero Section
   hero: {
     title: {
-      lead: "Find Nigerian businesses, ",
-      highlight: "Circles & events in NYC",
+      lead: "For Black and Afro community ",
+      highlight: "in the city",
     },
-    subtitle:
-      "Verified spots, specific groups, and what’s happening this weekend — all in one place.",
+    subtitle: "Find people, places, and nights that feel like home.",
     ctaPrimary: "Join BawoSocial",
-    ctaMicrocopy: "Verified spots, this week’s events, and Circles across NYC.",
+    ctaMicrocopy: "People, places, and nights — Circles and events across NYC.",
     ctaSecondary: "Join BawoSocial",
     joinHref: "#join",
     partnerHref: "/businesses",
     partnerCta: "Partner with us",
     shareWhatsApp:
-      "Check out BawoSocial, the Culture Hub for Nigerians in the diaspora, starting in NYC: https://www.joinbawo.com?utm_source=whatsapp",
+      "Check out BawoSocial — for Black and Afro community in the city. Find people, places, and nights that feel like home, starting in NYC: https://www.joinbawo.com?utm_source=whatsapp",
     shareLink: "https://www.joinbawo.com?utm_source=share",
     shareTweet:
-      "BawoSocial, the Culture Hub for Nigerians in the diaspora, starting in NYC. Find your people at joinbawo.com.",
+      "BawoSocial, for Black and Afro community in the city. Find people, places, and nights that feel like home — starting in NYC. joinbawo.com",
     shareCopy: "Copy link",
     shareCopied: "Copied!",
     knowWhenLaunch: "Join BawoSocial",
@@ -60,7 +59,7 @@ export const CONTENT = {
     nextPreview: [
       {
         kicker: "Live in BawoSocial · Explore Map",
-        title: "Explore Verified Nigerian Spots",
+        title: "Explore Verified NYC Spots",
         badge: "140+ Verified NYC Spots",
         liveMetric: "Brooklyn · Harlem · Queens · Bronx · Staten Island",
         highlights: [
@@ -69,7 +68,7 @@ export const CONTENT = {
           "Business owners can sign in to claim & verify their listing",
         ],
         description:
-          "Search food, events, faith, and culture across an interactive NYC map of verified Nigerian restaurants, bukas, suya spots, African food markets, salons, and community services, or sign in to claim your business listing.",
+          "Search food, events, faith, and culture across an interactive NYC map of verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, grocery markets, salons, and community services, or sign in to claim your business listing.",
         image: IMAGES.showcase.explore,
         imageShot: IMAGES.showcase.exploreShot,
         imageAlt:
@@ -77,17 +76,17 @@ export const CONTENT = {
         layout: "full-screen" as const,
       },
       {
-        kicker: "Live in BawoSocial · Community Spaces",
-        title: "Discover Naija NYC Spaces",
-        badge: "My Spaces · Discover · Trending",
-        liveMetric: "Active Spaces Across All 5 Boroughs",
+        kicker: "Live in BawoSocial · Circles",
+        title: "Circles with a purpose",
+        badge: "Purpose · People · Next hang",
+        liveMetric: "Active Circles Across All 5 Boroughs",
         highlights: [
-          "Safe Space for the Girls, sisterhood, soft life and real talk",
-          "Gen Z NYC, Queer & Proud NYC, and New to NYC newcomer hub",
-          "Browse My Spaces, Discover & Trending circles in one tap",
+          "New in the city, Sunday after church, Afrobeats nights",
+          "Professional network, faith and wellness, sisterhood",
+          "Each Circle answers why we gather — not a chat list",
         ],
         description:
-          "Find your people in curated Nigerian diaspora spaces, from Safe Space for the Girls and New to NYC to Brotherhood NYC, Gen Z NYC, Nigerian Food & Chop NYC, and Faith & Reflection.",
+          "Start or join a Circle around why you meet. Chat can happen inside; the home of Circles is people, purpose, and the next hang.",
         image: IMAGES.showcase.startCircle,
         imageShot: IMAGES.showcase.startCircleShot,
         imageAlt:
@@ -95,17 +94,17 @@ export const CONTENT = {
         layout: "full-screen" as const,
       },
       {
-        kicker: "Live in BawoSocial · Circle Hub & Daily Vibe",
-        title: "Daily Vibe, Live Rooms & Feeds",
-        badge: "Live Audio · Feed · Chats · Events",
-        liveMetric: "12 in the Room Right Now · Drop Your Take",
+        kicker: "Live in BawoSocial · Circle Hub",
+        title: "People, purpose, and the next hang",
+        badge: "Purpose · People · Gatherings · Events",
+        liveMetric: "Who’s pulling up · Next gathering",
         highlights: [
-          "Brotherhood NYC. Feed, Chats, Events and Media",
-          "Daily Vibe Live Prompt: 'Year 1 of Japa financial mistakes' (Drop Your Take)",
-          "Friday Wins & Check-In posts with Discuss, Share, Endorse & Go Live",
+          "Brotherhood NYC — purpose, people, and events",
+          "See the next hang before you decide to pull up",
+          "Friday Wins & Check-In with the brothers who show up",
         ],
         description:
-          "Step inside active circles like Brotherhood NYC to jump into Live Daily Vibe rooms, drop your take on Japa & diaspora finance, celebrate Friday Wins, or Go Live.",
+          "Step inside Circles like Brotherhood NYC to see why the community gathers, who’s in it, and what’s next — then show up in real life.",
         image: IMAGES.showcase.circleFeed,
         imageShot: IMAGES.showcase.jobsShot,
         imageAlt:
@@ -120,10 +119,10 @@ export const CONTENT = {
         highlights: [
           "Afrobeats & Alte nights in Brooklyn and Lower Manhattan",
           "Nigerian supper clubs, suya pop-ups & Independence events",
-          "See who from your circle is pulling up before you go",
+          "See who from your Circle is pulling up before you go",
         ],
         description:
-          "Afrobeats nights, Owambe celebrations, Nigerian supper clubs, rooftop linkups, and professional mixers curated for Nigerians across all five boroughs.",
+          "Afrobeats nights, Owambe celebrations, Nigerian supper clubs, rooftop linkups, and professional mixers for Black and Afro community across all five boroughs.",
         image: IMAGES.showcase.events,
         imageShot: IMAGES.showcase.eventsShot,
         imageAlt:
@@ -138,10 +137,10 @@ export const CONTENT = {
         highlights: [
           "\"Where can I get proper smoky party Jollof & asun tonight?\"",
           "\"Best Nigerian-friendly barber or knotless braids in Crown Heights?\"",
-          "\"Which Nigerian church, mosque, or networking mixer is near me?\"",
+          "\"Which church, mosque, or networking mixer is near me?\"",
         ],
         description:
-          "Craving smoky party Jollof, pounded yam, efo riro, or suya? Looking for a Nigerian caterer, braiding salon, or church? Ask AI for instant NYC answers.",
+          "Craving smoky party Jollof, pounded yam, efo riro, or suya? Looking for a caterer, braiding salon, or church? Ask AI for instant NYC answers.",
         image: IMAGES.showcase.concierge,
         imageShot: IMAGES.showcase.askAiShot,
         imageAlt:
@@ -154,75 +153,91 @@ export const CONTENT = {
   // Trending Community Circles Showcase (with the 4 new cover artworks + new splash art)
   communityCircles: {
     eyebrow: "Live Inside BawoSocial",
-    title: "Nigerian Community Circles That Feel Like Home",
+    title: "Circles that bring people together",
     subtitle:
-      "Real sub-communities for Nigerians in NYC, featuring active feeds, voice notes, daily gist prompts, and real-world linkups across all five boroughs.",
+      "Each Circle has a purpose: why we gather, who’s in it, and the next hang. Chat can happen inside — the job is community.",
     items: [
       {
         id: "new-to-nyc",
-        badge: "Japa & City Landing",
+        badge: "New in the city",
         title: "New to NYC",
-        members: "All 5 Boroughs · Active Daily",
-        voiceNoteDuration: "0:42",
-        voiceNoteTopic: "Best boroughs & subway commutes",
-        prompt: "Today's Gist: What surprised you most your first month in NYC?",
+        members: "People across all 5 boroughs",
+        purpose: "Land, meet your first people, and get a hang on the calendar.",
+        nextGathering: "Next hang: weekend borough walk",
+        prompt: "Why we gather: make the city feel less new.",
         description:
-          "Just landed, Japa, or new in town? Your unofficial Naija NYC survival guide for apartments, credit/SSN tips, transit, and weekend linkups.",
+          "Just landed or new in town? Apartments, transit, and weekend linkups with people who already found their way.",
         image: IMAGES.groups.newToNyc,
         imagePosition: "object-center",
       },
       {
         id: "safe-space-girls",
-        badge: "Nigerian Women's Circle",
+        badge: "Sisterhood",
         title: "Safe Space for the Girls",
-        members: "Women-Only · Sisterhood & Soft Life",
-        voiceNoteDuration: "1:08",
-        voiceNoteTopic: "Silk press & knotless plugs in BK",
-        prompt: "Today's Gist: Drop a career win or boundary you're proud of this week.",
+        members: "Women-only · People who show up",
+        purpose: "Brunch, career, and real talk — in person, not just in a thread.",
+        nextGathering: "Next hang: rooftop brunch",
+        prompt: "Why we gather: sisterhood, soft life, and showing up for each other.",
         description:
-          "A welcoming women-only circle for sisterhood, soft life, rooftop brunches, beauty tips, career wins, and real talk for Nigerian women across NYC.",
+          "A women-only Circle for sisterhood, rooftop brunches, beauty tips, career wins, and real talk across NYC.",
         image: IMAGES.groups.safeSpaceSisterhood,
         imagePosition: "object-[center_22%]",
       },
       {
         id: "afro-food-chop",
-        badge: "Naija Kitchens & Spots",
+        badge: "Food & chop",
         title: "Nigerian Food & Chop NYC",
         members: "Jollof · Swallow · Suya · Groceries",
-        voiceNoteDuration: "0:54",
-        voiceNoteTopic: "Where to buy fresh ugwu & Agege bread",
-        prompt: "Today's Debate: Pounded yam + egusi vs. Amala + gbegiri & ewedu?",
+        purpose: "Meet up for jollof, suya, and the grocery run worth crossing boroughs for.",
+        nextGathering: "Next hang: suya night in Brooklyn",
+        prompt: "Why we gather: eat together, swap plugs, pull up.",
         description:
-          "From smoky Lagos owambe Jollof, suya, and pepper soup to efo riro, pounded yam, and African grocery plugs worth crossing boroughs for.",
+          "From smoky Lagos owambe Jollof, suya, and pepper soup to efo riro, pounded yam, and grocery plugs — Nigerian kitchens as the reason to meet.",
         image: IMAGES.groups.afroFoodChop,
         imagePosition: "object-[center_65%]",
       },
       {
         id: "wellness-reflection",
-        badge: "Wellness & Faith",
+        badge: "Faith and wellness",
         title: "Mental Wellness, Faith & Reflection",
-        members: "Daily Prompts · Grounded Support",
-        voiceNoteDuration: "1:15",
-        voiceNoteTopic: "Navigating family expectations & peace",
-        prompt: "Daily Check-In: How are you protecting your peace in the city this week?",
+        members: "People · Sunday after church",
+        purpose: "Sunday after church, devotionals, and protecting your peace.",
+        nextGathering: "Next hang: Sunday after church",
+        prompt: "Why we gather: faith, wellness, and a judgment-free room.",
         description:
-          "A warm, judgment-free space for Nigerians navigating diaspora life, first-gen pressures, faith reflections, devotionals, and genuine support.",
+          "A warm Circle for faith reflections, devotionals, first-gen pressure, and genuine support — gathering in person, not only online.",
         image: IMAGES.groups.wellnessGoldenHour,
         imagePosition: "object-[center_20%]",
       },
       {
         id: "brotherhood-nyc",
-        badge: "Nigerian Men's Circle",
+        badge: "Brothers",
         title: "Brotherhood NYC",
-        members: "Brothers · Goals · Real Talk",
-        voiceNoteDuration: "1:02",
-        voiceNoteTopic: "Keeping each other accountable in the city",
-        prompt: "Today's Check-In: What's one goal you're locking in with the brothers this week?",
-        description: "Real talk, goals, and brothers who show up — career, faith, and friendship across NYC.",
+        members: "Brothers · Goals · Real talk",
+        purpose: "Career, faith, and friendship with brothers who show up.",
+        nextGathering: "Next hang: weekday goals check-in",
+        prompt: "Why we gather: lock in a goal, then pull up together.",
+        description:
+          "Real talk, goals, and brothers who show up — career, faith, and friendship across NYC.",
         image: IMAGES.groups.brotherhoodNyc,
         imagePosition: "object-[center_30%]",
       },
     ],
+    showcase: {
+      kicker: "Black and Afro community · Starting in NYC",
+      title: "People, places, and nights across all five boroughs",
+      body: "Whether you just landed or grew up in the city, BawoSocial connects you with Circles that gather on purpose — plus verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, grocery markets, and events right outside your door.",
+      tags: [
+        "Brooklyn",
+        "Harlem & Manhattan",
+        "Queens",
+        "The Bronx",
+        "Staten Island",
+        "Caribbean NYC",
+        "Faith & Reflection NYC",
+      ],
+      imageAlt: "BawoSocial Black and Afro community artwork for New York City",
+    },
   },
 
   // Live NYC Borough Pulse data for $50,000 Flagship Experience
@@ -243,7 +258,7 @@ export const CONTENT = {
       name: "Queens",
       tag: "Jamaica · Laurelton · Astoria · Long Island City",
       spotsCount: "32+ Verified Spots",
-      highlight: "Authentic Nigerian kitchens, African grocery markets & family hubs",
+      highlight: "Nigerian kitchens, Caribbean spots, grocery markets & family hubs",
     },
     {
       name: "The Bronx",
@@ -255,35 +270,35 @@ export const CONTENT = {
       name: "Staten Island & NJ Corridor",
       tag: "North Shore · Newark · Jersey City",
       spotsCount: "24+ Verified Spots",
-      highlight: "Nigerian community associations, supermarkets & weekend owambes",
+      highlight: "Community associations, supermarkets & weekend owambes",
     },
   ],
 
   // Join BawoSocial — stay on joinbawo.com
   earlyAccess: {
     title: "Join BawoSocial.",
-    titleHighlight: "Built for Naija in NYC.",
+    titleHighlight: "For Black and Afro community.",
     subtitle: "Culture hub · Community Circles · Partner with us",
     benefits: [
       {
-        title: "Explore Nigerian culture across NYC",
+        title: "Find people, places, and nights",
         description:
-          "Discover verified Nigerian spots, Community Circles, Afrobeats and Owambe events, and Ask AI — all in one home on BawoSocial.",
+          "Discover verified spots, Circles with a purpose, Afrobeats and Owambe events, and Ask AI — all in one home on BawoSocial.",
       },
       {
         title: "Partner with BawoSocial",
         description:
-          "Own a Nigerian restaurant, buka, lounge, salon, African market, or service? Use Partner with us to sign in and manage your verified profile.",
+          "Own a Nigerian restaurant, Caribbean kitchen, buka, lounge, salon, market, or service? Use Partner with us to sign in and manage your verified profile.",
       },
       {
         title: "Stay close to your people",
         description:
-          "Leave your email to join BawoSocial updates as we grow with Nigerians across NYC and the diaspora.",
+          "Leave your email to join BawoSocial updates as we grow with Black and Afro community across NYC.",
       },
     ],
     cta: "Join BawoSocial",
     missionText:
-      "Built for Nigerians in the diaspora, starting with deep roots across all five boroughs of New York City.",
+      "For Black and Afro community in the city, starting with deep roots across all five boroughs of New York.",
   },
 
   // Origin Story Section
@@ -294,7 +309,7 @@ export const CONTENT = {
       closing: "",
     },
     paragraphs: [
-      "Built for the people already in the groups. When someone asks ‘where’s good jollof near me?’ or ‘what’s on this weekend?’, BawoSocial is the answer.",
+      "Built for people who want to gather on purpose. When someone asks ‘where’s good jollof near me?’ or ‘what’s on this weekend?’, BawoSocial is the answer.",
       {
         highlight: "BawoSocial",
         text: " partners with existing communities instead of replacing them.",
@@ -308,16 +323,18 @@ export const CONTENT = {
     title: "Businesses. Events. Circles.",
     items: [
       {
-        title: "Verified Nigerian Businesses",
-        description: "Save and find restaurants, services, and shops near you.",
+        title: "Verified spots",
+        description:
+          "Save and find restaurants, services, and shops near you — including Nigerian restaurants and Caribbean kitchens.",
       },
       {
         title: "Owambe & Events",
-        description: "See this week’s events and RSVP without missing the chat.",
+        description: "See this week’s events and who’s pulling up.",
       },
       {
         title: "Community Circles",
-        description: "Join or start topic- or neighborhood-specific groups.",
+        description:
+          "Join or start a Circle around why you gather — new in the city, faith, nightlife, professional.",
       },
       {
         title: "Ask AI",
@@ -329,24 +346,27 @@ export const CONTENT = {
   // Testimonials Section
   testimonials: {
     title: "What We're Building For",
-    subtitle: "Voices from Nigerians across New York City",
+    subtitle: "Voices from Black and Afro community across New York City",
     reviews: [
       {
         name: "Adaora O.",
         role: "Crown Heights, Brooklyn",
-        quote: "Finally one place where our Nigerian restaurants, weekend events, and community circles actually live together without noise.",
+        quote:
+          "Finally one place where our Nigerian restaurants, weekend events, and Circles actually live together without noise.",
         avatar: IMAGES.testimonials.adaora,
       },
       {
         name: "Emeka N.",
         role: "Harlem & Queens, NYC",
-        quote: "When you move to New York, finding proper Jollof, a reliable barber, and genuine Naija community shouldn't take six months.",
+        quote:
+          "When you move to New York, finding proper Jollof, a reliable barber, and people who feel like home shouldn't take six months.",
         avatar: IMAGES.testimonials.emeka,
       },
       {
         name: "Fatima B.",
         role: "The Bronx, NY",
-        quote: "Something between a Nigerian cultural guide, a trusted business directory, and a warm family reunion in the city.",
+        quote:
+          "Something between a trusted map of our spots, a place to gather, and a warm family reunion in the city.",
         avatar: IMAGES.testimonials.fatima,
       },
     ],
@@ -354,10 +374,10 @@ export const CONTENT = {
 
   // Global Reach Section
   globalReach: {
-    title: "Deep Nigerian Roots Across All 5 Boroughs.",
-    subtitle: "Connecting Nigerians across New York City, borough by borough.",
+    title: "Black and Afro community across all 5 boroughs.",
+    subtitle: "People, places, and nights — borough by borough.",
     description:
-      "Starting with high-density Nigerian restaurants, bukas, grocery markets, events, and community circles across Brooklyn, Harlem, Queens, The Bronx, and Staten Island.",
+      "Starting with Circles, events, and verified spots — including Nigerian restaurants, bukas, Caribbean kitchens, and grocery markets — across Brooklyn, Harlem, Queens, The Bronx, and Staten Island.",
     cities: [
       { name: "Brooklyn", country: "🇺🇸" },
       { name: "Harlem", country: "🇺🇸" },
@@ -369,18 +389,18 @@ export const CONTENT = {
   },
 
   inAppFeatureCaptions: [
-    "Explore Map: Verified Nigerian restaurants, bukas, suya spots, African markets, salons, and services in NYC.",
-    "Ask AI: Instant recommendations for Nigerian dining, nightlife, groceries, and NYC intel.",
-    "Community Circles: New to NYC, Safe Space for the Girls, Brotherhood NYC, Nigerian Food & Chop NYC, and more.",
-    "Curated Events: Afrobeats nights, Owambe parties, supper clubs, and Nigerian professional mixers.",
-    "Partner with us: Claim your listing, update hours & photos, and reach the Nigerian community on BawoSocial.",
+    "Explore Map: Verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, markets, salons, and services in NYC.",
+    "Ask AI: Instant recommendations for dining, nightlife, groceries, and NYC intel.",
+    "Community Circles: New to NYC, Safe Space for the Girls, Brotherhood NYC, Nigerian Food & Chop NYC — purpose, people, next hang.",
+    "Curated Events: Afrobeats nights, Owambe parties, supper clubs, and professional mixers.",
+    "Partner with us: Claim your listing, update hours & photos, and reach Black and Afro community on BawoSocial.",
   ],
 
   // Final CTA Section
   finalCta: {
     title: "Join BawoSocial or Partner with us.",
     subtitle:
-      "Stay with the culture hub for Nigerians in NYC, or Partner with BawoSocial to manage your verified listing.",
+      "Stay with the culture hub for Black and Afro community in NYC, or Partner with BawoSocial to manage your verified listing.",
     cta: "Join BawoSocial",
     ctaSecondary: "Join BawoSocial",
   },
@@ -391,12 +411,12 @@ export const CONTENT = {
       {
         question: "What is BawoSocial?",
         answer:
-          "The culture hub for Nigerians in the diaspora, starting across all 5 boroughs of NYC. Find verified restaurants and businesses, Community Circles, Afrobeats and Owambe events, and Ask AI.",
+          "The culture hub for Black and Afro community in the city, starting across all 5 boroughs of NYC. Find people, places, and nights that feel like home — Circles, events, verified spots, and Ask AI.",
       },
       {
         question: "Who is BawoSocial for?",
         answer:
-          "BawoSocial is built for Nigerians in the diaspora (starting in NYC across Brooklyn, Manhattan/Harlem, Queens, The Bronx, and Staten Island) and anyone who loves Nigerian food, music, and culture. And if you own a Nigerian restaurant, lounge, salon, African market, or service, BawoSocial helps the community discover and support you.",
+          "Black and Afro community in NYC — African American, West African, Caribbean, Afro-Latino, mixed, and friends of the culture. Come for community, friendship, faith, nightlife, or professional life. BawoSocial is not a dating app. If you own a Nigerian restaurant, Caribbean kitchen, lounge, salon, or service, Partner with us so the community can find you.",
       },
       {
         question: "How do businesses partner with BawoSocial or claim their listing?",
@@ -406,17 +426,17 @@ export const CONTENT = {
       {
         question: "How do I join BawoSocial?",
         answer:
-          "Use Join BawoSocial anywhere on this page to stay on joinbawo.com and leave your email. You will hear from us as BawoSocial grows with Nigerians across NYC and the diaspora.",
+          "Use Join BawoSocial anywhere on this page to stay on joinbawo.com and leave your email. You will hear from us as BawoSocial grows with Black and Afro community across NYC.",
       },
       {
         question: "What businesses are on the BawoSocial Explore Map?",
         answer:
-          "Our Explore Map and Resource Directory feature verified Nigerian and West African restaurants, bukas, suya spots, lounges, African grocery stores, braiding salons, barbershops, churches, mosques, shipping/cargo companies, and legal/immigration services across New York City.",
+          "Our Explore Map and Resource Directory feature verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, lounges, grocery stores, braiding salons, barbershops, churches, mosques, shipping/cargo companies, and legal/immigration services across New York City.",
       },
       {
         question: "How is BawoSocial different from generic social apps or WhatsApp groups?",
         answer:
-          "No algorithmic clutter and no lost recommendations buried in chat history. BawoSocial combines a permanent, searchable map of verified Nigerian businesses with curated events, dedicated topic-based Community Circles (with voice notes and daily gist prompts), and Ask AI.",
+          "WhatsApp is for chats. Circles on BawoSocial are community spaces: why we meet, who’s coming, and the next hang. Pair that with a searchable map of verified spots (Nigerian restaurants, Caribbean kitchens, and more) and this week’s events — without hunting through group threads.",
       },
     ],
   },
@@ -425,7 +445,7 @@ export const CONTENT = {
   footer: {
     brand: "BawoSocial",
     tagline:
-      "Connecting Nigerians in the diaspora, starting in New York City, through culture, Community Circles, curated events, and verified Nigerian-owned businesses.",
+      "Connecting Black and Afro community in New York City through culture, Circles, curated events, and verified spots — including Nigerian restaurants and Caribbean kitchens.",
     sections: {
       quickLinks: {
         title: "Quick Links",
@@ -450,13 +470,14 @@ export const CONTENT = {
         ],
       },
     },
-    copyright: "2026 BawoSocial. Built for Nigerians in the Diaspora · Starting in NYC.",
+    copyright: "2026 BawoSocial. For Black and Afro community · Starting in NYC.",
   },
 
   // Email Signup
   emailSignup: {
     title: "Join BawoSocial",
-    subtitle: "Stay connected as BawoSocial grows with Nigerians across NYC and the diaspora",
+    subtitle:
+      "Stay connected as BawoSocial grows with Black and Afro community across NYC",
     placeholder: "Enter your email address",
     cta: "Join BawoSocial",
     success: "Thanks! You're on the BawoSocial list.",
@@ -466,7 +487,8 @@ export const CONTENT = {
   // Join form (email signup on joinbawo.com)
   waitlist: {
     title: "Join BawoSocial",
-    subtitle: "Stay connected as BawoSocial grows with Nigerians across NYC and the diaspora",
+    subtitle:
+      "Stay connected as BawoSocial grows with Black and Afro community across NYC",
     button: "Join BawoSocial",
     success: "Thanks! You're on the BawoSocial list.",
     error: "Please enter a valid email address.",

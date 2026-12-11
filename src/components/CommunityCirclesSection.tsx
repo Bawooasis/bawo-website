@@ -1,9 +1,9 @@
-import { Building2, Compass, MessageCircle, Mic, Sparkles, Users } from "lucide-react";
+import { Building2, CalendarDays, Compass, Sparkles, Users } from "lucide-react";
 import { CONTENT } from "../constants/content";
 import { IMAGES } from "../constants/images";
 
 export default function CommunityCirclesSection() {
-  const { eyebrow, title, subtitle, items } = CONTENT.communityCircles;
+  const { eyebrow, title, subtitle, items, showcase } = CONTENT.communityCircles;
 
   return (
     <section
@@ -39,7 +39,7 @@ export default function CommunityCirclesSection() {
               <div className="relative bawo-circle-card__media w-full overflow-hidden bg-[#0E0A14]">
                 <img
                   src={circle.image}
-                  alt={`${circle.title}, BawoSocial Nigerian Community Circle`}
+                  alt={`${circle.title}, BawoSocial community Circle`}
                   className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${circle.imagePosition}`}
                   loading="lazy"
                   decoding="async"
@@ -57,7 +57,7 @@ export default function CommunityCirclesSection() {
                     {circle.title}
                   </h3>
                   <p className="bawo-circle-card__tag text-xs font-bold uppercase tracking-wider text-[#F7E7C4] flex items-center gap-1.5 h-5">
-                    <MessageCircle className="w-3.5 h-3.5 shrink-0 text-[#D6B26A]" aria-hidden />
+                    <Users className="w-3.5 h-3.5 shrink-0 text-[#D6B26A]" aria-hidden />
                     <span className="truncate">{circle.members}</span>
                   </p>
                   <p className="bawo-circle-card__desc text-sm text-[#F7F3FA]/80 leading-[1.55]">
@@ -68,23 +68,14 @@ export default function CommunityCirclesSection() {
                 <div className="bawo-circle-card__footer mt-auto space-y-3 pt-5">
                   <div className="bawo-circle-card__voice rounded-xl border border-[#D6B26A]/25 bg-[#0E0A14]/65 px-3.5 py-2.5 flex items-start gap-2.5 min-h-[4.75rem]">
                     <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#D6B26A] text-[#0E0A14]">
-                      <Mic className="h-3.5 w-3.5" aria-hidden />
+                      <CalendarDays className="h-3.5 w-3.5" aria-hidden />
                     </span>
                     <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-0.5 mb-1.5" aria-hidden>
-                        {[45, 85, 60, 100, 70, 40, 90, 65, 50, 80, 55, 75].map((h, i) => (
-                          <span
-                            key={i}
-                            className="inline-block w-1 rounded-full bg-[#D6B26A]/80"
-                            style={{ height: `${Math.max(4, Math.round(h * 0.11))}px` }}
-                          />
-                        ))}
-                      </div>
-                      <p className="text-sm font-semibold text-[#F7E7C4] leading-snug whitespace-nowrap">
-                        {circle.voiceNoteDuration} Voice Note
+                      <p className="text-sm font-semibold text-[#F7E7C4] leading-snug">
+                        {circle.nextGathering}
                       </p>
                       <p className="text-xs text-[#F7F3FA]/70 leading-snug mt-0.5 line-clamp-2">
-                        {circle.voiceNoteTopic}
+                        {circle.purpose}
                       </p>
                     </div>
                   </div>
@@ -107,13 +98,12 @@ export default function CommunityCirclesSection() {
           ))}
         </div>
 
-        {/* Nigerian Diaspora × NYC Brand Showcase Card with New Splash Artwork */}
         <div className="glass-card rounded-3xl p-6 sm:p-8 md:p-10 overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-5 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/40 bg-[#D6B26A]/12 px-3.5 py-1.5 text-sm font-bold uppercase tracking-wider text-[#F7E7C4]">
                 <Compass className="w-3.5 h-3.5 shrink-0" aria-hidden />
-                <span>Nigerians in the Diaspora · Starting in NYC</span>
+                <span>{showcase.kicker}</span>
               </div>
 
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
@@ -126,27 +116,16 @@ export default function CommunityCirclesSection() {
                   decoding="async"
                 />
                 <h3 className="text-3xl sm:text-4xl md:text-[2.65rem] font-bold font-display text-[#F7F3FA] leading-tight">
-                  From Lagos to All Five Boroughs of NYC
+                  {showcase.title}
                 </h3>
               </div>
 
               <p className="text-[#F7F3FA]/85 text-base sm:text-lg leading-relaxed">
-                Whether you just landed in New York or grew up between Naija and the five boroughs,{" "}
-                <strong className="text-[#F7E7C4]">BawoSocial</strong> connects our heritage with the
-                verified Nigerian restaurants, bukas, suya spots, grocery markets, events, and circles
-                right outside your door.
+                {showcase.body}
               </p>
 
               <div className="flex flex-wrap justify-center lg:justify-start gap-2 pt-1">
-                {[
-                  "Brooklyn",
-                  "Harlem & Manhattan",
-                  "Queens",
-                  "The Bronx",
-                  "Staten Island",
-                  "New York × Lagos",
-                  "Faith & Reflection NYC",
-                ].map((tag) => (
+                {showcase.tags.map((tag) => (
                   <span
                     key={tag}
                     className="glass-pill px-3.5 py-1.5 text-sm font-semibold text-[#F7E7C4]"
@@ -177,7 +156,7 @@ export default function CommunityCirclesSection() {
               <div className="relative w-full max-w-[19rem] rounded-3xl overflow-hidden border border-[#D6B26A]/35 shadow-[0_28px_68px_rgba(5,2,10,0.75)]">
                 <img
                   src={IMAGES.newSplashScreen}
-                  alt="BawoSocial Nigerian Diaspora and New York City artwork"
+                  alt={showcase.imageAlt}
                   className="w-full h-auto object-cover"
                   loading="lazy"
                   decoding="async"

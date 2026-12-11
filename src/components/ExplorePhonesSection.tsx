@@ -17,7 +17,7 @@ const SCREENS = [
     badge: "Community Spaces · Discover",
     title: "NYC Community Lounge",
     caption:
-      "Find your people in Discover with spaces like NYC Community Lounge — gist, laughs, and absolutely no pressure.",
+      "Find your people in Discover with Circles like NYC Community Lounge — purpose, laughs, and absolutely no pressure.",
     image: IMAGES.showcase.community,
     imageShot: IMAGES.showcase.communityShot,
     alt: "BawoSocial Community screen showing NYC Community Lounge with Join",
@@ -26,7 +26,7 @@ const SCREENS = [
     badge: "Community Circles · Careers",
     title: "NYC Jobs & Career Network",
     caption:
-      "Join career and culture circles for Nigerians in NYC — jobs, hiring, and growth with your people.",
+      "Join the professional Circle — jobs, hiring, and growth with your people.",
     image: IMAGES.showcase.circleFeed,
     imageShot: IMAGES.showcase.jobsShot,
     alt: "BawoSocial Community Circles screen featuring NYC Jobs & Career Network",
@@ -50,11 +50,11 @@ export default function ExplorePhonesSection() {
             id="explore-phones-heading"
             className="text-2xl sm:text-3xl md:text-[2.35rem] font-bold font-display text-[#F7F3FA] leading-tight"
           >
-            Explore Spots, Join Spaces & Drop Your Take Live
+            Explore spots, join Circles, and pull up
           </h2>
           <p className="text-sm sm:text-base text-[#F7F3FA]/75 leading-relaxed">
-            From verified Nigerian kitchens like Brooklyn Suya Spot to Trending NYC Spaces and live
-            Daily Vibe rooms inside Brotherhood NYC.
+            From verified Nigerian kitchens like Brooklyn Suya Spot to Circles with a purpose — why
+            we gather, who’s in it, and the next hang.
           </p>
         </div>
 

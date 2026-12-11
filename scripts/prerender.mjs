@@ -125,7 +125,7 @@ async function prerender() {
       () => {
         const h1 = document.querySelector("h1");
         const text = h1?.textContent || "";
-        return text.includes("Find Nigerian businesses") && text.includes("Circles");
+        return text.includes("Black and Afro") && text.includes("in the city");
       },
       { timeout: 60_000 },
     );
@@ -151,7 +151,7 @@ async function prerender() {
       .trim();
 
     const rootText = await page.locator("#root").innerText();
-    if (!rootText.includes("Find Nigerian businesses") || !rootText.includes("Circles")) {
+    if (!rootText.includes("Black and Afro") || !rootText.includes("Circles")) {
       throw new Error("Prerender output missing hero copy in #root");
     }
     if (!cleaned.includes('id="root"') || !cleaned.includes("bawo-hero-cinematic__title")) {
