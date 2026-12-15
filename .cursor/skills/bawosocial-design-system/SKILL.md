@@ -29,7 +29,3 @@ Prefer `.glass-card` (maps to `recipes.glassCard` / `--bawo-card`).
 ## Spacing
 
 4pt grid: `--bawo-space-xs` … `--bawo-space-xxl`. Screen horizontal padding = **24px** (`--bawo-space-lg`).
-
-## Globe animation
-
-See `docs/globe-animation.md` — WebGL particle sphere in `src/components/ui/HeroParticleField.tsx`.

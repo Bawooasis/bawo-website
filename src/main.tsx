@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import PortalApp from './portal/PortalApp.tsx';
 import SocialSchedulerLab from './portal/social/SocialSchedulerLab.tsx';
+import EventsUiPreview from './portal/events/EventsUiPreview.tsx';
 import AffiliateDisclosurePage from './pages/AffiliateDisclosurePage.tsx';
 import EventPage from './pages/EventPage.tsx';
 import NycDirectoryPage from './pages/NycDirectoryPage.tsx';
@@ -15,7 +16,6 @@ import {
   GrowthPreviewPage,
   PartnerLinkPreviewPage,
 } from './pages/UiPreviewPages.tsx';
-import EventsUiPreview from './portal/events/EventsUiPreview.tsx';
 import './index.css';
 
 const path = window.location.pathname.replace(/\/+$/, '') || '/';
@@ -26,6 +26,9 @@ if (path === '/contact' || path.startsWith('/contact/')) {
 }
 
 const isSocialLab = path === '/admin/social-lab';
+const eventsUiPreview =
+  path === '/admin/events-ui-preview' &&
+  new URLSearchParams(window.location.search).get('qa') === '1';
 const isBusinessPath =
   path === '/business' ||
   path.startsWith('/business/') ||
@@ -33,12 +36,10 @@ const isBusinessPath =
   path.startsWith('/businesses/') ||
   hostname.startsWith('business.') ||
   hostname.startsWith('businesses.');
-const eventsUiPreview =
-  path === '/admin/events-ui-preview' &&
-  new URLSearchParams(window.location.search).get('qa') === '1';
 
 const portalMode =
   !isSocialLab &&
+  !eventsUiPreview &&
   (path === '/admin' || path.startsWith('/admin/') || hostname.startsWith('admin.'))
     ? 'admin'
     : isBusinessPath
@@ -73,7 +74,9 @@ const staticPage =
                       ? 'event'
                       : null;
 
-const page = isSocialLab ? (
+const page = eventsUiPreview ? (
+  <EventsUiPreview />
+) : isSocialLab ? (
   <SocialSchedulerLab />
 ) : portalMode ? (
   <PortalApp mode={portalMode} />
@@ -102,5 +105,5 @@ const page = isSocialLab ? (
 );
 
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>{eventsUiPreview ? <EventsUiPreview /> : page}</StrictMode>
+  <StrictMode>{page}</StrictMode>
 );
