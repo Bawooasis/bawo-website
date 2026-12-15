@@ -53,7 +53,7 @@ export default function ExplorePhonesSection() {
             Explore spots, join Circles, and pull up
           </h2>
           <p className="text-sm sm:text-base text-[#F7F3FA]/75 leading-relaxed">
-            From verified Nigerian kitchens like Brooklyn Suya Spot to Circles with a purpose — why
+            From verified kitchens like Brooklyn Suya Spot to Circles with a purpose — why
             we gather, who’s in it, and the next hang.
           </p>
         </div>

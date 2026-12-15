@@ -123,15 +123,15 @@ async function main() {
 
   const nycHtml = withEmptyRoot(
     injectHead(indexHtml, {
-      title: "Nigerian & Afro NYC Directory | BawoSocial",
+      title: "Afro Diaspora NYC Directory | BawoSocial",
       description:
-        "Discover Nigerian and Afro events, restaurants, markets, and community services across NYC boroughs and New Jersey.",
+        "Discover events, restaurants, markets, and community services for the Afro diaspora across NYC boroughs and New Jersey.",
       url: `${SITE}/nyc`,
       image: `${SITE}/og-image.png`,
       jsonLd: {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        name: "Nigerian & Afro NYC Directory",
+        name: "Afro Diaspora NYC Directory",
         url: `${SITE}/nyc`,
         isPartOf: { "@type": "WebSite", name: "BawoSocial", url: SITE },
       },
@@ -144,7 +144,7 @@ async function main() {
     injectHead(indexHtml, {
       title: "Partner with BawoSocial | NYC promoters, venues & societies",
       description:
-        "Partner kits for promoters, restaurants, salons, stores, and student societies across Nigerian & Afro NYC.",
+        "Partner kits for promoters, restaurants, salons, stores, and student societies across the NYC Afro diaspora.",
       url: `${SITE}/partners`,
       jsonLd: {
         "@context": "https://schema.org",
@@ -203,7 +203,7 @@ async function main() {
     const title = `${place.name} | BawoSocial NYC`;
     const description =
       place.description ||
-      `${place.name} — ${place.category || place.cuisine_type || "Nigerian & Afro"} in ${place.neighborhood || place.borough || "NYC"}.`;
+      `${place.name} — ${place.category || place.cuisine_type || "Afro diaspora"} in ${place.neighborhood || place.borough || "NYC"}.`;
     const html = withEmptyRoot(
       injectHead(indexHtml, {
         title,

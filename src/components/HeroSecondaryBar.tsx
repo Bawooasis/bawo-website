@@ -1,6 +1,6 @@
 import { useCallback, useState, type ReactNode } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { BellIcon, LinkIcon, WhatsAppIcon, XIcon } from "./icons/BrandIcons";
+import { BellIcon, LinkIcon, WhatsAppIcon } from "./icons/BrandIcons";
 import { CONTENT } from "../constants/content";
 
 type HeroSecondaryBarProps = {
@@ -13,7 +13,7 @@ type ActionTileProps = {
   label: string;
   shortLabel?: string;
   icon: ReactNode;
-  iconTone?: "whatsapp" | "x" | "neutral" | "apple" | "accent";
+  iconTone?: "whatsapp" | "neutral" | "apple" | "accent";
   href?: string;
   external?: boolean;
   onClick?: () => void;
@@ -79,7 +79,6 @@ export default function HeroSecondaryBar({
   const {
     shareWhatsApp,
     shareLink,
-    shareTweet,
     shareCopy,
     shareCopied,
     knowWhenLaunch,
@@ -95,8 +94,6 @@ export default function HeroSecondaryBar({
       window.prompt("Copy this link:", shareLink);
     }
   }, [shareLink]);
-
-  const tweetUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareTweet)}&url=${encodeURIComponent(shareLink)}`;
 
   const isStrip = layout === "strip";
 
@@ -117,14 +114,6 @@ export default function HeroSecondaryBar({
       onClick: copyLink,
     },
     {
-      key: "x",
-      label: "Post on X",
-      icon: <XIcon className="w-[15px] h-[15px]" />,
-      iconTone: "x" as const,
-      href: tweetUrl,
-      external: true,
-    },
-    {
       key: "join",
       label: knowWhenLaunch,
       shortLabel: knowWhenLaunchShort,
@@ -140,7 +129,7 @@ export default function HeroSecondaryBar({
         className={`bawo-secondary-bar bawo-secondary-bar--strip ${className}`.trim()}
         aria-label="Share and explore"
       >
-        <div className="bawo-secondary-bar__row bawo-secondary-bar__row--four">
+        <div className="bawo-secondary-bar__row bawo-secondary-bar__row--three">
           {actionTiles.map((tile) => (
             <ActionTile
               key={tile.key}
@@ -162,20 +151,7 @@ export default function HeroSecondaryBar({
   return (
     <div className={`bawo-secondary-bar ${className}`} aria-label="Share and explore">
       <div className="bawo-secondary-bar__row">
-        {actionTiles.slice(0, 3).map((tile) => (
-          <ActionTile
-            key={tile.key}
-            label={tile.label}
-            icon={tile.icon}
-            iconTone={tile.iconTone}
-            href={tile.href}
-            external={tile.external}
-            onClick={tile.onClick}
-          />
-        ))}
-      </div>
-      <div className="bawo-secondary-bar__row bawo-secondary-bar__row--two">
-        {actionTiles.slice(3).map((tile) => (
+        {actionTiles.map((tile) => (
           <ActionTile
             key={tile.key}
             label={tile.label}

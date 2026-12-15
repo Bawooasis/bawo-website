@@ -3,7 +3,7 @@ import { IMAGES } from "./images";
 export const CONTENT = {
   partnerWithUs: {
     headline: "Already gathering people in New York?",
-    body: "We’re built to work with you — list your events, get your members answers faster. Own a Nigerian restaurant, Caribbean kitchen, buka, salon, market, or business in NYC? Sign in to claim your listing and update your storefront.",
+    body: "We’re built to work with you — list your events, get your members answers faster. Own a restaurant, kitchen, salon, market, or business in NYC? Sign in to claim your listing and update your storefront.",
     ctaLabel: "Partner with us",
     inquiryEmail:
       import.meta.env.VITE_B2B_CONTACT_EMAIL || "Axadegbenro@gmail.com",
@@ -13,31 +13,32 @@ export const CONTENT = {
   communityMission: {
     title: "People, places, and nights in one home.",
     subtitle:
-      "BawoSocial is for Black and Afro community in NYC. Find people to gather with, places that feel like home — including Nigerian restaurants and Caribbean kitchens — and this week’s Owambe & Afrobeats events.",
+      "BawoSocial is a home for the Afro diaspora in NYC. Find people to gather with, places that feel like home, and this week’s Owambe & Afrobeats events.",
     pillars: [
       {
         title: "Explore Verified Spots",
         description:
-          "Discover verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, lounges, grocery markets, salons, churches, mosques, and professional services across NYC, or sign in to claim your own business.",
+          "Discover verified kitchens, markets, lounges, salons, churches, mosques, and professional services across NYC, or sign in to claim your own business.",
       },
       {
         title: "Curated Events & Owambe",
         description:
-          "From Afrobeats nights, Owambe parties, and Independence Day celebrations to supper clubs, rooftop linkups, and professional mixers across all five boroughs.",
+          "From Afrobeats nights, Owambe parties, and holiday gatherings to supper clubs, rooftop linkups, and professional mixers across all five boroughs.",
       },
       {
         title: "Circles with a purpose",
         description:
-          "Join Circles like New to NYC, Safe Space for the Girls, Brotherhood NYC, Nigerian Food & Chop NYC, and Faith & Reflection — each one answers why we gather, who’s in it, and the next hang.",
+          "Join Circles like New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC, and Faith & Reflection — each one answers why we gather, who’s in it, and the next hang.",
       },
     ],
   },
 
   // Hero Section
   hero: {
+    kicker: "BawoSocial · One home for the Afro diaspora",
     title: {
-      lead: "For Black and Afro community ",
-      highlight: "in the city",
+      lead: "Where the Afro diaspora ",
+      highlight: "comes together",
     },
     subtitle: "Find people, places, and nights that feel like home.",
     ctaPrimary: "Join BawoSocial",
@@ -47,10 +48,8 @@ export const CONTENT = {
     partnerHref: "/businesses",
     partnerCta: "Partner with us",
     shareWhatsApp:
-      "Check out BawoSocial — for Black and Afro community in the city. Find people, places, and nights that feel like home, starting in NYC: https://www.joinbawo.com?utm_source=whatsapp",
+      "Check out BawoSocial — a home for the Afro diaspora. Find people, places, and nights that feel like home, starting in NYC: https://www.joinbawo.com?utm_source=whatsapp",
     shareLink: "https://www.joinbawo.com?utm_source=share",
-    shareTweet:
-      "BawoSocial, for Black and Afro community in the city. Find people, places, and nights that feel like home — starting in NYC. joinbawo.com",
     shareCopy: "Copy link",
     shareCopied: "Copied!",
     knowWhenLaunch: "Join BawoSocial",
@@ -63,12 +62,12 @@ export const CONTENT = {
         badge: "140+ Verified NYC Spots",
         liveMetric: "Brooklyn · Harlem · Queens · Bronx · Staten Island",
         highlights: [
-          "Brooklyn Suya Spot (Nigerian · 4.3 · Directions · 3.3 mi), BUKA",
+          "Brooklyn Suya Spot (4.3 · Directions · 3.3 mi), BUKA",
           "Filter by Food, Shop, Resources & Services with golden NYC map pins",
           "Business owners can sign in to claim & verify their listing",
         ],
         description:
-          "Search food, events, faith, and culture across an interactive NYC map of verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, grocery markets, salons, and community services, or sign in to claim your business listing.",
+          "Search food, events, faith, and culture across an interactive NYC map of verified kitchens, markets, lounges, salons, and community services, or sign in to claim your business listing.",
         image: IMAGES.showcase.explore,
         imageShot: IMAGES.showcase.exploreShot,
         imageAlt:
@@ -118,11 +117,11 @@ export const CONTENT = {
         liveMetric: "Rooftops · Supper Clubs · Founders Mixers",
         highlights: [
           "Afrobeats & Alte nights in Brooklyn and Lower Manhattan",
-          "Nigerian supper clubs, suya pop-ups & Independence events",
+          "Supper clubs, suya pop-ups & holiday gatherings",
           "See who from your Circle is pulling up before you go",
         ],
         description:
-          "Afrobeats nights, Owambe celebrations, Nigerian supper clubs, rooftop linkups, and professional mixers for Black and Afro community across all five boroughs.",
+          "Afrobeats nights, Owambe celebrations, supper clubs, rooftop linkups, and professional mixers for the Afro diaspora across all five boroughs.",
         image: IMAGES.showcase.events,
         imageShot: IMAGES.showcase.eventsShot,
         imageAlt:
@@ -136,7 +135,7 @@ export const CONTENT = {
         liveMetric: "Instant Local Recommendations",
         highlights: [
           "\"Where can I get proper smoky party Jollof & asun tonight?\"",
-          "\"Best Nigerian-friendly barber or knotless braids in Crown Heights?\"",
+          "\"Best barber or knotless braids in Crown Heights?\"",
           "\"Which church, mosque, or networking mixer is near me?\"",
         ],
         description:
@@ -144,7 +143,7 @@ export const CONTENT = {
         image: IMAGES.showcase.concierge,
         imageShot: IMAGES.showcase.askAiShot,
         imageAlt:
-          "BawoSocial Ask AI screen with suggestion cards for jollof, suya, groceries, and Nigerian churches in NYC",
+          "BawoSocial Ask AI screen with suggestion cards for jollof, suya, groceries, and churches in NYC",
         layout: "full-screen" as const,
       },
     ],
@@ -186,13 +185,13 @@ export const CONTENT = {
       {
         id: "afro-food-chop",
         badge: "Food & chop",
-        title: "Nigerian Food & Chop NYC",
+        title: "Food & Chop NYC",
         members: "Jollof · Swallow · Suya · Groceries",
         purpose: "Meet up for jollof, suya, and the grocery run worth crossing boroughs for.",
         nextGathering: "Next hang: suya night in Brooklyn",
         prompt: "Why we gather: eat together, swap plugs, pull up.",
         description:
-          "From smoky Lagos owambe Jollof, suya, and pepper soup to efo riro, pounded yam, and grocery plugs — Nigerian kitchens as the reason to meet.",
+          "From smoky owambe Jollof, suya, and pepper soup to efo riro, pounded yam, and grocery plugs — kitchens as the reason to meet.",
         image: IMAGES.groups.afroFoodChop,
         imagePosition: "object-[center_65%]",
       },
@@ -224,9 +223,9 @@ export const CONTENT = {
       },
     ],
     showcase: {
-      kicker: "Black and Afro community · Starting in NYC",
+      kicker: "The Afro diaspora · Starting in NYC",
       title: "People, places, and nights across all five boroughs",
-      body: "Whether you just landed or grew up in the city, BawoSocial connects you with Circles that gather on purpose — plus verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, grocery markets, and events right outside your door.",
+      body: "Whether you just landed or grew up in the city, BawoSocial connects you with Circles that gather on purpose — plus verified kitchens, markets, and events right outside your door.",
       tags: [
         "Brooklyn",
         "Harlem & Manhattan",
@@ -236,7 +235,7 @@ export const CONTENT = {
         "Caribbean NYC",
         "Faith & Reflection NYC",
       ],
-      imageAlt: "BawoSocial Black and Afro community artwork for New York City",
+      imageAlt: "BawoSocial Afro diaspora community artwork for New York City",
     },
   },
 
@@ -246,7 +245,7 @@ export const CONTENT = {
       name: "Brooklyn",
       tag: "Crown Heights · Bed-Stuy · Flatbush · Downtown BK",
       spotsCount: "48+ Verified Spots",
-      highlight: "BUKA, suya nights, Nigerian creatives & rooftop linkups",
+      highlight: "BUKA, suya nights, creatives & rooftop linkups",
     },
     {
       name: "Manhattan & Harlem",
@@ -258,7 +257,7 @@ export const CONTENT = {
       name: "Queens",
       tag: "Jamaica · Laurelton · Astoria · Long Island City",
       spotsCount: "32+ Verified Spots",
-      highlight: "Nigerian kitchens, Caribbean spots, grocery markets & family hubs",
+      highlight: "Kitchens, markets & family hubs",
     },
     {
       name: "The Bronx",
@@ -277,7 +276,7 @@ export const CONTENT = {
   // Join BawoSocial — stay on joinbawo.com
   earlyAccess: {
     title: "Join BawoSocial.",
-    titleHighlight: "For Black and Afro community.",
+    titleHighlight: "A home for the Afro diaspora.",
     subtitle: "Culture hub · Community Circles · Partner with us",
     benefits: [
       {
@@ -288,17 +287,17 @@ export const CONTENT = {
       {
         title: "Partner with BawoSocial",
         description:
-          "Own a Nigerian restaurant, Caribbean kitchen, buka, lounge, salon, market, or service? Use Partner with us to sign in and manage your verified profile.",
+          "Own a restaurant, kitchen, lounge, salon, market, or service? Use Partner with us to sign in and manage your verified profile.",
       },
       {
         title: "Stay close to your people",
         description:
-          "Leave your email to join BawoSocial updates as we grow with Black and Afro community across NYC.",
+          "Leave your email to join BawoSocial updates as we grow with the Afro diaspora across NYC.",
       },
     ],
     cta: "Join BawoSocial",
     missionText:
-      "For Black and Afro community in the city, starting with deep roots across all five boroughs of New York.",
+      "A home for the Afro diaspora in the city, starting with deep roots across all five boroughs of New York.",
   },
 
   // Origin Story Section
@@ -325,7 +324,7 @@ export const CONTENT = {
       {
         title: "Verified spots",
         description:
-          "Save and find restaurants, services, and shops near you — including Nigerian restaurants and Caribbean kitchens.",
+          "Save and find restaurants, services, and shops near you — kitchens and spots that feel like home.",
       },
       {
         title: "Owambe & Events",
@@ -346,13 +345,13 @@ export const CONTENT = {
   // Testimonials Section
   testimonials: {
     title: "What We're Building For",
-    subtitle: "Voices from Black and Afro community across New York City",
+    subtitle: "Voices from the Afro diaspora across New York City",
     reviews: [
       {
         name: "Adaora O.",
         role: "Crown Heights, Brooklyn",
         quote:
-          "Finally one place where our Nigerian restaurants, weekend events, and Circles actually live together without noise.",
+          "Finally one place where our restaurants, weekend events, and Circles actually live together without noise.",
         avatar: IMAGES.testimonials.adaora,
       },
       {
@@ -374,10 +373,10 @@ export const CONTENT = {
 
   // Global Reach Section
   globalReach: {
-    title: "Black and Afro community across all 5 boroughs.",
+    title: "The Afro diaspora across all 5 boroughs.",
     subtitle: "People, places, and nights — borough by borough.",
     description:
-      "Starting with Circles, events, and verified spots — including Nigerian restaurants, bukas, Caribbean kitchens, and grocery markets — across Brooklyn, Harlem, Queens, The Bronx, and Staten Island.",
+      "Starting with Circles, events, and verified spots — kitchens, markets, and gathering places — across Brooklyn, Harlem, Queens, The Bronx, and Staten Island.",
     cities: [
       { name: "Brooklyn", country: "🇺🇸" },
       { name: "Harlem", country: "🇺🇸" },
@@ -389,18 +388,18 @@ export const CONTENT = {
   },
 
   inAppFeatureCaptions: [
-    "Explore Map: Verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, markets, salons, and services in NYC.",
+    "Explore Map: Verified kitchens, markets, salons, and services in NYC.",
     "Ask AI: Instant recommendations for dining, nightlife, groceries, and NYC intel.",
-    "Community Circles: New to NYC, Safe Space for the Girls, Brotherhood NYC, Nigerian Food & Chop NYC — purpose, people, next hang.",
+    "Community Circles: New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC — purpose, people, next hang.",
     "Curated Events: Afrobeats nights, Owambe parties, supper clubs, and professional mixers.",
-    "Partner with us: Claim your listing, update hours & photos, and reach Black and Afro community on BawoSocial.",
+    "Partner with us: Claim your listing, update hours & photos, and reach the Afro diaspora on BawoSocial.",
   ],
 
   // Final CTA Section
   finalCta: {
     title: "Join BawoSocial or Partner with us.",
     subtitle:
-      "Stay with the culture hub for Black and Afro community in NYC, or Partner with BawoSocial to manage your verified listing.",
+      "Stay with the culture hub for the Afro diaspora in NYC, or Partner with BawoSocial to manage your verified listing.",
     cta: "Join BawoSocial",
     ctaSecondary: "Join BawoSocial",
   },
@@ -411,12 +410,12 @@ export const CONTENT = {
       {
         question: "What is BawoSocial?",
         answer:
-          "The culture hub for Black and Afro community in the city, starting across all 5 boroughs of NYC. Find people, places, and nights that feel like home — Circles, events, verified spots, and Ask AI.",
+          "A home for the Afro diaspora in the city, starting across all 5 boroughs of NYC. Find people, places, and nights that feel like home — Circles, events, verified spots, and Ask AI.",
       },
       {
         question: "Who is BawoSocial for?",
         answer:
-          "Black and Afro community in NYC — African American, West African, Caribbean, Afro-Latino, mixed, and friends of the culture. Come for community, friendship, faith, nightlife, or professional life. BawoSocial is not a dating app. If you own a Nigerian restaurant, Caribbean kitchen, lounge, salon, or service, Partner with us so the community can find you.",
+          "BawoSocial brings the Afro diaspora together in one home — Caribbean, East African, West African, and Afro-Latin communities, and everyone who shares this culture. Come for community, friendship, faith, nightlife, or professional life. BawoSocial is not a dating app. If you own a kitchen, lounge, salon, or service the community loves, Partner with us so people can find you.",
       },
       {
         question: "How do businesses partner with BawoSocial or claim their listing?",
@@ -426,17 +425,17 @@ export const CONTENT = {
       {
         question: "How do I join BawoSocial?",
         answer:
-          "Use Join BawoSocial anywhere on this page to stay on joinbawo.com and leave your email. You will hear from us as BawoSocial grows with Black and Afro community across NYC.",
+          "Use Join BawoSocial anywhere on this page to stay on joinbawo.com and leave your email. You will hear from us as BawoSocial grows with the Afro diaspora across NYC.",
       },
       {
         question: "What businesses are on the BawoSocial Explore Map?",
         answer:
-          "Our Explore Map and Resource Directory feature verified Nigerian restaurants, Caribbean kitchens, bukas, suya spots, lounges, grocery stores, braiding salons, barbershops, churches, mosques, shipping/cargo companies, and legal/immigration services across New York City.",
+          "Our Explore Map and Resource Directory feature verified kitchens, markets, lounges, grocery stores, braiding salons, barbershops, churches, mosques, shipping/cargo companies, and legal/immigration services across New York City.",
       },
       {
         question: "How is BawoSocial different from generic social apps or WhatsApp groups?",
         answer:
-          "WhatsApp is for chats. Circles on BawoSocial are community spaces: why we meet, who’s coming, and the next hang. Pair that with a searchable map of verified spots (Nigerian restaurants, Caribbean kitchens, and more) and this week’s events — without hunting through group threads.",
+          "WhatsApp is for chats. Circles on BawoSocial are community spaces: why we meet, who’s coming, and the next hang. Pair that with a searchable map of verified spots and this week’s events — without hunting through group threads.",
       },
     ],
   },
@@ -445,7 +444,7 @@ export const CONTENT = {
   footer: {
     brand: "BawoSocial",
     tagline:
-      "Connecting Black and Afro community in New York City through culture, Circles, curated events, and verified spots — including Nigerian restaurants and Caribbean kitchens.",
+      "Connecting the Afro diaspora in New York City through culture, Circles, curated events, and verified spots that feel like home.",
     sections: {
       quickLinks: {
         title: "Quick Links",
@@ -470,14 +469,14 @@ export const CONTENT = {
         ],
       },
     },
-    copyright: "2026 BawoSocial. For Black and Afro community · Starting in NYC.",
+    copyright: "2026 BawoSocial. A home for the Afro diaspora · Starting in NYC.",
   },
 
   // Email Signup
   emailSignup: {
     title: "Join BawoSocial",
     subtitle:
-      "Stay connected as BawoSocial grows with Black and Afro community across NYC",
+      "Stay connected as BawoSocial grows with the Afro diaspora across NYC",
     placeholder: "Enter your email address",
     cta: "Join BawoSocial",
     success: "Thanks! You're on the BawoSocial list.",
@@ -488,7 +487,7 @@ export const CONTENT = {
   waitlist: {
     title: "Join BawoSocial",
     subtitle:
-      "Stay connected as BawoSocial grows with Black and Afro community across NYC",
+      "Stay connected as BawoSocial grows with the Afro diaspora across NYC",
     button: "Join BawoSocial",
     success: "Thanks! You're on the BawoSocial list.",
     error: "Please enter a valid email address.",

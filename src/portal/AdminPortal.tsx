@@ -24,6 +24,7 @@ import {
   isAffiliateSchemaPendingError,
 } from "./eventAffiliate";
 import GrowthPanel from "./GrowthPanel";
+import EventsPanel from "./events/EventsPanel";
 import type { PortalTab } from "./PortalLayout";
 import { EmptyState, MetricCard } from "./PortalUi";
 import type {
@@ -32,6 +33,8 @@ import type {
   EventAffiliateFields,
   EventAffiliateSource,
   EventSubmission,
+  ManagedEvent,
+  ManagedEventInput,
   PlatformUser,
 } from "./types";
 
@@ -39,12 +42,20 @@ type AdminPortalProps = {
   data: AdminOverview;
   activeTab: PortalTab;
   busy: boolean;
+  managedEvents: ManagedEvent[];
   onAction: (action: AdminAction, successMessage: string) => Promise<boolean>;
   onUploadGroupImage: (groupId: string, file: File) => Promise<string>;
   onConnectInstagram: () => Promise<void>;
   onUploadSocialMedia: (contentId: string, file: File) => Promise<void>;
   onQueueSocialPublish: (contentId: string, scheduledFor: string) => Promise<boolean>;
   onScheduleTikTok: (contentId: string, scheduledFor: string) => Promise<boolean>;
+  onRefreshManagedEvents: () => Promise<void>;
+  onSaveManagedEvent: (
+    input: ManagedEventInput,
+    eventId?: string,
+  ) => Promise<boolean>;
+  onDuplicateManagedEvent: (eventId: string) => Promise<boolean>;
+  onUploadEventCover: (eventId: string, file: File) => Promise<string | null>;
 };
 
 const formatDate = (value: string | null) =>
@@ -66,12 +77,17 @@ export default function AdminPortal({
   data,
   activeTab,
   busy,
+  managedEvents,
   onAction,
   onUploadGroupImage,
   onConnectInstagram,
   onUploadSocialMedia,
   onQueueSocialPublish,
   onScheduleTikTok,
+  onRefreshManagedEvents,
+  onSaveManagedEvent,
+  onDuplicateManagedEvent,
+  onUploadEventCover,
 }: AdminPortalProps) {
   const [query, setQuery] = useState("");
   const [editingGroupId, setEditingGroupId] = useState<string | null>(null);
@@ -424,13 +440,22 @@ export default function AdminPortal({
     };
 
     return (
-      <section className="portal-panel">
-        <div className="portal-panel-heading">
-          <div>
-            <span className="portal-kicker">Culture Hub moderation</span>
-            <h2>Submitted &amp; created events</h2>
+      <div className="events-tab-stack">
+        <EventsPanel
+          busy={busy}
+          events={managedEvents}
+          onRefresh={onRefreshManagedEvents}
+          onSave={onSaveManagedEvent}
+          onDuplicate={onDuplicateManagedEvent}
+          onUploadCover={onUploadEventCover}
+        />
+        <section className="portal-panel">
+          <div className="portal-panel-heading">
+            <div>
+              <span className="portal-kicker">Moderation queue</span>
+              <h2>Submitted &amp; created events</h2>
+            </div>
           </div>
-        </div>
         {showSchemaBanner && (
           <div className="portal-alert is-warning" role="status">
             Affiliate ticket fields are available here. Saving will activate once
@@ -600,6 +625,7 @@ export default function AdminPortal({
           ))}
         </div>
       </section>
+      </div>
     );
   }
 

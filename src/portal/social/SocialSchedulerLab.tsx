@@ -24,7 +24,7 @@ const fixtureItems: SocialContentItem[] = [
     goal: "engagement",
     hook: "When the pot comes off the fire,",
     caption:
-      "the whole block already knows. Tag the cousin who brings the best plantain. #BawoSocial #NYCNaija #Jollof",
+      "the whole block already knows. Tag the cousin who brings the best plantain. #BawoSocial #Jollof",
     call_to_action: "Download BawoSocial and find your people in NYC.",
     owner_name: "Content",
     scheduled_for: hours(26),
@@ -109,7 +109,7 @@ const fixtureItems: SocialContentItem[] = [
     content_type: "short_video",
     status: "idea",
     goal: "vendors",
-    hook: "Three Nigerian owned shops you keep walking past.",
+    hook: "Three shops you keep walking past.",
     caption: "Draft only. Media coming soon. #BawoSocial",
     call_to_action: "Claim your shop on BawoSocial.",
     owner_name: "Partnerships",

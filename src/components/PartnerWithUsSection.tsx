@@ -2,10 +2,10 @@ import { Building2, Handshake, Home, Package, Scale, Store } from "lucide-react"
 import { CONTENT } from "../constants/content";
 
 const audiences = [
-  { label: "Nigerian restaurants, bukas & suya lounges", Icon: Home },
+  { label: "Restaurants, kitchens & nightlife", Icon: Home },
   { label: "Braiding salons, barbers, gele & fashion", Icon: Store },
   { label: "Immigration, legal, tax & healthcare pros", Icon: Scale },
-  { label: "African food markets & Lagos cargo", Icon: Package },
+  { label: "Food markets & cargo", Icon: Package },
 ] as const;
 
 export default function PartnerWithUsSection() {

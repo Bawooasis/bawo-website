@@ -125,7 +125,7 @@ async function prerender() {
       () => {
         const h1 = document.querySelector("h1");
         const text = h1?.textContent || "";
-        return text.includes("Black and Afro") && text.includes("in the city");
+        return text.includes("Afro diaspora") && text.includes("comes together");
       },
       { timeout: 60_000 },
     );
@@ -151,7 +151,7 @@ async function prerender() {
       .trim();
 
     const rootText = await page.locator("#root").innerText();
-    if (!rootText.includes("Black and Afro") || !rootText.includes("Circles")) {
+    if (!rootText.includes("Afro diaspora") || !rootText.includes("Circles")) {
       throw new Error("Prerender output missing hero copy in #root");
     }
     if (!cleaned.includes('id="root"') || !cleaned.includes("bawo-hero-cinematic__title")) {
@@ -173,7 +173,7 @@ async function prerender() {
         timeout: 90_000,
       });
       await nycPage.waitForFunction(
-        () => (document.querySelector("h1")?.textContent || "").includes("Nigerian"),
+        () => (document.querySelector("h1")?.textContent || "").includes("Afro diaspora"),
         { timeout: 45_000 },
       );
       const nycHtml = await nycPage.content();

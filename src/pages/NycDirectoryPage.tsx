@@ -182,7 +182,7 @@ export default function NycDirectoryPage() {
           NYC Culture Directory
         </p>
         <h1>
-          <span className="dir-gold-text">Nigerian &amp; Afro NYC,</span> all in
+          <span className="dir-gold-text">The Afro diaspora in NYC,</span> all in
           one place.
         </h1>
         <p>

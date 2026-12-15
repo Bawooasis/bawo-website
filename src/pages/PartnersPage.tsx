@@ -17,7 +17,7 @@ const TABS: PartnerTab[] = [
   {
     id: "promoter",
     label: "Promoters & DJs",
-    headline: "Fill rooms with Nigerians & Afro NYC who already care about the culture.",
+    headline: "Fill rooms with people who already care about the culture.",
     benefits: [
       "Partner link + QR for flyers, stories, and door lists",
       "Event pages on joinbawo.com with ticket tracking",
@@ -42,7 +42,7 @@ const TABS: PartnerTab[] = [
   {
     id: "venue",
     label: "Restaurants / salons / stores",
-    headline: "Turn directory discovery into regulars who already cook, braid, and shop Naija.",
+    headline: "Turn directory discovery into regulars who already cook, braid, and shop here.",
     benefits: [
       "Claimed listing with accurate hours and photos",
       "Partner link for Instagram bio and table tents",
@@ -81,7 +81,7 @@ const TABS: PartnerTab[] = [
     faq: [
       {
         q: "Which schools are welcome?",
-        a: "Any NYC-area Nigerian / African student or alumni society. Start where your members already gather.",
+        a: "Any NYC-area student or alumni society in the Afro diaspora. Start where your members already gather.",
       },
       {
         q: "Can multiple officers share the link?",
@@ -130,7 +130,7 @@ export default function PartnersPage() {
   }, [sampleLink]);
 
   // Hide fixed bottom chrome while the Kit preview QR is in the viewport so
-  // share / X controls never cover the scannable area (desktop + mobile).
+  // share / copy controls never cover the scannable area (desktop + mobile).
   useEffect(() => {
     const page = document.querySelector(".dir-page");
     const target = kitRef.current;
@@ -202,7 +202,7 @@ export default function PartnersPage() {
           Partner with BawoSocial
         </p>
         <h1>
-          Grow with the <span className="dir-gold-text">NYC Nigerian &amp; Afro</span>{" "}
+          Grow with the <span className="dir-gold-text">NYC Afro diaspora</span>{" "}
           community.
         </h1>
         <p>
@@ -393,13 +393,6 @@ export default function PartnersPage() {
         >
           {copied ? "Copied" : "Copy"}
         </button>
-        <a
-          href={`https://twitter.com/intent/tweet?text=${encodeURIComponent("Partner with BawoSocial NYC")}&url=${encodeURIComponent(sampleLink)}`}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Post on X
-        </a>
       </div>
     </DirectoryShell>
   );

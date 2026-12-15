@@ -21,7 +21,7 @@ export const AFFILIATE_DISCLOSURE_PAGE = {
     },
     {
       heading: "Editorial independence",
-      body: "BawoSocial curates events for the Nigerian community in the diaspora, starting in NYC. Affiliate relationships do not change our commitment to featuring real community gatherings. We may still highlight events with no affiliate arrangement.",
+      body: "BawoSocial curates events for the Afro diaspora, starting in NYC. Affiliate relationships do not change our commitment to featuring real community gatherings. We may still highlight events with no affiliate arrangement.",
     },
     {
       heading: "Questions",
@@ -45,7 +45,7 @@ export const PRIVACY_PAGE = {
     {
       heading: "Who we are",
       paragraphs: [
-        "BawoSocial is a culture hub for Nigerians in the diaspora, starting across New York City. Our website and app help people discover Nigerian owned businesses, Community Circles, events, and community resources.",
+        "BawoSocial is a home for the Afro diaspora, starting across New York City. Our website and app help people discover businesses, Community Circles, events, and community resources that feel like home.",
         `Questions about privacy: ${SUPPORT_EMAIL}.`,
       ],
     },
@@ -145,7 +145,7 @@ export const TERMS_PAGE = {
     {
       heading: "The service",
       paragraphs: [
-        "BawoSocial helps Nigerians in the diaspora discover businesses, Community Circles, events, and culture, starting in New York City. Features may change as we improve the product.",
+        "BawoSocial helps the Afro diaspora discover businesses, Community Circles, events, and culture, starting in New York City. Features may change as we improve the product.",
       ],
     },
     {

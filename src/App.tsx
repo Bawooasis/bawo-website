@@ -20,6 +20,7 @@ import SiteLogo from "./components/SiteLogo";
 import { TAILWIND_COLORS } from "./constants/colors";
 import { CONTENT } from "./constants/content";
 import { IMAGES } from "./constants/images";
+import { SOCIAL_LINKS } from "./constants/social";
 import { AFFILIATE_DISCLOSURE_LINE } from "./constants/legal";
 import { scrollToWaitlist } from "./utils/scrollToWaitlist";
 
@@ -205,7 +206,7 @@ function App() {
               <div className="bawo-hero-cinematic__copy-col">
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/40 bg-[#1C132B]/75 px-3.5 py-1.5 text-sm font-bold tracking-wide text-[#F7E7C4] backdrop-blur-xl mb-1">
                   <Sparkles className="h-3.5 w-3.5 text-[#D6B26A]" aria-hidden />
-                  <span>BawoSocial · Black and Afro community in NYC</span>
+                  <span>{CONTENT.hero.kicker}</span>
                 </div>
                 <h1 ref={headlineRef} className="bawo-hero-cinematic__title font-display">
                   {CONTENT.hero.title.lead}
@@ -552,30 +553,17 @@ function App() {
                   {CONTENT.footer.tagline}
                 </p>
                 <div className="flex justify-center md:justify-start gap-4">
-                  <a
-                    href="https://www.instagram.com/bawo.social/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-11 items-center text-[#F7E7C4]/75 hover:text-[#D6B26A] text-sm font-semibold"
-                  >
-                    Instagram
-                  </a>
-                  <a
-                    href="https://www.tiktok.com/@bawosocial"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-11 items-center text-[#F7E7C4]/75 hover:text-[#D6B26A] text-sm font-semibold"
-                  >
-                    TikTok
-                  </a>
-                  <a
-                    href="https://linkedin.com/company/bawoapp"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-11 items-center text-[#F7E7C4]/75 hover:text-[#D6B26A] text-sm font-semibold"
-                  >
-                    LinkedIn
-                  </a>
+                  {SOCIAL_LINKS.map((link) => (
+                    <a
+                      key={link.id}
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-11 items-center text-[#F7E7C4]/75 hover:text-[#D6B26A] text-sm font-semibold"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
                 </div>
               </div>
 

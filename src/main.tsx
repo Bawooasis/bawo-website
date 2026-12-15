@@ -15,6 +15,7 @@ import {
   GrowthPreviewPage,
   PartnerLinkPreviewPage,
 } from './pages/UiPreviewPages.tsx';
+import EventsUiPreview from './portal/events/EventsUiPreview.tsx';
 import './index.css';
 
 const path = window.location.pathname.replace(/\/+$/, '') || '/';
@@ -32,6 +33,10 @@ const isBusinessPath =
   path.startsWith('/businesses/') ||
   hostname.startsWith('business.') ||
   hostname.startsWith('businesses.');
+const eventsUiPreview =
+  path === '/admin/events-ui-preview' &&
+  new URLSearchParams(window.location.search).get('qa') === '1';
+
 const portalMode =
   !isSocialLab &&
   (path === '/admin' || path.startsWith('/admin/') || hostname.startsWith('admin.'))
@@ -97,5 +102,5 @@ const page = isSocialLab ? (
 );
 
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>{page}</StrictMode>
+  <StrictMode>{eventsUiPreview ? <EventsUiPreview /> : page}</StrictMode>
 );

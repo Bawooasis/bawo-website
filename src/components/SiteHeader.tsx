@@ -168,7 +168,7 @@ function SiteHeader({ onJoinClick }: SiteHeaderProps) {
               aria-label="Partner with us"
               data-bawo-header-partner
             >
-              <Building2 className="h-3.5 w-3.5 text-[#D6B26A] shrink-0" aria-hidden />
+              <Building2 className="h-3 w-3 text-[#D6B26A] shrink-0" aria-hidden />
               <span className="bawo-site-header__businesses-chip-label">Partner with us</span>
             </a>
 
