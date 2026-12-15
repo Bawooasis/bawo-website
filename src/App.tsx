@@ -14,7 +14,6 @@ import HeroSecondaryBar from "./components/HeroSecondaryBar";
 import MailchimpSignupRow from "./components/MailchimpSignupRow";
 import MobileAppDownloadRow from "./components/MobileAppDownloadRow";
 import PartnerWithUsSection from "./components/PartnerWithUsSection";
-import HeroParticleField from "./components/ui/HeroParticleField";
 import SiteHeader from "./components/SiteHeader";
 import SiteLogo from "./components/SiteLogo";
 import { TAILWIND_COLORS } from "./constants/colors";
@@ -171,12 +170,11 @@ function App() {
   return (
     <div className="min-h-screen relative">
       <div className="fixed inset-0 z-0 bawo-page-bg-base" aria-hidden />
-      <HeroParticleField className="bawo-particle-field--site" />
 
       <SiteHeader onJoinClick={scrollToWaitlist} />
 
       <div className="bawo-page-shell relative z-10 bg-transparent min-h-screen overflow-x-clip pb-[var(--bawo-mobile-sticky-cta-height)] sm:pb-0">
-        {/* Hero — cinematic particle field */}
+        {/* Hero */}
         <section
           ref={heroRef}
           className="bawo-hero-section bawo-hero-cinematic relative flex min-h-[100dvh] flex-col overflow-hidden"

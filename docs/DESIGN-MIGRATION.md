@@ -5,8 +5,6 @@
 **Website:** [joinbawo.com](https://joinbawo.com)  
 **Last updated:** Nov 2026 — **Outfit** is the only BawoSocial typeface (weights 400–700).  
 
-See also: [`docs/globe-animation.md`](./globe-animation.md) for the WebGL particle globe.
-
 ### Build 165 tokens (canonical)
 
 | Role | Hex |

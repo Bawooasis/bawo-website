@@ -12,7 +12,6 @@ export default defineConfig({
       output: {
         manualChunks: {
           gsap: ['gsap', 'gsap/ScrollTrigger'],
-          three: ['three'],
         },
       },
     },
