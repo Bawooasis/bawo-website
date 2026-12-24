@@ -7,6 +7,7 @@ import bawoSocialWordmarkDeep from "../assets/images/bawosocial-logo-deep.png";
 import emekaImage from "../assets/images/Emeka.jpg";
 import fatimaImage from "../assets/images/Fatima.jpg";
 import newSplashScreen from "../assets/images/new-splash-screen.jpg";
+import exploreEatPhone from "../assets/images/phone-explore-eat-860.webp";
 
 // Community Circles cover images
 import groupWellnessGoldenHour from "../assets/images/groups/wellness-golden-hour.jpg";
@@ -16,10 +17,10 @@ import groupAfroFoodChop from "../assets/images/groups/afro-food-chop.jpg";
 import groupBrotherhoodNyc from "../assets/images/groups/brotherhood-nyc.jpg";
 
 // Borough images — pinned covers from Circles/network polish (#23)
-import bx06 from "../assets/images/bronx/bx-06.png";
-import bkBrooklyn02 from "../assets/images/brooklyn/bk-02.png";
+import bx06 from "../assets/images/bronx/bx-09.png";
+import bkBrooklyn02 from "../assets/images/brooklyn/bk-05.png";
 import hm06 from "../assets/images/harlem/hm-06.png";
-import qn06 from "../assets/images/queens/qn-06.png";
+import qn06 from "../assets/images/queens/qn-03.png";
 import si01 from "../assets/images/staten/si-01.png";
 import nj01 from "../assets/images/newjersey/nj-01.jpg";
 // Inside the App Images — Alexander approved framed phones (webshots Nov 2026)
@@ -37,18 +38,18 @@ import heroAppEventsJpg860 from "../assets/images/hero-app-events-mockup-860.jpg
 import heroAppEventsWebp860 from "../assets/images/hero-app-events-mockup-860.webp";
 import heroAppEventsAvif860 from "../assets/images/hero-app-events-mockup-860.avif";
 
-import phoneCommunityJpg from "../assets/images/phone-community.jpg";
-import phoneCommunityJpg860 from "../assets/images/phone-community-860.jpg";
-import phoneCommunityJpg645 from "../assets/images/phone-community-645.jpg";
-import phoneCommunityJpg430 from "../assets/images/phone-community-430.jpg";
-import phoneCommunityWebp from "../assets/images/phone-community.webp";
-import phoneCommunityWebp860 from "../assets/images/phone-community-860.webp";
-import phoneCommunityWebp645 from "../assets/images/phone-community-645.webp";
-import phoneCommunityWebp430 from "../assets/images/phone-community-430.webp";
-import phoneCommunityAvif from "../assets/images/phone-community.avif";
-import phoneCommunityAvif860 from "../assets/images/phone-community-860.avif";
-import phoneCommunityAvif645 from "../assets/images/phone-community-645.avif";
-import phoneCommunityAvif430 from "../assets/images/phone-community-430.avif";
+import phoneCommunityJpg from "../assets/images/phone-explore-shop.jpg";
+import phoneCommunityJpg860 from "../assets/images/phone-explore-shop-860.jpg";
+import phoneCommunityJpg645 from "../assets/images/phone-explore-shop-645.jpg";
+import phoneCommunityJpg430 from "../assets/images/phone-explore-shop-430.jpg";
+import phoneCommunityWebp from "../assets/images/phone-explore-shop.webp";
+import phoneCommunityWebp860 from "../assets/images/phone-explore-shop-860.webp";
+import phoneCommunityWebp645 from "../assets/images/phone-explore-shop-645.webp";
+import phoneCommunityWebp430 from "../assets/images/phone-explore-shop-430.webp";
+import phoneCommunityAvif from "../assets/images/phone-explore-shop.avif";
+import phoneCommunityAvif860 from "../assets/images/phone-explore-shop-860.avif";
+import phoneCommunityAvif645 from "../assets/images/phone-explore-shop-645.avif";
+import phoneCommunityAvif430 from "../assets/images/phone-explore-shop-430.avif";
 
 import phoneEventsJpg from "../assets/images/phone-events.jpg";
 import phoneEventsJpg860 from "../assets/images/phone-events-860.jpg";
@@ -266,6 +267,8 @@ const appFeatureScreens = [
 
 export const IMAGES = {
   newSplashScreen,
+  /** Real Explore · Eat screen (Dec 16 build) used in the Circles section in place of the AI globe artwork. */
+  exploreEatPhone,
 
   groups: {
     newToNyc: groupNewToNyc,

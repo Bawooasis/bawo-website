@@ -14,13 +14,13 @@ const SCREENS = [
     alt: "BawoSocial Explore Map with BUKA place card and Directions 5.5 mi",
   },
   {
-    badge: "Community Spaces · Discover",
-    title: "NYC Community Lounge",
+    badge: "Explore · Shop",
+    title: "African groceries, beauty & shops",
     caption:
-      "Find your people in Discover with Circles like NYC Community Lounge — purpose, laughs, and absolutely no pressure.",
+      "Find markets like Small Mommi and Ecowas African Food Market in Brooklyn, with directions in one tap.",
     image: IMAGES.showcase.community,
     imageShot: IMAGES.showcase.communityShot,
-    alt: "BawoSocial Community screen showing NYC Community Lounge with Join",
+    alt: "BawoSocial Explore Shop screen listing African markets in East New York, Bed-Stuy and Bushwick, Brooklyn",
   },
   {
     badge: "Community Circles · Careers",
