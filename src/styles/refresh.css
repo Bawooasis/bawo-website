@@ -251,10 +251,15 @@ html:has(.bawo-refresh) {
 }
 
 /* One consistent vertical rhythm for every section after the hero */
-.bawo-refresh .bawo-page-shell > section:not(.bawo-hero-section),
-.bawo-refresh .bawo-page-shell > div.section-contain {
+.bawo-refresh .bawo-page-shell > section:not(.bawo-hero-section) {
   padding-top: clamp(2.75rem, 6vw, 5rem) !important;
   padding-bottom: clamp(2.75rem, 6vw, 5rem) !important;
+}
+
+/* Partner block: its wrapper and inner section both padded; keep one */
+.bawo-refresh .bawo-page-shell > div.section-contain {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
 }
 
 .bawo-refresh .bawo-page-shell > section:not(.bawo-hero-section) > .container {
@@ -357,13 +362,19 @@ html:has(.bawo-refresh) {
 
 /* ---------- Mobile: less padding, bigger tap targets ---------- */
 @media (max-width: 639px) {
-  .bawo-refresh .bawo-page-shell > section:not(.bawo-hero-section),
-  .bawo-refresh .bawo-page-shell > div.section-contain {
+  .bawo-refresh .bawo-page-shell > section:not(.bawo-hero-section) {
     padding-top: 2.5rem !important;
     padding-bottom: 2.5rem !important;
   }
 
   .bawo-refresh .glass-card {
     border-radius: 1.25rem;
+  }
+}
+
+/* Hero: no need for a full 100vh on tall screens */
+@media (min-width: 1024px) {
+  .bawo-refresh .bawo-hero-section {
+    min-height: min(100dvh, 54rem) !important;
   }
 }

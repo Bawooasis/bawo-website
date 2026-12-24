@@ -23,13 +23,13 @@ const SCREENS = [
     alt: "BawoSocial Explore Shop screen listing African markets in East New York, Bed-Stuy and Bushwick, Brooklyn",
   },
   {
-    badge: "Community Circles · Careers",
-    title: "NYC Jobs & Career Network",
+    badge: "Explore Map · Harlem",
+    title: "Harlem on the map",
     caption:
-      "Join the professional Circle — jobs, hiring, and growth with your people.",
+      "Gold pins for kitchens and lounges around 125th Street, with ratings and distance at a glance.",
     image: IMAGES.showcase.circleFeed,
     imageShot: IMAGES.showcase.jobsShot,
-    alt: "BawoSocial Community Circles screen featuring NYC Jobs & Career Network",
+    alt: "BawoSocial Explore map of Harlem with gold place pins and a Harlem Suya & Salad card rated 4.3",
   },
 ] as const;
 
