@@ -58,8 +58,8 @@ export const CONTENT = {
     nextPreview: [
       {
         kicker: "Explore map",
-        title: "140+ spots we’ve checked",
-        badge: "140+ verified spots",
+        title: "Spots we’ve checked across NYC",
+        badge: "140+ and counting",
         liveMetric: "Brooklyn, Harlem, Queens, the Bronx, Staten Island",
         highlights: [
           "Brooklyn Suya Spot and BUKA, with ratings and directions",
