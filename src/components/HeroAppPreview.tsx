@@ -28,7 +28,7 @@ export default function HeroAppPreview({
             webpSrcSet={shot.webpSrcSet}
             avifSrcSet={shot.avifSrcSet}
             sizes={shot.sizes}
-            alt="BawoSocial Community screen showing NYC Community Lounge with Join on iPhone"
+            alt="BawoSocial Events screen with a Spotlight event, Afrobeats filter and tickets on iPhone"
             width={HERO_WIDTH}
             height={HERO_HEIGHT}
             className="bawo-app-screen__img"

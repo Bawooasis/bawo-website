@@ -30,12 +30,12 @@ import appAskAiScreen from "../assets/images/app-concierge.jpg";
 import appEventsScreen from "../assets/images/app-events-screen.jpg";
 import appExploreScreen from "../assets/images/app-resources-full.jpg";
 
-import heroAppCommunityJpg from "../assets/images/hero-app-community-mockup.jpg";
-import heroAppCommunityWebp from "../assets/images/hero-app-community-mockup.webp";
-import heroAppCommunityAvif from "../assets/images/hero-app-community-mockup.avif";
-import heroAppCommunityJpg860 from "../assets/images/hero-app-community-mockup-860.jpg";
-import heroAppCommunityWebp860 from "../assets/images/hero-app-community-mockup-860.webp";
-import heroAppCommunityAvif860 from "../assets/images/hero-app-community-mockup-860.avif";
+import heroAppEventsJpg from "../assets/images/hero-app-events-mockup.jpg";
+import heroAppEventsWebp from "../assets/images/hero-app-events-mockup.webp";
+import heroAppEventsAvif from "../assets/images/hero-app-events-mockup.avif";
+import heroAppEventsJpg860 from "../assets/images/hero-app-events-mockup-860.jpg";
+import heroAppEventsWebp860 from "../assets/images/hero-app-events-mockup-860.webp";
+import heroAppEventsAvif860 from "../assets/images/hero-app-events-mockup-860.avif";
 
 import phoneCommunityJpg from "../assets/images/phone-community.jpg";
 import phoneCommunityJpg860 from "../assets/images/phone-community-860.jpg";
@@ -244,12 +244,12 @@ const startCircleShot = shot(
 );
 
 const heroShot: AppScreenshotSources = {
-  jpg: heroAppCommunityJpg,
-  webp: heroAppCommunityWebp,
-  avif: heroAppCommunityAvif,
-  jpgSrcSet: `${heroAppCommunityJpg860} 860w, ${heroAppCommunityJpg} 1070w`,
-  webpSrcSet: `${heroAppCommunityWebp860} 860w, ${heroAppCommunityWebp} 1070w`,
-  avifSrcSet: `${heroAppCommunityAvif860} 860w, ${heroAppCommunityAvif} 1070w`,
+  jpg: heroAppEventsJpg,
+  webp: heroAppEventsWebp,
+  avif: heroAppEventsAvif,
+  jpgSrcSet: `${heroAppEventsJpg860} 860w, ${heroAppEventsJpg} 1070w`,
+  webpSrcSet: `${heroAppEventsWebp860} 860w, ${heroAppEventsWebp} 1070w`,
+  avifSrcSet: `${heroAppEventsAvif860} 860w, ${heroAppEventsAvif} 1070w`,
   width: 1070,
   height: 2242,
   sizes: "(max-width: 1024px) 55vw, 420px",
@@ -288,7 +288,7 @@ export const IMAGES = {
 
   // App Preview/Demo Images
   previews: {
-    /** NYC Community Lounge — hero phone (eager LCP). */
+    /** Events tab from fellowship deck v4 — hero phone (eager LCP). */
     main: heroShot.jpg,
     mainShot: heroShot,
     splash: newSplashScreen,
