@@ -22,6 +22,7 @@ import { IMAGES } from "./constants/images";
 import { SOCIAL_LINKS } from "./constants/social";
 import { AFFILIATE_DISCLOSURE_LINE } from "./constants/legal";
 import { scrollToWaitlist } from "./utils/scrollToWaitlist";
+import "./styles/refresh.css";
 
 const BOROUGH_NODE_IMAGES = [
   IMAGES.globalReach.brooklyn,
@@ -169,7 +170,7 @@ function App() {
   }, []);
 
   return (
-    <div className="min-h-screen relative">
+    <div className="bawo-refresh min-h-screen relative">
       <div className="fixed inset-0 z-0 bawo-page-bg-base" aria-hidden />
 
       <SiteHeader onJoinClick={scrollToWaitlist} />
@@ -225,6 +226,14 @@ function App() {
                     <span>Partner with us</span>
                   </a>
                 </div>
+                <ul className="bawo-hero-proof" aria-label="BawoSocial at a glance">
+                  {["140+ verified NYC spots", "5 boroughs + NJ", "Circles with a purpose"].map((item) => (
+                    <li key={item} className="bawo-hero-proof__item">
+                      <span className="bawo-hero-proof__dot" aria-hidden />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
               <div ref={mockupRef} className="bawo-hero-cinematic__phone">
                 <HeroAppPreview className="bawo-hero-mockup--compact" />

@@ -1,0 +1,227 @@
+/*
+ * BawoSocial homepage refresh (Dec 2026)
+ * A modern, sleek layer on top of index.css. Scoped to `.bawo-refresh`
+ * (the homepage root in App.tsx) so portal, /nyc and legal pages are untouched.
+ * Remove the class in App.tsx to roll the whole look back in one line.
+ */
+
+/* ---------- Page canvas: deep plum with soft gold and violet light ---------- */
+.bawo-refresh .bawo-page-bg-base {
+  background-color: #0b0811;
+  background-image:
+    radial-gradient(60% 45% at 78% 18%, rgba(214, 178, 106, 0.16) 0%, transparent 62%),
+    radial-gradient(50% 40% at 12% 8%, rgba(122, 74, 168, 0.18) 0%, transparent 60%),
+    radial-gradient(70% 50% at 50% 110%, rgba(160, 118, 54, 0.12) 0%, transparent 65%),
+    linear-gradient(180deg, #07050b 0%, #0e0a14 40%, #0b0811 100%);
+}
+
+/* Fine grain so large dark areas don't band */
+.bawo-refresh .bawo-page-bg-base::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.9) 0.5px, transparent 0.6px);
+  background-size: 3px 3px;
+}
+
+.bawo-refresh ::selection {
+  background: rgba(214, 178, 106, 0.35);
+  color: #fff;
+}
+
+.bawo-refresh :focus-visible {
+  outline: 2px solid #e9cf94;
+  outline-offset: 3px;
+  border-radius: 0.5rem;
+}
+
+/* ---------- Hero ---------- */
+.bawo-refresh .bawo-hero-cinematic__title {
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.bawo-refresh .bawo-hero-cinematic__copy {
+  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: rgba(247, 243, 250, 0.74);
+}
+
+/* Gold halo behind the phone */
+.bawo-refresh .bawo-hero-cinematic__phone {
+  position: relative;
+}
+
+.bawo-refresh .bawo-hero-cinematic__phone::before {
+  content: "";
+  position: absolute;
+  inset: 8% -28% 4%;
+  z-index: -1;
+  border-radius: 50%;
+  background:
+    radial-gradient(closest-side, rgba(233, 207, 148, 0.34), rgba(214, 178, 106, 0.12) 55%, transparent 75%);
+  filter: blur(28px);
+  pointer-events: none;
+}
+
+.bawo-refresh .bawo-hero-mockup__device {
+  filter: drop-shadow(0 40px 70px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 1px rgba(233, 207, 148, 0.45));
+}
+
+@media (min-width: 1024px) {
+  .bawo-refresh .bawo-hero-cinematic__phone {
+    transform: rotate(-3deg);
+  }
+}
+
+/* Quick-proof row under the hero buttons */
+.bawo-refresh .bawo-hero-proof {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(247, 231, 196, 0.78);
+}
+
+.bawo-refresh .bawo-hero-proof__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.bawo-refresh .bawo-hero-proof__dot {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 999px;
+  background: #d6b26a;
+  box-shadow: 0 0 10px rgba(214, 178, 106, 0.8);
+}
+
+@media (min-width: 1024px) {
+  .bawo-refresh .bawo-hero-proof {
+    justify-content: flex-start;
+  }
+}
+
+/* Hero buttons: first one reads as the main action */
+.bawo-refresh .bawo-hero-cinematic__footer-actions .bawo-hero-cinematic__pill {
+  min-height: 3rem;
+  padding-inline: 1.4rem;
+  font-size: 0.95rem;
+  border-radius: 999px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.bawo-refresh .bawo-hero-cinematic__footer-actions .bawo-hero-cinematic__pill:first-child {
+  background: linear-gradient(135deg, #f7e7c4 0%, #d6b26a 55%, #a07636 100%);
+  color: #0e0a14;
+  border-color: rgba(247, 231, 196, 0.6);
+  box-shadow: 0 14px 34px rgba(214, 178, 106, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+@media (hover: hover) {
+  .bawo-refresh .bawo-hero-cinematic__footer-actions .bawo-hero-cinematic__pill:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* ---------- Cards: lighter glass, gradient hairline, lift on hover ---------- */
+.bawo-refresh .glass-card {
+  position: relative;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.015) 40%, transparent 100%),
+    rgba(22, 15, 36, 0.62) !important;
+  border: 1px solid rgba(247, 231, 196, 0.1) !important;
+  border-radius: 1.5rem;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+  .bawo-refresh .glass-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(214, 178, 106, 0.4) !important;
+    box-shadow:
+      0 30px 70px rgba(0, 0, 0, 0.42),
+      0 0 0 1px rgba(214, 178, 106, 0.12),
+      0 0 40px rgba(214, 178, 106, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  }
+}
+
+/* Photo cards zoom gently on hover */
+.bawo-refresh #community-circles img {
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (hover: hover) {
+  .bawo-refresh #community-circles li:hover img {
+    transform: scale(1.04);
+  }
+}
+
+/* ---------- Section headings ---------- */
+.bawo-refresh h2.font-display,
+.bawo-refresh h2 {
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+/* Thin gold rule between big sections */
+.bawo-refresh .bawo-scroll-anchor {
+  position: relative;
+}
+
+.bawo-refresh .bawo-scroll-anchor::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(60%, 36rem);
+  height: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, rgba(214, 178, 106, 0.35), transparent);
+  pointer-events: none;
+}
+
+/* Borough rings: softer gold glow */
+.bawo-refresh .bawo-hub-ring {
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.6), 0 0 0 4px rgba(214, 178, 106, 0.08) !important;
+}
+
+/* ---------- Header: crisper glass ---------- */
+.bawo-refresh header {
+  backdrop-filter: blur(18px) saturate(1.5);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+}
+
+/* ---------- Motion safety ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .bawo-refresh *,
+  .bawo-refresh *::before {
+    transition: none !important;
+  }
+
+  .bawo-refresh .bawo-hero-cinematic__phone {
+    transform: none;
+  }
+}
+
+html:has(.bawo-refresh) {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.bawo-refresh) {
+    scroll-behavior: auto;
+  }
+}
