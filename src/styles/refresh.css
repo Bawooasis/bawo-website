@@ -378,3 +378,117 @@ html:has(.bawo-refresh) {
     min-height: min(100dvh, 54rem) !important;
   }
 }
+
+/* ---------- Type and spacing pass (Dec 24): calmer weights, readable measure ---------- */
+.bawo-refresh h1,
+.bawo-refresh h2,
+.bawo-refresh h3 {
+  text-wrap: balance;
+}
+.bawo-refresh p,
+.bawo-refresh li {
+  text-wrap: pretty;
+}
+/* Body copy: normal weight, comfortable line-height, ~62 characters per line */
+.bawo-refresh main section p:not([class*="uppercase"]),
+.bawo-refresh .bawo-page-shell section p:not([class*="uppercase"]) {
+  font-weight: 400;
+  line-height: 1.6;
+}
+.bawo-refresh .bawo-page-shell section p.mx-auto,
+.bawo-refresh .bawo-page-shell section .text-center > p {
+  max-width: 62ch;
+  margin-inline: auto;
+}
+/* h2 sits close to its intro line, then breathes before content */
+.bawo-refresh .bawo-page-shell section h2 + p {
+  margin-top: 0.85rem;
+}
+/* Small labels: sentence case reads less templated than shouting caps */
+.bawo-refresh .bawo-page-shell section [class*="uppercase"][class*="tracking-wider"] {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+.bawo-refresh .bawo-page-shell section .rounded-full[class*="tracking-wide"] {
+  letter-spacing: 0.02em;
+}
+/* Hero intro line: a touch bigger and easier to read */
+.bawo-refresh .bawo-hero-cinematic__copy {
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  line-height: 1.55;
+  color: rgba(247, 243, 250, 0.74);
+  max-width: 34ch;
+}
+/* Card text: consistent inner padding and a clear title-to-body gap */
+.bawo-refresh li.glass-card {
+  padding: clamp(1.1rem, 2.2vw, 1.5rem);
+}
+.bawo-refresh .glass-card > * + p,
+.bawo-refresh .glass-card p + p {
+  margin-top: 0.5rem;
+}
+/* Buttons: same height and padding everywhere, never squeezed */
+.bawo-refresh .bawo-hero-cinematic__pill {
+  min-height: 2.75rem;
+  padding-inline: 1.15rem;
+  white-space: nowrap;
+}
+/* Long words and URLs never push the page sideways */
+.bawo-refresh .bawo-page-shell {
+  overflow-wrap: break-word;
+}
+
+/* Tablet */
+@media (min-width: 640px) and (max-width: 1023px) {
+  .bawo-refresh .bawo-page-shell section h2 {
+    font-size: clamp(2rem, 5.2vw, 2.75rem);
+  }
+}
+
+/* Phones */
+@media (max-width: 639px) {
+  .bawo-refresh .bawo-hero-cinematic__title {
+    font-size: clamp(2.35rem, 10.5vw, 3rem);
+    line-height: 1.02;
+  }
+  .bawo-refresh .bawo-page-shell section h2 {
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
+    line-height: 1.08;
+  }
+  .bawo-refresh .bawo-page-shell section p:not([class*="uppercase"]) {
+    font-size: 1rem;
+  }
+  .bawo-refresh .bawo-hero-cinematic__footer-actions {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .bawo-refresh .bawo-hero-proof {
+    row-gap: 0.4rem;
+  }
+}
+
+/* Landscape phones: keep the hero from turning into a tall scroll */
+@media (max-height: 500px) and (orientation: landscape) {
+  .bawo-refresh .bawo-hero-cinematic {
+    min-height: auto;
+  }
+  .bawo-refresh .bawo-hero-cinematic__title {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+  }
+}
+
+/* Hero title: three clean lines ("Where the / Afro diaspora / comes together") */
+.bawo-refresh .bawo-hero-cinematic__title {
+  max-width: none;
+  font-size: clamp(2.35rem, 5.6vw, 5rem);
+  line-height: 1;
+}
+.bawo-refresh .bawo-hero-cinematic__title .bawo-hero-neon {
+  display: block;
+  white-space: nowrap;
+}
+@media (max-width: 639px) {
+  .bawo-refresh .bawo-hero-cinematic__title {
+    font-size: clamp(2.2rem, 10vw, 3rem);
+  }
+}

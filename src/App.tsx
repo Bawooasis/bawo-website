@@ -272,7 +272,7 @@ function App() {
               <div className="space-y-3 md:space-y-4">
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/35 bg-[#1C132B]/75 px-4 py-1.5 text-sm font-bold uppercase tracking-wider text-[#D6B26A] backdrop-blur-xl">
                   <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden />
-                  <span>Live NYC Borough Pulse · 5 Boroughs + NJ Corridor</span>
+                  <span>5 boroughs + New Jersey</span>
                 </div>
                 <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#F7F3FA] font-display leading-[1.05] tracking-tight">
                   {CONTENT.globalReach.title}

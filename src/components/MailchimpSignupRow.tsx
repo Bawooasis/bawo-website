@@ -71,7 +71,7 @@ export default function MailchimpSignupRow({
           type="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          placeholder="Enter email for launch updates"
+          placeholder="Your email"
           required
           autoComplete="email"
           disabled={status === "loading"}
