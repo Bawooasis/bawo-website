@@ -69,8 +69,11 @@
   pointer-events: none;
 }
 
-.bawo-refresh .bawo-hero-mockup__device {
-  filter: drop-shadow(0 40px 70px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 1px rgba(233, 207, 148, 0.45));
+/* The phone images are JPEGs with square dark corners: round them to the
+   phone's own corner so no box shows against the lighter canvas. */
+.bawo-refresh .bawo-hero-mockup__device img {
+  border-radius: 15% / 7.2%;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(233, 207, 148, 0.18);
 }
 
 @media (min-width: 1024px) {
