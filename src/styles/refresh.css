@@ -39,8 +39,9 @@
 
 /* ---------- Hero ---------- */
 .bawo-refresh .bawo-hero-cinematic__title {
-  font-size: clamp(3rem, 7vw, 6rem);
-  line-height: 0.95;
+  max-width: 15ch;
+  font-size: clamp(2.9rem, 6.2vw, 5.4rem);
+  line-height: 0.96;
   letter-spacing: -0.045em;
 }
 
@@ -74,7 +75,11 @@
 
 @media (min-width: 1024px) {
   .bawo-refresh .bawo-hero-cinematic__phone {
-    transform: rotate(-3deg);
+    width: min(25vw, 18.5rem);
+  }
+
+  .bawo-refresh .bawo-hero-cinematic__footer-actions {
+    justify-content: flex-start;
   }
 }
 
@@ -120,9 +125,10 @@
 }
 
 .bawo-refresh .bawo-hero-cinematic__footer-actions .bawo-hero-cinematic__pill:first-child {
-  background: linear-gradient(135deg, #f7e7c4 0%, #d6b26a 55%, #a07636 100%);
-  color: #0e0a14;
-  border-color: rgba(247, 231, 196, 0.6);
+  background: linear-gradient(135deg, #f7e7c4 0%, #d6b26a 55%, #a07636 100%) !important;
+  color: #0e0a14 !important;
+  font-weight: 700;
+  border-color: rgba(247, 231, 196, 0.6) !important;
   box-shadow: 0 14px 34px rgba(214, 178, 106, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.55);
 }
 
@@ -209,10 +215,6 @@
   .bawo-refresh *,
   .bawo-refresh *::before {
     transition: none !important;
-  }
-
-  .bawo-refresh .bawo-hero-cinematic__phone {
-    transform: none;
   }
 }
 
