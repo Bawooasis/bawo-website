@@ -2,8 +2,8 @@ import { IMAGES } from "./images";
 
 export const CONTENT = {
   partnerWithUs: {
-    headline: "Already gathering people in New York?",
-    body: "Run a Space, a church group, a promoter list or a business? List your events here so your people can find them. If you own a kitchen, salon, shop or service in NYC, sign in to claim your listing and keep your hours and photos current.",
+    headline: "Already bringing your people together?",
+    body: "Run a Space, a church group, a promoter list or a business? List your events here so your people can find them. If you own a kitchen, salon, shop or service, sign in to claim your listing and keep your hours and photos current.",
     ctaLabel: "Partner with us",
     inquiryEmail:
       import.meta.env.VITE_B2B_CONTACT_EMAIL || "Axadegbenro@gmail.com",
@@ -13,17 +13,17 @@ export const CONTENT = {
   communityMission: {
     title: "What you’d usually ask the group chat for.",
     subtitle:
-      "BawoSocial is for the Afro diaspora in New York. Find people to meet up with, places that feel like home, and what’s on this week, from Owambe to Afrobeats nights.",
+      "BawoSocial is for the Afro diaspora, wherever you are. Find people to meet up with, places that feel like home, and what’s on this week, from Owambe to Afrobeats nights.",
     pillars: [
       {
         title: "Spots people vouch for",
         description:
-          "Kitchens, markets, lounges, salons, churches, mosques and services we’ve checked across NYC. Own one? Sign in and claim it.",
+          "Kitchens, markets, lounges, salons, churches, mosques and services we’ve checked. Own one? Sign in and claim it.",
       },
       {
         title: "Events worth leaving the house for",
         description:
-          "Afrobeats nights, Owambe parties, supper clubs and mixers in all five boroughs.",
+          "Afrobeats nights, Owambe parties, supper clubs and mixers near you.",
       },
       {
         title: "Spaces with a purpose",
@@ -35,20 +35,20 @@ export const CONTENT = {
 
   // Hero Section
   hero: {
-    kicker: "Now in New York City",
+    kicker: "For the Afro diaspora",
     title: {
       lead: "Where the Afro diaspora ",
       highlight: "comes together",
     },
     subtitle: "Find your people, the spots that taste like home, and something to do this weekend.",
     ctaPrimary: "Join BawoSocial",
-    ctaMicrocopy: "Spaces and events across NYC.",
+    ctaMicrocopy: "Spaces and events near you.",
     ctaSecondary: "Join BawoSocial",
     joinHref: "#join",
     partnerHref: "/businesses",
     partnerCta: "Partner with us",
     shareWhatsApp:
-      "Have you seen BawoSocial? It’s for the Afro diaspora in NYC, with spots, events and Spaces in one app: https://www.joinbawo.com?utm_source=whatsapp",
+      "Have you seen BawoSocial? It’s for the Afro diaspora, with spots, events and Spaces in one app: https://www.joinbawo.com?utm_source=whatsapp",
     shareLink: "https://www.joinbawo.com?utm_source=share",
     shareCopy: "Copy link",
     shareCopied: "Copied!",
@@ -58,7 +58,7 @@ export const CONTENT = {
     nextPreview: [
       {
         kicker: "Explore map",
-        title: "Spots we’ve checked across NYC",
+        title: "Spots we’ve checked",
         badge: "140+ and counting",
         liveMetric: "Brooklyn, Harlem, Queens, the Bronx, Staten Island",
         highlights: [
@@ -67,7 +67,7 @@ export const CONTENT = {
           "Own a business? Sign in and claim your listing",
         ],
         description:
-          "Search a map of NYC kitchens, markets, lounges, salons and community services. Tap a pin for hours, ratings and directions.",
+          "Search a map of kitchens, markets, lounges, salons and community services. Tap a pin for hours, ratings and directions.",
         image: IMAGES.showcase.explore,
         imageShot: IMAGES.showcase.exploreShot,
         imageAlt:
@@ -78,7 +78,7 @@ export const CONTENT = {
         kicker: "Spaces",
         title: "Spaces with a purpose",
         badge: "Start or join one",
-        liveMetric: "Across all 5 boroughs",
+        liveMetric: "Start one anywhere",
         highlights: [
           "New in the city, Sunday after church, Afrobeats nights",
           "Professional networking, faith and wellness, sisterhood",
@@ -121,7 +121,7 @@ export const CONTENT = {
           "See who from your Space is going",
         ],
         description:
-          "Afrobeats nights, Owambe parties, supper clubs, rooftop linkups and mixers across the five boroughs.",
+          "Afrobeats nights, Owambe parties, supper clubs, rooftop linkups and mixers near you.",
         image: IMAGES.showcase.events,
         imageShot: IMAGES.showcase.eventsShot,
         imageAlt:
@@ -132,14 +132,14 @@ export const CONTENT = {
         kicker: "Ask AI",
         title: "Ask AI",
         badge: "Ask AI",
-        liveMetric: "Answers for your part of NYC",
+        liveMetric: "Answers for where you are",
         highlights: [
           "\"Where can I get proper smoky party Jollof & asun tonight?\"",
           "\"Best barber or knotless braids in Crown Heights?\"",
           "\"Which church, mosque, or networking mixer is near me?\"",
         ],
         description:
-          "Want proper party jollof, pounded yam or suya tonight? Need a caterer, a braider or a church nearby? Ask and get an NYC answer.",
+          "Want proper party jollof, pounded yam or suya tonight? Need a caterer, a braider or a church nearby? Ask and get a local answer.",
         image: IMAGES.showcase.concierge,
         imageShot: IMAGES.showcase.askAiShot,
         imageAlt:
@@ -160,7 +160,7 @@ export const CONTENT = {
         id: "new-to-nyc",
         badge: "New in the city",
         title: "New to NYC",
-        members: "Newcomers in all 5 boroughs",
+        members: "Newcomers to the city",
         purpose: "Meet your first people here and get a plan on the calendar.",
         nextGathering: "Next hang: weekend borough walk",
         prompt: "For anyone still figuring out which train to take.",
@@ -217,14 +217,14 @@ export const CONTENT = {
         nextGathering: "Next hang: weekday goals check-in",
         prompt: "Set a goal, then pull up together.",
         description:
-          "Real talk and goals with brothers across NYC.",
+          "Real talk and goals with brothers who show up.",
         image: IMAGES.groups.brotherhoodNyc,
         imagePosition: "object-[center_25%]",
       },
     ],
     showcase: {
-      kicker: "Starting in New York City",
-      title: "From Harlem to Flatbush, and over to Jersey",
+      kicker: "Where we started",
+      title: "First stop: New York and New Jersey",
       body: "Whether you just got here or grew up here, find Spaces that meet on purpose, plus the kitchens, markets and events near you.",
       tags: [
         "Brooklyn",
@@ -235,7 +235,7 @@ export const CONTENT = {
         "Caribbean NYC",
         "Faith & Reflection NYC",
       ],
-      imageAlt: "BawoSocial Afro diaspora community artwork for New York City",
+      imageAlt: "BawoSocial Afro diaspora community",
     },
   },
 
@@ -276,7 +276,7 @@ export const CONTENT = {
   // Join BawoSocial — stay on joinbawo.com
   earlyAccess: {
     title: "Join BawoSocial",
-    titleHighlight: "and find your people in NYC.",
+    titleHighlight: "and find your people.",
     subtitle: "Spots, events and Spaces in one place",
     benefits: [
       {
@@ -292,12 +292,12 @@ export const CONTENT = {
       {
         title: "Hear from us first",
         description:
-          "Leave your email and we’ll tell you when new Spaces, events and features go live in NYC.",
+          "Leave your email and we’ll tell you when new Spaces, events and features go live near you.",
       },
     ],
     cta: "Join BawoSocial",
     missionText:
-      "Starting in New York, in all five boroughs.",
+      "Starting in New York and New Jersey, with more cities to come.",
   },
 
   // Origin Story Section
@@ -373,8 +373,8 @@ export const CONTENT = {
 
   // Global Reach Section
   globalReach: {
-    title: "All five boroughs, plus New Jersey",
-    subtitle: "Pick your borough and see what’s close.",
+    title: "Where we’re starting",
+    subtitle: "New York’s five boroughs and New Jersey come first. More cities are next.",
     description:
       "Spaces, events and verified spots across Brooklyn, Harlem, Queens, the Bronx, Staten Island and New Jersey.",
     cities: [
@@ -388,8 +388,8 @@ export const CONTENT = {
   },
 
   inAppFeatureCaptions: [
-    "Explore Map: Verified kitchens, markets, salons, and services in NYC.",
-    "Ask AI: Instant recommendations for dining, nightlife, groceries, and NYC intel.",
+    "Explore Map: Verified kitchens, markets, salons, and services near you.",
+    "Ask AI: Instant recommendations for dining, nightlife and groceries near you.",
     "Spaces: New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC.",
     "Curated Events: Afrobeats nights, Owambe parties, supper clubs, and professional mixers.",
     "Partner with us: Claim your listing, update hours & photos, and reach the Afro diaspora on BawoSocial.",
@@ -399,7 +399,7 @@ export const CONTENT = {
   finalCta: {
     title: "Join BawoSocial, or partner with us",
     subtitle:
-      "Join to find your people in NYC. Run a business? Partner with us to manage your listing.",
+      "Join to find your people. Run a business? Partner with us to manage your listing.",
     cta: "Join BawoSocial",
     ctaSecondary: "Join BawoSocial",
   },
@@ -410,7 +410,7 @@ export const CONTENT = {
       {
         question: "What is BawoSocial?",
         answer:
-          "An app for the Afro diaspora in New York City. It has Spaces, events, a map of verified spots and Ask AI, across all five boroughs.",
+          "An app for the Afro diaspora. It has Spaces, events, a map of verified spots and Ask AI. It starts in New York and New Jersey.",
       },
       {
         question: "Who is BawoSocial for?",
@@ -425,12 +425,12 @@ export const CONTENT = {
       {
         question: "How do I join BawoSocial?",
         answer:
-          "Leave your email in any Join box on this page. We’ll keep you posted as BawoSocial grows in NYC.",
+          "Leave your email in any Join box on this page. We’ll keep you posted as BawoSocial grows.",
       },
       {
         question: "What businesses are on the BawoSocial Explore Map?",
         answer:
-          "Kitchens, markets, lounges, grocery stores, braiding salons, barbershops, churches, mosques, shipping and cargo companies, and legal and immigration services across New York City.",
+          "Kitchens, markets, lounges, grocery stores, braiding salons, barbershops, churches, mosques, shipping and cargo companies, and legal and immigration services, starting in New York and New Jersey.",
       },
       {
         question: "How is BawoSocial different from generic social apps or WhatsApp groups?",
@@ -444,14 +444,14 @@ export const CONTENT = {
   footer: {
     brand: "BawoSocial",
     tagline:
-      "For the Afro diaspora in New York City: Spaces, events and spots that feel like home.",
+      "For the Afro diaspora: Spaces, events and spots that feel like home.",
     sections: {
       quickLinks: {
         title: "Quick Links",
         links: [
           { label: "Partner with us", href: "/businesses" },
           { label: "Spaces", href: "#community-circles" },
-          { label: "NYC Network", href: "#building-the-network" },
+          { label: "Where we’re starting", href: "#building-the-network" },
           { label: "About BawoSocial", href: "#about" },
           { label: "Features", href: "#features" },
           { label: "Events", href: "/nyc#events" },
@@ -469,14 +469,14 @@ export const CONTENT = {
         ],
       },
     },
-    copyright: "2026 BawoSocial. Starting in NYC.",
+    copyright: "2026 BawoSocial. For the Afro diaspora.",
   },
 
   // Email Signup
   emailSignup: {
     title: "Join BawoSocial",
     subtitle:
-      "Stay connected as BawoSocial grows with the Afro diaspora across NYC",
+      "Stay connected as BawoSocial grows with the Afro diaspora",
     placeholder: "Enter your email address",
     cta: "Join BawoSocial",
     success: "Thanks! You're on the BawoSocial list.",
@@ -487,7 +487,7 @@ export const CONTENT = {
   waitlist: {
     title: "Join BawoSocial",
     subtitle:
-      "Stay connected as BawoSocial grows with the Afro diaspora across NYC",
+      "Stay connected as BawoSocial grows with the Afro diaspora",
     button: "Join BawoSocial",
     success: "Thanks! You're on the BawoSocial list.",
     error: "Please enter a valid email address.",

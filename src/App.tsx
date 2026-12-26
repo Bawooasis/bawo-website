@@ -227,7 +227,7 @@ function App() {
                   </a>
                 </div>
                 <ul className="bawo-hero-proof" aria-label="BawoSocial at a glance">
-                  {["140+ verified NYC spots", "5 boroughs + NJ", "Spaces with a purpose"].map((item) => (
+                  {["140+ verified spots", "Starting in NY + NJ", "Spaces with a purpose"].map((item) => (
                     <li key={item} className="bawo-hero-proof__item">
                       <span className="bawo-hero-proof__dot" aria-hidden />
                       {item}
@@ -272,7 +272,7 @@ function App() {
               <div className="space-y-3 md:space-y-4">
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/35 bg-[#1C132B]/75 px-4 py-1.5 text-sm font-bold uppercase tracking-wider text-[#D6B26A] backdrop-blur-xl">
                   <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden />
-                  <span>5 boroughs + New Jersey</span>
+                  <span>First stop</span>
                 </div>
                 <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#F7F3FA] font-display leading-[1.05] tracking-tight">
                   {CONTENT.globalReach.title}
@@ -529,7 +529,7 @@ function App() {
               <div className="flex flex-col min-w-0 gap-0.5">
                 <span className="text-[#F7F3FA] font-bold text-sm">BawoSocial NYC</span>
                 <span className="text-[#F7E7C4]/75 font-medium text-sm tracking-wide">
-                  Community across NYC
+                  For the Afro diaspora
                 </span>
               </div>
               <div className="flex shrink-0 items-center gap-2">
