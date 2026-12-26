@@ -40,7 +40,7 @@ export const CONTENT = {
       lead: "Your people, ",
       highlight: "wherever you land",
     },
-    subtitle: "Find your people, the spots that taste like home, and something to do this weekend.",
+    subtitle: "Spots that taste like home and something to do this weekend, all in one app.",
     ctaPrimary: "Join BawoSocial",
     ctaMicrocopy: "Spaces and events near you.",
     ctaSecondary: "Join BawoSocial",
