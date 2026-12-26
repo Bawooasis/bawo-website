@@ -485,7 +485,6 @@ html:has(.bawo-refresh) {
 }
 .bawo-refresh .bawo-hero-cinematic__title .bawo-hero-neon {
   display: block;
-  white-space: nowrap;
 }
 @media (max-width: 639px) {
   .bawo-refresh .bawo-hero-cinematic__title {

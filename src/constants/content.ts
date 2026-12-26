@@ -37,8 +37,8 @@ export const CONTENT = {
   hero: {
     kicker: "For the Afro diaspora",
     title: {
-      lead: "Where the Afro diaspora ",
-      highlight: "comes together",
+      lead: "Your people, ",
+      highlight: "wherever you land",
     },
     subtitle: "Find your people, the spots that taste like home, and something to do this weekend.",
     ctaPrimary: "Join BawoSocial",
