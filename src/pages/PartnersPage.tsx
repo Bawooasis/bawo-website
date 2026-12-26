@@ -71,7 +71,7 @@ const TABS: PartnerTab[] = [
     benefits: [
       "Society partner link for welcome packets",
       "Co-hosted mixer / orientation event pages",
-      "Warm intro into Community Circles",
+      "Warm intro into Spaces",
     ],
     steps: [
       "Apply with your campus or alumni chapter",

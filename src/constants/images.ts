@@ -9,12 +9,12 @@ import fatimaImage from "../assets/images/Fatima.jpg";
 import newSplashScreen from "../assets/images/new-splash-screen.jpg";
 import exploreEatPhone from "../assets/images/phone-explore-eat-860.webp";
 
-// Community Circles cover images
-import groupWellnessGoldenHour from "../assets/images/groups/wellness-golden-hour.jpg";
-import groupNewToNyc from "../assets/images/groups/new-to-nyc.jpg";
-import groupSafeSpaceSisterhood from "../assets/images/groups/safe-space-sisterhood.jpg";
-import groupAfroFoodChop from "../assets/images/groups/afro-food-chop.jpg";
-import groupBrotherhoodNyc from "../assets/images/groups/brotherhood-nyc.jpg";
+// Spaces cover images: real photos from the Dec 2026 fellowship deck (no AI images)
+import groupWellnessGoldenHour from "../assets/images/groups/real-faith-reflection.jpg";
+import groupNewToNyc from "../assets/images/groups/real-new-to-nyc.jpg";
+import groupSafeSpaceSisterhood from "../assets/images/groups/real-safe-space.jpg";
+import groupAfroFoodChop from "../assets/images/groups/real-food-chop.jpg";
+import groupBrotherhoodNyc from "../assets/images/groups/real-brotherhood.jpg";
 
 // Borough images — pinned covers from Circles/network polish (#23)
 import bx06 from "../assets/images/bronx/bx-09.png";

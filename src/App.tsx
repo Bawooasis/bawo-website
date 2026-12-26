@@ -227,7 +227,7 @@ function App() {
                   </a>
                 </div>
                 <ul className="bawo-hero-proof" aria-label="BawoSocial at a glance">
-                  {["140+ verified NYC spots", "5 boroughs + NJ", "Circles with a purpose"].map((item) => (
+                  {["140+ verified NYC spots", "5 boroughs + NJ", "Spaces with a purpose"].map((item) => (
                     <li key={item} className="bawo-hero-proof__item">
                       <span className="bawo-hero-proof__dot" aria-hidden />
                       {item}

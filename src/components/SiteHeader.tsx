@@ -18,7 +18,7 @@ import { CONTENT } from "../constants/content";
  * Partner lives once as the gold header chip (not repeated in the pill).
  */
 const PILL_LINKS = [
-  { label: "Circles", href: "#community-circles" },
+  { label: "Spaces", href: "#community-circles" },
   { label: "Network", href: "#building-the-network" },
   { label: "About", href: "#about" },
   { label: "Features", href: "#features" },

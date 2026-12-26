@@ -39,7 +39,7 @@ export default function CommunityCirclesSection() {
               <div className="relative bawo-circle-card__media w-full overflow-hidden bg-[#0E0A14]">
                 <img
                   src={circle.image}
-                  alt={`${circle.title}, BawoSocial community Circle`}
+                  alt={`${circle.title}, BawoSocial community Space`}
                   className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${circle.imagePosition}`}
                   loading="lazy"
                   decoding="async"

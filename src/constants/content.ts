@@ -3,7 +3,7 @@ import { IMAGES } from "./images";
 export const CONTENT = {
   partnerWithUs: {
     headline: "Already gathering people in New York?",
-    body: "Run a Circle, a church group, a promoter list or a business? List your events here so your people can find them. If you own a kitchen, salon, shop or service in NYC, sign in to claim your listing and keep your hours and photos current.",
+    body: "Run a Space, a church group, a promoter list or a business? List your events here so your people can find them. If you own a kitchen, salon, shop or service in NYC, sign in to claim your listing and keep your hours and photos current.",
     ctaLabel: "Partner with us",
     inquiryEmail:
       import.meta.env.VITE_B2B_CONTACT_EMAIL || "Axadegbenro@gmail.com",
@@ -26,7 +26,7 @@ export const CONTENT = {
           "Afrobeats nights, Owambe parties, supper clubs and mixers in all five boroughs.",
       },
       {
-        title: "Circles with a purpose",
+        title: "Spaces with a purpose",
         description:
           "New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC and Faith & Reflection. Each one says why it meets, who’s in it and when the next hang is.",
       },
@@ -42,13 +42,13 @@ export const CONTENT = {
     },
     subtitle: "Find your people, the spots that taste like home, and something to do this weekend.",
     ctaPrimary: "Join BawoSocial",
-    ctaMicrocopy: "Circles and events across NYC.",
+    ctaMicrocopy: "Spaces and events across NYC.",
     ctaSecondary: "Join BawoSocial",
     joinHref: "#join",
     partnerHref: "/businesses",
     partnerCta: "Partner with us",
     shareWhatsApp:
-      "Have you seen BawoSocial? It’s for the Afro diaspora in NYC, with spots, events and Circles in one app: https://www.joinbawo.com?utm_source=whatsapp",
+      "Have you seen BawoSocial? It’s for the Afro diaspora in NYC, with spots, events and Spaces in one app: https://www.joinbawo.com?utm_source=whatsapp",
     shareLink: "https://www.joinbawo.com?utm_source=share",
     shareCopy: "Copy link",
     shareCopied: "Copied!",
@@ -75,17 +75,17 @@ export const CONTENT = {
         layout: "full-screen" as const,
       },
       {
-        kicker: "Circles",
-        title: "Circles with a purpose",
+        kicker: "Spaces",
+        title: "Spaces with a purpose",
         badge: "Start or join one",
         liveMetric: "Across all 5 boroughs",
         highlights: [
           "New in the city, Sunday after church, Afrobeats nights",
           "Professional networking, faith and wellness, sisterhood",
-          "Every Circle says why it meets. It’s not just another chat.",
+          "Every Space says why it meets. It’s not just another chat.",
         ],
         description:
-          "Start or join a Circle around the reason you meet. There’s chat inside, but the point is getting together in person.",
+          "Start or join a Space around the reason you meet. There’s chat inside, but the point is getting together in person.",
         image: IMAGES.showcase.startCircle,
         imageShot: IMAGES.showcase.startCircleShot,
         imageAlt:
@@ -93,7 +93,7 @@ export const CONTENT = {
         layout: "full-screen" as const,
       },
       {
-        kicker: "Circle hub",
+        kicker: "Inside a Space",
         title: "See who’s going before you go",
         badge: "People, plans, events",
         liveMetric: "Next gathering on the calendar",
@@ -103,11 +103,11 @@ export const CONTENT = {
           "Friday Wins & Check-In with the brothers who show up",
         ],
         description:
-          "Open a Circle like Brotherhood NYC to see why it meets, who’s in it and what’s next. Then show up.",
+          "Open a Space like Brotherhood NYC to see why it meets, who’s in it and what’s next. Then show up.",
         image: IMAGES.showcase.circleFeed,
         imageShot: IMAGES.showcase.jobsShot,
         imageAlt:
-          "BawoSocial Community Circles screen featuring NYC Jobs & Career Network with Join",
+          "BawoSocial Spaces screen featuring NYC Jobs & Career Network with Join",
         layout: "full-screen" as const,
       },
       {
@@ -118,7 +118,7 @@ export const CONTENT = {
         highlights: [
           "Afrobeats and Alte nights in Brooklyn and Lower Manhattan",
           "Supper clubs, suya pop-ups and holiday parties",
-          "See who from your Circle is going",
+          "See who from your Space is going",
         ],
         description:
           "Afrobeats nights, Owambe parties, supper clubs, rooftop linkups and mixers across the five boroughs.",
@@ -149,12 +149,12 @@ export const CONTENT = {
     ],
   },
 
-  // Trending Community Circles Showcase (with the 4 new cover artworks + new splash art)
+  // Spaces showcase (real cover photos)
   communityCircles: {
-    eyebrow: "Circles",
-    title: "Circles that actually meet up",
+    eyebrow: "Spaces",
+    title: "Spaces that actually meet up",
     subtitle:
-      "Every Circle has a reason to exist, real people in it and a next hang on the calendar. There’s chat inside, but the point is showing up.",
+      "Every Space has a reason to exist, real people in it and a next hang on the calendar. There’s chat inside, but the point is showing up.",
     items: [
       {
         id: "new-to-nyc",
@@ -167,7 +167,7 @@ export const CONTENT = {
         description:
           "Just moved here? Get help with apartments and the subway, and meet people who already figured it out.",
         image: IMAGES.groups.newToNyc,
-        imagePosition: "object-center",
+        imagePosition: "object-[center_60%]",
       },
       {
         id: "safe-space-girls",
@@ -178,9 +178,9 @@ export const CONTENT = {
         nextGathering: "Next hang: rooftop brunch",
         prompt: "Sisterhood, soft life and showing up for each other.",
         description:
-          "A women-only Circle for rooftop brunches, beauty tips, career wins and honest conversation.",
+          "A women-only Space for rooftop brunches, beauty tips, career wins and honest conversation.",
         image: IMAGES.groups.safeSpaceSisterhood,
-        imagePosition: "object-[center_22%]",
+        imagePosition: "object-[center_30%]",
       },
       {
         id: "afro-food-chop",
@@ -193,7 +193,7 @@ export const CONTENT = {
         description:
           "Smoky party jollof, suya, pepper soup, efo riro and pounded yam. Food is the reason to meet.",
         image: IMAGES.groups.afroFoodChop,
-        imagePosition: "object-[center_65%]",
+        imagePosition: "object-center",
       },
       {
         id: "wellness-reflection",
@@ -206,7 +206,7 @@ export const CONTENT = {
         description:
           "Faith, devotionals, first-gen pressure and real support, in person and not only online.",
         image: IMAGES.groups.wellnessGoldenHour,
-        imagePosition: "object-[center_20%]",
+        imagePosition: "object-[center_40%]",
       },
       {
         id: "brotherhood-nyc",
@@ -219,13 +219,13 @@ export const CONTENT = {
         description:
           "Real talk and goals with brothers across NYC.",
         image: IMAGES.groups.brotherhoodNyc,
-        imagePosition: "object-[center_30%]",
+        imagePosition: "object-[center_25%]",
       },
     ],
     showcase: {
       kicker: "Starting in New York City",
       title: "From Harlem to Flatbush, and over to Jersey",
-      body: "Whether you just got here or grew up here, find Circles that meet on purpose, plus the kitchens, markets and events near you.",
+      body: "Whether you just got here or grew up here, find Spaces that meet on purpose, plus the kitchens, markets and events near you.",
       tags: [
         "Brooklyn",
         "Harlem & Manhattan",
@@ -277,12 +277,12 @@ export const CONTENT = {
   earlyAccess: {
     title: "Join BawoSocial",
     titleHighlight: "and find your people in NYC.",
-    subtitle: "Spots, events and Circles in one place",
+    subtitle: "Spots, events and Spaces in one place",
     benefits: [
       {
-        title: "Spots, events and Circles",
+        title: "Spots, events and Spaces",
         description:
-          "Places to eat and shop, Afrobeats and Owambe nights, Circles and Ask AI, all in one app.",
+          "Places to eat and shop, Afrobeats and Owambe nights, Spaces and Ask AI, all in one app.",
       },
       {
         title: "For business owners",
@@ -292,7 +292,7 @@ export const CONTENT = {
       {
         title: "Hear from us first",
         description:
-          "Leave your email and we’ll tell you when new Circles, events and features go live in NYC.",
+          "Leave your email and we’ll tell you when new Spaces, events and features go live in NYC.",
       },
     ],
     cta: "Join BawoSocial",
@@ -319,7 +319,7 @@ export const CONTENT = {
 
   // Features Section
   features: {
-    title: "Spots, events and Circles",
+    title: "Spots, events and Spaces",
     items: [
       {
         title: "Verified spots",
@@ -331,9 +331,9 @@ export const CONTENT = {
         description: "See what’s on this week and who’s going.",
       },
       {
-        title: "Community Circles",
+        title: "Spaces",
         description:
-          "Join or start a Circle around why you meet: new in the city, faith, nightlife or work.",
+          "Join or start a Space around why you meet: new in the city, faith, nightlife or work.",
       },
       {
         title: "Ask AI",
@@ -351,7 +351,7 @@ export const CONTENT = {
         name: "Adaora O.",
         role: "Crown Heights, Brooklyn",
         quote:
-          "Finally one place where our restaurants, weekend events, and Circles actually live together without noise.",
+          "Finally one place where our restaurants, weekend events, and Spaces actually live together without noise.",
         avatar: IMAGES.testimonials.adaora,
       },
       {
@@ -376,7 +376,7 @@ export const CONTENT = {
     title: "All five boroughs, plus New Jersey",
     subtitle: "Pick your borough and see what’s close.",
     description:
-      "Circles, events and verified spots across Brooklyn, Harlem, Queens, the Bronx, Staten Island and New Jersey.",
+      "Spaces, events and verified spots across Brooklyn, Harlem, Queens, the Bronx, Staten Island and New Jersey.",
     cities: [
       { name: "Brooklyn", country: "🇺🇸" },
       { name: "Harlem", country: "🇺🇸" },
@@ -390,7 +390,7 @@ export const CONTENT = {
   inAppFeatureCaptions: [
     "Explore Map: Verified kitchens, markets, salons, and services in NYC.",
     "Ask AI: Instant recommendations for dining, nightlife, groceries, and NYC intel.",
-    "Community Circles: New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC.",
+    "Spaces: New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC.",
     "Curated Events: Afrobeats nights, Owambe parties, supper clubs, and professional mixers.",
     "Partner with us: Claim your listing, update hours & photos, and reach the Afro diaspora on BawoSocial.",
   ],
@@ -410,7 +410,7 @@ export const CONTENT = {
       {
         question: "What is BawoSocial?",
         answer:
-          "An app for the Afro diaspora in New York City. It has Circles, events, a map of verified spots and Ask AI, across all five boroughs.",
+          "An app for the Afro diaspora in New York City. It has Spaces, events, a map of verified spots and Ask AI, across all five boroughs.",
       },
       {
         question: "Who is BawoSocial for?",
@@ -435,7 +435,7 @@ export const CONTENT = {
       {
         question: "How is BawoSocial different from generic social apps or WhatsApp groups?",
         answer:
-          "WhatsApp is for chatting. A Circle on BawoSocial says why it meets, who’s coming and when the next hang is. You also get a map of verified spots and this week’s events, without scrolling back through group threads.",
+          "WhatsApp is for chatting. A Space on BawoSocial says why it meets, who’s coming and when the next hang is. You also get a map of verified spots and this week’s events, without scrolling back through group threads.",
       },
     ],
   },
@@ -444,13 +444,13 @@ export const CONTENT = {
   footer: {
     brand: "BawoSocial",
     tagline:
-      "For the Afro diaspora in New York City: Circles, events and spots that feel like home.",
+      "For the Afro diaspora in New York City: Spaces, events and spots that feel like home.",
     sections: {
       quickLinks: {
         title: "Quick Links",
         links: [
           { label: "Partner with us", href: "/businesses" },
-          { label: "Community Circles", href: "#community-circles" },
+          { label: "Spaces", href: "#community-circles" },
           { label: "NYC Network", href: "#building-the-network" },
           { label: "About BawoSocial", href: "#about" },
           { label: "Features", href: "#features" },
