@@ -22,6 +22,7 @@ import { IMAGES } from "./constants/images";
 import { SOCIAL_LINKS } from "./constants/social";
 import { AFFILIATE_DISCLOSURE_LINE } from "./constants/legal";
 import { scrollToWaitlist } from "./utils/scrollToWaitlist";
+import "./styles/refresh.css";
 
 const BOROUGH_NODE_IMAGES = [
   IMAGES.globalReach.brooklyn,
@@ -169,7 +170,7 @@ function App() {
   }, []);
 
   return (
-    <div className="min-h-screen relative">
+    <div className="bawo-refresh min-h-screen relative">
       <div className="fixed inset-0 z-0 bawo-page-bg-base" aria-hidden />
 
       <SiteHeader onJoinClick={scrollToWaitlist} />
@@ -225,6 +226,14 @@ function App() {
                     <span>Partner with us</span>
                   </a>
                 </div>
+                <ul className="bawo-hero-proof" aria-label="BawoSocial at a glance">
+                  {["140+ verified spots", "Starting in NY + NJ", "Spaces with a purpose"].map((item) => (
+                    <li key={item} className="bawo-hero-proof__item">
+                      <span className="bawo-hero-proof__dot" aria-hidden />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
               <div ref={mockupRef} className="bawo-hero-cinematic__phone">
                 <HeroAppPreview className="bawo-hero-mockup--compact" />
@@ -263,7 +272,7 @@ function App() {
               <div className="space-y-3 md:space-y-4">
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/35 bg-[#1C132B]/75 px-4 py-1.5 text-sm font-bold uppercase tracking-wider text-[#D6B26A] backdrop-blur-xl">
                   <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden />
-                  <span>Live NYC Borough Pulse · 5 Boroughs + NJ Corridor</span>
+                  <span>First stop</span>
                 </div>
                 <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#F7F3FA] font-display leading-[1.05] tracking-tight">
                   {CONTENT.globalReach.title}
@@ -520,7 +529,7 @@ function App() {
               <div className="flex flex-col min-w-0 gap-0.5">
                 <span className="text-[#F7F3FA] font-bold text-sm">BawoSocial NYC</span>
                 <span className="text-[#F7E7C4]/75 font-medium text-sm tracking-wide">
-                  Community across NYC
+                  For the Afro diaspora
                 </span>
               </div>
               <div className="flex shrink-0 items-center gap-2">

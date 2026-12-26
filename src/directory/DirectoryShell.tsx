@@ -11,7 +11,7 @@ type DirectoryShellProps = {
 };
 
 const NAV = [
-  { id: "home", label: "Circles", href: "/#community-circles" },
+  { id: "home", label: "Spaces", href: "/#community-circles" },
   { id: "nyc", label: "Places & Events", href: "/nyc" },
   { id: "partners", label: "Partner with us", href: "/partners" },
   { id: "faq", label: "FAQ", href: "/#faq" },

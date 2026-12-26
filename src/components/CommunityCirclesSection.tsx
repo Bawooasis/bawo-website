@@ -39,7 +39,7 @@ export default function CommunityCirclesSection() {
               <div className="relative bawo-circle-card__media w-full overflow-hidden bg-[#0E0A14]">
                 <img
                   src={circle.image}
-                  alt={`${circle.title}, BawoSocial community Circle`}
+                  alt={`${circle.title}, BawoSocial community Space`}
                   className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${circle.imagePosition}`}
                   loading="lazy"
                   decoding="async"
@@ -153,11 +153,13 @@ export default function CommunityCirclesSection() {
             </div>
 
             <div className="lg:col-span-5 flex justify-center">
-              <div className="relative w-full max-w-[19rem] rounded-3xl overflow-hidden border border-[#D6B26A]/35 shadow-[0_28px_68px_rgba(5,2,10,0.75)]">
+              <div className="bawo-circles-phone relative w-full max-w-[17rem]">
                 <img
-                  src={IMAGES.newSplashScreen}
-                  alt={showcase.imageAlt}
-                  className="w-full h-auto object-cover"
+                  src={IMAGES.exploreEatPhone}
+                  alt="BawoSocial Explore screen listing African and Caribbean food spots like BUKA in Clinton Hill and Chuka's Kitchen in Jamaica, Queens"
+                  width={860}
+                  height={1802}
+                  className="w-full h-auto"
                   loading="lazy"
                   decoding="async"
                 />

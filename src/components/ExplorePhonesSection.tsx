@@ -5,31 +5,31 @@ import { IMAGES } from "../constants/images";
 
 const SCREENS = [
   {
-    badge: "Explore Map · Verified NYC Spots",
-    title: "BUKA & verified NYC spots",
+    badge: "Explore map",
+    title: "BUKA and spots we’ve checked",
     caption:
-      "Filter by Food, Shop, Resources & Services across NYC with golden photo pins, ratings, and one-tap directions.",
+      "Filter by Food, Shop, Resources and Services, with photo pins, ratings and directions in one tap.",
     image: IMAGES.showcase.explore,
     imageShot: IMAGES.showcase.exploreShot,
     alt: "BawoSocial Explore Map with BUKA place card and Directions 5.5 mi",
   },
   {
-    badge: "Community Spaces · Discover",
-    title: "NYC Community Lounge",
+    badge: "Shop",
+    title: "African groceries, beauty and shops",
     caption:
-      "Find your people in Discover with Circles like NYC Community Lounge — purpose, laughs, and absolutely no pressure.",
+      "Find markets like Small Mommi and Ecowas African Food Market in Brooklyn, with directions in one tap.",
     image: IMAGES.showcase.community,
     imageShot: IMAGES.showcase.communityShot,
-    alt: "BawoSocial Community screen showing NYC Community Lounge with Join",
+    alt: "BawoSocial Explore Shop screen listing African markets in East New York, Bed-Stuy and Bushwick, Brooklyn",
   },
   {
-    badge: "Community Circles · Careers",
-    title: "NYC Jobs & Career Network",
+    badge: "Harlem map",
+    title: "Harlem on the map",
     caption:
-      "Join the professional Circle — jobs, hiring, and growth with your people.",
+      "Gold pins for kitchens and lounges around 125th Street, with ratings and distance at a glance.",
     image: IMAGES.showcase.circleFeed,
     imageShot: IMAGES.showcase.jobsShot,
-    alt: "BawoSocial Community Circles screen featuring NYC Jobs & Career Network",
+    alt: "BawoSocial Explore map of Harlem with gold place pins and a Harlem Suya & Salad card rated 4.3",
   },
 ] as const;
 
@@ -50,11 +50,10 @@ export default function ExplorePhonesSection() {
             id="explore-phones-heading"
             className="text-2xl sm:text-3xl md:text-[2.35rem] font-bold font-display text-[#F7F3FA] leading-tight"
           >
-            Explore spots, join Circles, and pull up
+            Real screens from the app
           </h2>
           <p className="text-sm sm:text-base text-[#F7F3FA]/75 leading-relaxed">
-            From verified kitchens like Brooklyn Suya Spot to Circles with a purpose — why
-            we gather, who’s in it, and the next hang.
+            Places to eat, places to shop and a map of Harlem, the way they look on your phone today.
           </p>
         </div>
 
