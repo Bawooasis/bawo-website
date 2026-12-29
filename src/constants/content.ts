@@ -62,7 +62,7 @@ export const CONTENT = {
         badge: "140+ and counting",
         liveMetric: "Starting in New York and New Jersey",
         highlights: [
-          "Brooklyn Suya Spot and BUKA, with ratings and directions",
+          "Pins for food, shops, salons and wellness",
           "Filter by Food, Shop, Resources and Services",
           "Own a business? Sign in and claim your listing",
         ],
@@ -71,7 +71,7 @@ export const CONTENT = {
         image: IMAGES.showcase.explore,
         imageShot: IMAGES.showcase.exploreShot,
         imageAlt:
-          "BawoSocial Explore Map screen with NYC map pins and BUKA place card showing Directions 5.5 mi",
+          "BawoSocial Explore map of Brooklyn with category pins and a list of places nearby",
         layout: "full-screen" as const,
       },
       {
@@ -104,10 +104,9 @@ export const CONTENT = {
         ],
         description:
           "Open a Space like Brotherhood NYC to see why it meets, who’s in it and what’s next. Then show up.",
-        image: IMAGES.showcase.circleFeed,
-        imageShot: IMAGES.showcase.jobsShot,
+        image: IMAGES.inApp.community,
         imageAlt:
-          "BawoSocial Spaces screen featuring NYC Jobs & Career Network with Join",
+          "BawoSocial Spaces screen with a community lounge Space",
         layout: "full-screen" as const,
       },
       {
@@ -219,7 +218,7 @@ export const CONTENT = {
         description:
           "Real talk and goals with brothers who show up.",
         image: IMAGES.groups.brotherhoodNyc,
-        imagePosition: "object-[center_25%]",
+        imagePosition: "object-[center_42%]",
       },
     ],
     showcase: {

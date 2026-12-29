@@ -6,12 +6,12 @@ import { IMAGES } from "../constants/images";
 const SCREENS = [
   {
     badge: "Explore map",
-    title: "BUKA and spots we’ve checked",
+    title: "Every spot on one map",
     caption:
-      "Filter by Food, Shop, Resources and Services, with photo pins, ratings and directions in one tap.",
+      "Pins for food, shops, salons and wellness. Tap one and the nearest places line up below.",
     image: IMAGES.showcase.explore,
     imageShot: IMAGES.showcase.exploreShot,
-    alt: "BawoSocial Explore Map with BUKA place card and Directions 5.5 mi",
+    alt: "BawoSocial Explore map of Brooklyn with category pins and a list of 29 places nearby",
   },
   {
     badge: "Shop",
@@ -23,13 +23,13 @@ const SCREENS = [
     alt: "BawoSocial Explore Shop screen listing African markets in East New York, Bed-Stuy and Bushwick, Brooklyn",
   },
   {
-    badge: "Harlem map",
-    title: "Harlem on the map",
+    badge: "Eat",
+    title: "Food that tastes like home",
     caption:
-      "Gold pins for kitchens and lounges around 125th Street, with ratings and distance at a glance.",
+      "BUKA, Laduns Chops, Chuka’s Kitchen and more, each with directions in one tap.",
     image: IMAGES.showcase.circleFeed,
     imageShot: IMAGES.showcase.jobsShot,
-    alt: "BawoSocial Explore map of Harlem with gold place pins and a Harlem Suya & Salad card rated 4.3",
+    alt: "BawoSocial Explore Eat screen with African and Caribbean kitchens like BUKA and Chuka’s Kitchen",
   },
 ] as const;
 
@@ -53,7 +53,7 @@ export default function ExplorePhonesSection() {
             Real screens from the app
           </h2>
           <p className="text-sm sm:text-base text-[#F4ECDE]/75 leading-relaxed">
-            Places to eat, places to shop and a map of Harlem, the way they look on your phone today.
+            The map, places to eat and places to shop, the way they look on your phone today.
           </p>
         </div>
 

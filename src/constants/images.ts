@@ -16,7 +16,7 @@ import groupWellnessGoldenHour from "../assets/images/groups/real-faith-reflecti
 import groupNewToNyc from "../assets/images/groups/real-new-to-nyc.jpg";
 import groupSafeSpaceSisterhood from "../assets/images/groups/real-safe-space.jpg";
 import groupAfroFoodChop from "../assets/images/groups/real-food-chop.jpg";
-import groupBrotherhoodNyc from "../assets/images/groups/real-brotherhood.jpg";
+import groupBrotherhoodNyc from "../assets/images/groups/real-brotherhood-court.jpg";
 
 // Borough images — pinned covers from Circles/network polish (#23)
 import bx06 from "../assets/images/bronx/bx-09.png";
@@ -66,31 +66,31 @@ import phoneEventsAvif860 from "../assets/images/phone-events-860.avif";
 import phoneEventsAvif645 from "../assets/images/phone-events-645.avif";
 import phoneEventsAvif430 from "../assets/images/phone-events-430.avif";
 
-import phoneExploreJpg from "../assets/images/phone-explore.jpg";
-import phoneExploreJpg860 from "../assets/images/phone-explore-860.jpg";
-import phoneExploreJpg645 from "../assets/images/phone-explore-645.jpg";
-import phoneExploreJpg430 from "../assets/images/phone-explore-430.jpg";
-import phoneExploreWebp from "../assets/images/phone-explore.webp";
-import phoneExploreWebp860 from "../assets/images/phone-explore-860.webp";
-import phoneExploreWebp645 from "../assets/images/phone-explore-645.webp";
-import phoneExploreWebp430 from "../assets/images/phone-explore-430.webp";
-import phoneExploreAvif from "../assets/images/phone-explore.avif";
-import phoneExploreAvif860 from "../assets/images/phone-explore-860.avif";
-import phoneExploreAvif645 from "../assets/images/phone-explore-645.avif";
-import phoneExploreAvif430 from "../assets/images/phone-explore-430.avif";
+import phoneExploreJpg from "../assets/images/phone-explore-map.jpg";
+import phoneExploreJpg860 from "../assets/images/phone-explore-map-860.jpg";
+import phoneExploreJpg645 from "../assets/images/phone-explore-map-645.jpg";
+import phoneExploreJpg430 from "../assets/images/phone-explore-map-430.jpg";
+import phoneExploreWebp from "../assets/images/phone-explore-map.webp";
+import phoneExploreWebp860 from "../assets/images/phone-explore-map-860.webp";
+import phoneExploreWebp645 from "../assets/images/phone-explore-map-645.webp";
+import phoneExploreWebp430 from "../assets/images/phone-explore-map-430.webp";
+import phoneExploreAvif from "../assets/images/phone-explore-map.avif";
+import phoneExploreAvif860 from "../assets/images/phone-explore-map-860.avif";
+import phoneExploreAvif645 from "../assets/images/phone-explore-map-645.avif";
+import phoneExploreAvif430 from "../assets/images/phone-explore-map-430.avif";
 
-import phoneJobsJpg from "../assets/images/phone-explore-harlem.jpg";
-import phoneJobsJpg860 from "../assets/images/phone-explore-harlem-860.jpg";
-import phoneJobsJpg645 from "../assets/images/phone-explore-harlem-645.jpg";
-import phoneJobsJpg430 from "../assets/images/phone-explore-harlem-430.jpg";
-import phoneJobsWebp from "../assets/images/phone-explore-harlem.webp";
-import phoneJobsWebp860 from "../assets/images/phone-explore-harlem-860.webp";
-import phoneJobsWebp645 from "../assets/images/phone-explore-harlem-645.webp";
-import phoneJobsWebp430 from "../assets/images/phone-explore-harlem-430.webp";
-import phoneJobsAvif from "../assets/images/phone-explore-harlem.avif";
-import phoneJobsAvif860 from "../assets/images/phone-explore-harlem-860.avif";
-import phoneJobsAvif645 from "../assets/images/phone-explore-harlem-645.avif";
-import phoneJobsAvif430 from "../assets/images/phone-explore-harlem-430.avif";
+import phoneJobsJpg from "../assets/images/phone-explore-eat.jpg";
+import phoneJobsJpg860 from "../assets/images/phone-explore-eat-860.jpg";
+import phoneJobsJpg645 from "../assets/images/phone-explore-eat-645.jpg";
+import phoneJobsJpg430 from "../assets/images/phone-explore-eat-430.jpg";
+import phoneJobsWebp from "../assets/images/phone-explore-eat.webp";
+import phoneJobsWebp860 from "../assets/images/phone-explore-eat-860.webp";
+import phoneJobsWebp645 from "../assets/images/phone-explore-eat-645.webp";
+import phoneJobsWebp430 from "../assets/images/phone-explore-eat-430.webp";
+import phoneJobsAvif from "../assets/images/phone-explore-eat.avif";
+import phoneJobsAvif860 from "../assets/images/phone-explore-eat-860.avif";
+import phoneJobsAvif645 from "../assets/images/phone-explore-eat-645.avif";
+import phoneJobsAvif430 from "../assets/images/phone-explore-eat-430.avif";
 
 import phoneAskAiJpg from "../assets/images/phone-ask-ai.jpg";
 import phoneAskAiJpg860 from "../assets/images/phone-ask-ai-860.jpg";

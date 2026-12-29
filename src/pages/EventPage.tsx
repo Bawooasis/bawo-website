@@ -93,12 +93,16 @@ export default function EventPage({ slug }: EventPageProps) {
   return (
     <DirectoryShell active="nyc">
       <article className="dir-detail">
+        <a href="/nyc#events" className="dir-back">← Back to events</a>
         <div className="dir-detail__hero">
-          <div className="dir-detail__photo">
+          <div className="dir-detail__photo dir-detail__photo--flyer">
             {event.imageUrl ? (
-              <img src={event.imageUrl} alt={event.title} />
+              <>
+                <img src={event.imageUrl} alt="" aria-hidden className="dir-detail__photo-bg" />
+                <img src={event.imageUrl} alt={event.title} className="dir-detail__photo-fg" />
+              </>
             ) : (
-              <div className="flex h-full items-center justify-center text-[#FFE5A0]/5">
+              <div className="flex h-full items-center justify-center text-[#FFE5A0]/50">
                 Event flyer
               </div>
             )}
@@ -108,7 +112,7 @@ export default function EventPage({ slug }: EventPageProps) {
               <span className="dir-badge mb-3">Shared by partner</span>
             ) : null}
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#F5B82E]">
-              NYC event
+              {event.city ? `Event · ${event.city}` : "Event"}
             </p>
             <h1 className="mt-2 text-3xl font-bold sm:text-4xl">{event.title}</h1>
             <p className="mt-3 inline-flex items-start gap-2 text-sm text-[#FFE5A0]/85">
@@ -133,7 +137,7 @@ export default function EventPage({ slug }: EventPageProps) {
               </div>
             ) : null}
             {event.description ? (
-              <p className="mt-4 text-[#F7F2EA]/72 leading-relaxed line-clamp-6">
+              <p className="mt-4 text-[#F7F2EA]/72 leading-relaxed whitespace-pre-line">
                 {event.description}
               </p>
             ) : null}
@@ -171,9 +175,33 @@ export default function EventPage({ slug }: EventPageProps) {
       </article>
 
       <div className="dir-sticky-save">
-        <button type="button" className="dir-btn-primary w-full" onClick={joinCta}>
-          Save in BawoSocial
-        </button>
+        {ticketHref ? (
+          <>
+            <a
+              href={ticketHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="dir-btn-primary flex-1"
+            >
+              <Ticket className="h-4 w-4" aria-hidden />
+              Get tickets
+            </a>
+            <button
+              type="button"
+              className="dir-btn-secondary"
+              onClick={joinCta}
+              aria-label="Save in BawoSocial"
+            >
+              <Bookmark className="h-4 w-4" aria-hidden />
+              Save
+            </button>
+          </>
+        ) : (
+          <button type="button" className="dir-btn-primary w-full" onClick={joinCta}>
+            <Bookmark className="h-4 w-4" aria-hidden />
+            Save in BawoSocial
+          </button>
+        )}
       </div>
     </DirectoryShell>
   );

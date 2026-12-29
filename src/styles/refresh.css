@@ -556,3 +556,21 @@ html:has(.bawo-refresh) {
   -webkit-text-fill-color: #F5B82E;
   background: none;
 }
+
+/* Dec 29: no box around the app showcase, the phone sits on the page */
+.bawo-refresh .bawo-next-preview__visual {
+  border: 0;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  overflow: visible;
+  border-radius: 0;
+}
+.bawo-refresh .bawo-next-preview__visual::after { display: none; }
+.bawo-refresh .bawo-next-preview__device-wrap { inset: 0.5rem 0 3.75rem; }
+.bawo-refresh .bawo-next-preview__status { display: none; }
+.bawo-refresh .bawo-next-preview__chrome {
+  inset: auto 0 0.25rem;
+  justify-content: center;
+}
