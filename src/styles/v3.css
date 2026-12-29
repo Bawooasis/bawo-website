@@ -35,12 +35,12 @@
 }
 .bawo-v3 .bawo-site-header__bar { height: var(--bawo-header-height); }
 .bawo-v3 .bawo-site-header { min-height: var(--bawo-header-height); }
-.bawo-v3 .bawo-site-logo__lockup { height: 2.75rem; }
+.bawo-v3 .bawo-site-logo__lockup { height: 3.1rem; }
 @media (min-width: 640px) {
-  .bawo-v3 .bawo-site-logo__lockup { height: 3.25rem; }
+  .bawo-v3 .bawo-site-logo__lockup { height: 3.6rem; }
 }
 @media (min-width: 1280px) {
-  .bawo-v3 .bawo-site-logo__lockup { height: 3.9rem; }
+  .bawo-v3 .bawo-site-logo__lockup { height: 4.5rem; }
 }
 .bawo-v3 .bawo-site-header__pill-item {
   font-size: 1rem;
@@ -89,6 +89,7 @@
     gap: 4rem;
   }
   .bawo-v3 .bawo-hero-cinematic__phone { width: min(30vw, 24rem); }
+  .bawo-v3 .bawo-hero-cinematic__copy-col { max-width: min(48rem, 56vw); }
 }
 .bawo-v3 .bawo-hero-cinematic__copy-col { gap: 1.75rem; }
 .bawo-v3 .bawo-hero-cinematic__title {

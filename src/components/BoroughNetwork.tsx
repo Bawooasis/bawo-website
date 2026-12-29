@@ -38,7 +38,7 @@ export default function BoroughNetwork({ images }: BoroughNetworkProps) {
       aria-labelledby="network-heading"
     >
       <div className="v3-wrap">
-        <header className="v3-head">
+        <div className="v3-head">
           <p className="v3-eyebrow">
             <MapPin className="h-4 w-4" aria-hidden />
             First stop
@@ -47,7 +47,7 @@ export default function BoroughNetwork({ images }: BoroughNetworkProps) {
             {title}
           </h2>
           <p className="v3-lead">{subtitle}</p>
-        </header>
+        </div>
 
         <div className="v3-net">
           <svg className="v3-net__lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>

@@ -17,7 +17,7 @@ export default function SpacesGallery() {
     >
       <span id="community-circles" aria-hidden="true" className="absolute top-0" />
       <div className="v3-wrap">
-        <header className="v3-head">
+        <div className="v3-head">
           <p className="v3-eyebrow">
             <Users className="h-4 w-4" aria-hidden />
             {eyebrow}
@@ -26,7 +26,7 @@ export default function SpacesGallery() {
             {title}
           </h2>
           <p className="v3-lead">{subtitle}</p>
-        </header>
+        </div>
 
         <ul className="v3-spaces" role="list">
           {items.map((space) => (

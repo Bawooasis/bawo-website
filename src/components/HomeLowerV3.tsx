@@ -12,13 +12,13 @@ export function MissionV3() {
   return (
     <section id="community-mission" className="v3-section relative bawo-scroll-anchor" aria-labelledby="mission-heading">
       <div className="v3-wrap">
-        <header className="v3-head">
+        <div className="v3-head">
           <p className="v3-eyebrow">Why we built this</p>
           <h2 id="mission-heading" className="v3-h2">
             {title}
           </h2>
           <p className="v3-lead">{subtitle}</p>
-        </header>
+        </div>
         <ul className="v3-pillars" role="list">
           {pillars.map((pillar) => (
             <li key={pillar.title} className="v3-pillar">
@@ -68,11 +68,11 @@ export function FeaturesV3() {
   return (
     <section id="features" className="v3-section relative bawo-scroll-anchor" aria-labelledby="features-heading">
       <div className="v3-wrap">
-        <header className="v3-head">
+        <div className="v3-head">
           <h2 id="features-heading" className="v3-h2">
             {title}
           </h2>
-        </header>
+        </div>
         <ul className="v3-features" role="list">
           {items.map((item, index) => {
             const Icon = FEATURE_ICONS[index % FEATURE_ICONS.length];
