@@ -111,7 +111,7 @@ export function JoinV3() {
         <MailchimpSignupRow className="v3-join__form" buttonLabel="Join BawoSocial" />
 
         <div className="v3-join__beta">
-          <a href={testflightHref} target="_blank" rel="noopener noreferrer" className="v3-btn v3-btn--solid v3-btn--lg">
+          <a href={testflightHref} target="_blank" rel="noopener noreferrer" className="v3-btn v3-btn--light v3-btn--lg">
             <Apple className="h-5 w-5" aria-hidden />
             {testflightCta}
           </a>

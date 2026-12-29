@@ -200,6 +200,12 @@
   border: 0;
   box-shadow: 0 14px 34px rgba(245, 184, 46, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.6);
 }
+.bawo-v3 .v3-btn--light {
+  background: #F4ECDE;
+  color: #07050B;
+  border: 0;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+}
 .bawo-v3 .v3-btn--ghost {
   background: rgba(255, 255, 255, 0.04);
   color: var(--v3-ivory);
@@ -329,11 +335,11 @@
   width: 100%;
   max-width: 72rem;
   margin-inline: auto;
-  aspect-ratio: 1.05;
-  --v3-node: clamp(5.5rem, 15vw, 11.5rem);
+  aspect-ratio: 0.82;
+  --v3-node: clamp(5.25rem, 14vw, 10rem);
 }
-@media (min-width: 640px) { .bawo-v3 .v3-net { aspect-ratio: 1.5; } }
-@media (min-width: 1024px) { .bawo-v3 .v3-net { aspect-ratio: 2.05; } }
+@media (min-width: 640px) { .bawo-v3 .v3-net { aspect-ratio: 1.15; } }
+@media (min-width: 1024px) { .bawo-v3 .v3-net { aspect-ratio: 1.5; } }
 .bawo-v3 .v3-net__lines {
   position: absolute;
   inset: 0;
@@ -355,6 +361,9 @@
   position: absolute;
   width: var(--v3-node);
   transform: translate(-50%, calc(var(--v3-node) / -2));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
 }
 .bawo-v3 .v3-net__ring {
@@ -376,7 +385,9 @@
 .bawo-v3 .v3-net__ring img { width: 100%; height: 100%; object-fit: cover; }
 .bawo-v3 .v3-net__name {
   margin-top: 0.85rem;
-  margin-inline: -2rem;
+  padding: 0.25rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(13, 7, 22, 0.88);
   white-space: nowrap;
   font-family: var(--font-display, inherit);
   font-size: clamp(0.95rem, 1.8vw, 1.5rem);
@@ -420,20 +431,32 @@
   color: var(--v3-gold);
 }
 
-/* ---------- Partner: drop the box ---------- */
-.bawo-v3 #partner-with-us { position: relative; z-index: 10; padding-block: clamp(4rem, 9vw, 7.5rem); }
-.bawo-v3 #partner-with-us > div { max-width: 64rem; padding-inline: var(--v3-gutter); }
-.bawo-v3 #partner-with-us .glass-card {
-  background: none;
-  border: 0;
-  box-shadow: none;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
+/* ---------- Partner: no box ---------- */
+.bawo-v3 .v3-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.5rem;
+  margin: 2.25rem 0 0;
   padding: 0;
+  list-style: none;
 }
-.bawo-v3 .bawo-page-shell section#partner-with-us h2 { font-size: clamp(2.2rem, 4.8vw, 4rem); font-weight: 800; line-height: 1.05; }
-.bawo-v3 #partner-with-us .space-y-5 > * + * { margin-top: 1.5rem; }
-.bawo-v3 #partner-with-us .flex.flex-col.sm\:flex-row { gap: 1.5rem; }
+.bawo-v3 .v3-tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--v3-gold-hi);
+}
+.bawo-v3 .v3-tags svg { color: var(--v3-gold); }
+.bawo-v3 .v3-partner__actions {
+  margin-top: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem 1.75rem;
+}
 
 /* ---------- Why BawoSocial ---------- */
 .bawo-v3 .v3-why { margin-top: 2.5rem; display: grid; gap: 1.5rem; }
@@ -567,4 +590,16 @@
 .bawo-v3 .v3-footer__fine { font-size: 0.85rem; color: rgba(244, 236, 222, 0.5); }
 @media (max-width: 639px) {
   .bawo-v3 .v3-footer { padding-bottom: calc(var(--bawo-mobile-sticky-cta-height, 4.5rem) + 1.5rem); }
+}
+
+/* App screens: round every screenshot so no square corners or boxes show */
+.bawo-v3 #inside-bawosocial .bawo-app-screen,
+.bawo-v3 #inside-bawosocial .bawo-app-screen img {
+  border-radius: 14% / 6.6%;
+  overflow: hidden;
+  background: transparent;
+  border: 0;
+}
+.bawo-v3 #inside-bawosocial .bawo-app-screen {
+  box-shadow: 0 34px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(245, 184, 46, 0.2);
 }

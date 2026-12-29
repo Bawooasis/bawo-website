@@ -462,8 +462,8 @@ export const CONTENT = {
         links: [
           { label: "Partner with us", href: "/businesses" },
           { label: "Spaces", href: "#spaces" },
-          { label: "Where we’re starting", href: "#building-the-network" },
-          { label: "About BawoSocial", href: "#about" },
+          { label: "Cities", href: "#building-the-network" },
+          { label: "About", href: "#about" },
           { label: "Features", href: "#features" },
           { label: "Events", href: "/nyc#events" },
           { label: "Join BawoSocial", href: "#join" },

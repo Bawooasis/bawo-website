@@ -9,61 +9,36 @@ const audiences = [
 ] as const;
 
 export default function PartnerWithUsSection() {
-  const { headline, body, ctaLabel, inquiryEmail, emailSubject } =
-    CONTENT.partnerWithUs;
+  const { headline, body, ctaLabel, inquiryEmail, emailSubject } = CONTENT.partnerWithUs;
   const mailHref = `mailto:${inquiryEmail}?subject=${encodeURIComponent(emailSubject)}`;
 
   return (
-    <section
-      id="partner-with-us"
-      className="relative py-10 md:py-14 bg-transparent"
-      aria-labelledby="partner-with-us-heading"
-    >
-      <div className="relative z-10 container mx-auto px-6 max-w-5xl">
-        <div className="animate-on-scroll glass-card rounded-3xl p-7 sm:p-10">
-          <div className="space-y-5 text-center sm:text-left">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/40 bg-[#F5B82E]/12 px-3.5 py-1.5 text-sm font-bold tracking-wide text-[#F5B82E]">
-              <Handshake className="w-3.5 h-3.5" aria-hidden />
-              For organizers and owners
-            </div>
-            <h2
-              id="partner-with-us-heading"
-              className="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-bold text-[#F4ECDE] leading-tight"
-            >
-              {headline}
-            </h2>
-            <p className="text-sm sm:text-base md:text-lg text-[#F4ECDE]/80 leading-relaxed">
-              {body}
-            </p>
-
-            <ul className="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-1">
-              {audiences.map(({ label, Icon }) => (
-                <li
-                  key={label}
-                  className="glass-pill inline-flex items-center gap-2 px-3.5 py-1.5 text-sm text-[#FFE5A0] font-semibold"
-                >
-                  <Icon className="w-3.5 h-3.5 text-[#F5B82E] shrink-0" aria-hidden />
-                  {label}
-                </li>
-              ))}
-            </ul>
-
-            <div className="flex flex-col sm:flex-row gap-3.5 pt-2">
-              <a
-                href="/businesses"
-                className="bawo-cta-premium inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full min-h-12 px-7 text-sm font-bold no-underline transition-transform hover:-translate-y-0.5"
-              >
-                <Building2 className="w-4 h-4 shrink-0 text-[#07050B]" aria-hidden />
-                <span>{ctaLabel}</span>
-              </a>
-              <a
-                href={mailHref}
-                className="bawo-cta-outline inline-flex w-full sm:w-auto items-center justify-center rounded-full min-h-12 px-7 text-sm font-bold text-[#F4ECDE] no-underline transition-transform hover:-translate-y-0.5"
-              >
-                Contact partnerships
-              </a>
-            </div>
-          </div>
+    <section id="partner-with-us" className="v3-section relative" aria-labelledby="partner-with-us-heading">
+      <div className="v3-wrap v3-wrap--narrow text-center">
+        <p className="v3-eyebrow">
+          <Handshake className="h-4 w-4" aria-hidden />
+          For organizers and owners
+        </p>
+        <h2 id="partner-with-us-heading" className="v3-h2">
+          {headline}
+        </h2>
+        <p className="v3-lead">{body}</p>
+        <ul className="v3-tags" role="list">
+          {audiences.map(({ label, Icon }) => (
+            <li key={label}>
+              <Icon className="h-4 w-4" aria-hidden />
+              {label}
+            </li>
+          ))}
+        </ul>
+        <div className="v3-partner__actions">
+          <a href="/businesses" className="v3-btn v3-btn--solid">
+            <Building2 className="h-4 w-4" aria-hidden />
+            {ctaLabel}
+          </a>
+          <a href={mailHref} className="v3-btn v3-btn--ghost">
+            Contact partnerships
+          </a>
         </div>
       </div>
     </section>
