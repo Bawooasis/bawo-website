@@ -40,7 +40,7 @@ export const PRIVACY_PAGE = {
   title: "Privacy Policy",
   updated: "December 2026",
   intro:
-    "This Privacy Policy explains how BawoSocial Inc. (“BawoSocial”, “we”, “us”) collects, uses, stores, and shares information when you use joinbawo.com and the BawoSocial iOS app. BawoSocial is operated from the United States, with a New York focus for our NYC community launch.",
+    "This Privacy Policy explains how BawoSocial (“BawoSocial”, “we”, “us”), operated by Alexander Adegbenro, collects, uses, stores, and shares information when you use joinbawo.com and the BawoSocial iOS app. BawoSocial is operated from the United States, with a New York focus for our NYC community launch.",
   sections: [
     {
       heading: "Who we are",
@@ -138,14 +138,14 @@ export const PRIVACY_PAGE = {
 
 export const TERMS_PAGE = {
   title: "Terms of Service",
-  updated: "November 2026",
+  updated: "December 2026",
   intro:
-    "These Terms of Service (“Terms”) govern your use of joinbawo.com and the BawoSocial iOS app operated by BawoSocial Inc. By creating an account or using BawoSocial, you agree to these Terms.",
+    "These Terms of Service (“Terms”) govern your use of joinbawo.com and the BawoSocial iOS app, which are operated by Alexander Adegbenro (“BawoSocial”, “we”, “us”). By creating an account or using BawoSocial, you agree to these Terms.",
   sections: [
     {
       heading: "The service",
       paragraphs: [
-        "BawoSocial helps the Afro diaspora discover businesses, Community Circles, events, and culture, starting in New York City. Features may change as we improve the product.",
+        "BawoSocial helps the Afro diaspora discover businesses, Spaces, events, and culture, starting in New York City. Features may change as we improve the product.",
       ],
     },
     {
@@ -176,9 +176,11 @@ export const TERMS_PAGE = {
       ],
     },
     {
-      heading: "Ticket purchases and third party sites",
+      heading: "Tickets and payments",
       paragraphs: [
-        "Ticket purchases happen on third party sites, not inside BawoSocial checkout. When you follow a ticket link, the purchase is handled by the organizer or ticketing platform under their own terms and privacy policy.",
+        "Some event tickets can be bought inside the BawoSocial app. These are tickets to in-person events, and the payment is processed by Stripe, not Apple In-App Purchase. Stripe handles your card details under its own terms and privacy policy, and BawoSocial does not store your full card number.",
+        "After a successful payment, your ticket appears under My tickets in the app. Each organizer sets their own refund policy, and it is shown on the event page before you buy. If an event is cancelled, you get a full refund to your original payment method through Stripe. Otherwise, refunds are up to the organizer and are processed once the organizer approves them. For help with an in-app ticket, email hello@joinbawo.com.",
+        "Other events link to third party ticketing sites. When you follow one of those links, the purchase is handled by the organizer or ticketing platform under their own terms and privacy policy.",
         AFFILIATE_DISCLOSURE_LINE,
         "Read the full Affiliate disclosure at joinbawo.com/affiliate-disclosure.",
       ],
