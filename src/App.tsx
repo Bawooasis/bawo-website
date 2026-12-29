@@ -303,7 +303,7 @@ function App() {
                             <div className="bawo-hub-ring relative w-[4.75rem] h-[4.75rem] sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 mx-auto overflow-hidden rounded-full shadow-[0_16px_40px_rgba(0,0,0,0.65)] ring-1 ring-[#F5B82E]/35 transition-transform duration-300 hover:scale-[1.04] hover:ring-[#F5B82E]/75">
                               <img
                                 src={BOROUGH_NODE_IMAGES[index]}
-                                alt={`${city.name} hub, BawoSocial NYC`}
+                                alt={`${city.name} hub on BawoSocial`}
                                 className="h-full w-full object-cover"
                                 loading={index < 3 ? "eager" : "lazy"}
                                 decoding="async"
@@ -527,7 +527,7 @@ function App() {
           >
             <div className="px-4 py-3 flex items-center justify-between gap-3">
               <div className="flex flex-col min-w-0 gap-0.5">
-                <span className="text-[#F4ECDE] font-bold text-sm">BawoSocial NYC</span>
+                <span className="text-[#F4ECDE] font-bold text-sm">BawoSocial</span>
                 <span className="text-[#FFE5A0]/75 font-medium text-sm tracking-wide">
                   For the Afro diaspora
                 </span>
