@@ -3867,3 +3867,9 @@ h3.font-display,
   font-size: max(0.875rem, 1em);
   line-height: 1.45;
 }
+
+/* Brand kit v2 lockup, sized everywhere (directory, legal and portal pages too) */
+.bawo-site-logo--lockup { max-width: none; overflow: visible; flex-shrink: 0; display: inline-flex; align-items: center; }
+.bawo-site-logo__lockup { display: block; height: 2.6rem; width: auto; max-width: none; object-fit: contain; }
+@media (max-width: 479px) { .bawo-site-logo__lockup { height: 2.15rem; } }
+@media (min-width: 1024px) { .bawo-site-logo__lockup { height: 3rem; } }
