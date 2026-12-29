@@ -52,7 +52,7 @@ export default function BoroughNetwork({ images }: BoroughNetworkProps) {
         <div className="v3-net">
           <svg className="v3-net__lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
             <defs>
-              <linearGradient id="v3-net-gold" x1="0" y1="0" x2="1" y2="1">
+              <linearGradient id="v3-net-gold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="100">
                 <stop offset="0%" stopColor="#FFE5A0" />
                 <stop offset="55%" stopColor="#F5B82E" />
                 <stop offset="100%" stopColor="#B8750E" />
