@@ -71,7 +71,7 @@ export default function MailchimpSignupRow({
           type="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          placeholder="Enter email for launch updates"
+          placeholder="Your email"
           required
           autoComplete="email"
           disabled={status === "loading"}
@@ -88,7 +88,7 @@ export default function MailchimpSignupRow({
       {message && (
         <p
           className={`mt-3 text-sm font-museo-medium ${
-            status === "success" ? "text-[var(--bawo-gold,#D6B26A)]" : "text-red-400"
+            status === "success" ? "text-[var(--bawo-gold,#F5B82E)]" : "text-red-400"
           }`}
         >
           {message}

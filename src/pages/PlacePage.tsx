@@ -111,7 +111,7 @@ export default function PlacePage({ slug }: PlacePageProps) {
         <div className="dir-detail">
           <div className="dir-empty">{error || "Place not found."}</div>
           <a href="/nyc" className="dir-btn-secondary mt-4 inline-flex">
-            Back to NYC directory
+            Back to Explore
           </a>
         </div>
       </DirectoryShell>
@@ -121,18 +121,19 @@ export default function PlacePage({ slug }: PlacePageProps) {
   return (
     <DirectoryShell active="nyc">
       <article className="dir-detail">
+        <a href="/nyc" className="dir-back">← Back to Explore</a>
         <div className="dir-detail__hero">
           <div className="dir-detail__photo">
             {place.imageUrl ? (
               <img src={place.imageUrl} alt={place.name} />
             ) : (
-              <div className="flex h-full items-center justify-center text-[#F7E7C4]/5">
+              <div className="flex h-full items-center justify-center text-[#FFE5A0]/50">
                 {place.category}
               </div>
             )}
           </div>
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#D6B26A]">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#F5B82E]">
               {[place.cuisine || place.category, place.neighborhood || place.borough]
                 .filter(Boolean)
                 .join(" · ")}
@@ -141,49 +142,50 @@ export default function PlacePage({ slug }: PlacePageProps) {
             <div className="mt-3 flex flex-wrap items-center gap-3 text-sm text-[#F7F2EA]/75">
               {place.rating != null ? (
                 <span className="inline-flex items-center gap-1">
-                  <Star className="h-4 w-4 text-[#D6B26A]" aria-hidden />
+                  <Star className="h-4 w-4 text-[#F5B82E]" aria-hidden />
                   {place.rating.toFixed(1)}
                 </span>
               ) : null}
               {place.priceRange ? <span>{place.priceRange}</span> : null}
               {place.isOpen != null ? (
                 <span className={place.isOpen ? "text-emerald-400" : "text-[#F7F2EA]/55"}>
-                  {place.isOpen ? "Open now" : "Hours vary"}
+                  {place.isOpen ? "Open now" : "Closed now"}
                 </span>
               ) : null}
             </div>
             {place.description ? (
               <p className="mt-4 text-[#F7F2EA]/72 leading-relaxed">{place.description}</p>
             ) : null}
-            {place.hours ? (
-              <p className="mt-3 text-sm text-[#F7F2EA]/65">Hours: {place.hours}</p>
-            ) : null}
-            {place.address ? (
-              <p className="mt-3 inline-flex items-start gap-2 text-sm text-[#F7E7C4]/85">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D6B26A]" aria-hidden />
-                {place.address}
-              </p>
+            {place.hours || place.address || place.phone ? (
+              <dl className="dir-facts">
+                {place.address ? (
+                  <div>
+                    <dt><MapPin className="h-4 w-4" aria-hidden />Address</dt>
+                    <dd>{place.address}</dd>
+                  </div>
+                ) : null}
+                {place.hours ? (
+                  <div>
+                    <dt>Hours</dt>
+                    <dd>{place.hours}</dd>
+                  </div>
+                ) : null}
+                {place.phone ? (
+                  <div>
+                    <dt><Phone className="h-4 w-4" aria-hidden />Phone</dt>
+                    <dd><a href={`tel:${place.phone}`}>{place.phone}</a></dd>
+                  </div>
+                ) : null}
+              </dl>
             ) : null}
 
             <div className="dir-actions">
-              <button type="button" className="dir-btn-primary" onClick={joinCta}>
-                <Bookmark className="h-4 w-4" aria-hidden />
-                Save in BawoSocial
-              </button>
-              <button
-                type="button"
-                className="dir-btn-secondary"
-                onClick={() => sharePlace(place)}
-              >
-                <Share2 className="h-4 w-4" aria-hidden />
-                Share
-              </button>
               {mapsUrl ? (
                 <a
                   href={mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="dir-btn-secondary"
+                  className="dir-btn-primary"
                 >
                   <Navigation className="h-4 w-4" aria-hidden />
                   Directions
@@ -195,6 +197,22 @@ export default function PlacePage({ slug }: PlacePageProps) {
                   Call
                 </a>
               ) : null}
+              <button
+                type="button"
+                className={mapsUrl ? "dir-btn-secondary" : "dir-btn-primary"}
+                onClick={joinCta}
+              >
+                <Bookmark className="h-4 w-4" aria-hidden />
+                Save
+              </button>
+              <button
+                type="button"
+                className="dir-btn-secondary"
+                onClick={() => sharePlace(place)}
+              >
+                <Share2 className="h-4 w-4" aria-hidden />
+                Share
+              </button>
             </div>
           </div>
         </div>
@@ -248,7 +266,7 @@ export default function PlacePage({ slug }: PlacePageProps) {
         ) : null}
 
         <div className="dir-claim-strip">
-          <p className="text-sm font-bold text-[#F7E7C4]">Own this listing?</p>
+          <p className="text-sm font-bold text-[#FFE5A0]">Own this listing?</p>
           <p className="mt-1 text-sm text-[#F7F2EA]/65">
             Claim your business on BawoSocial to update hours, photos, and offers.
           </p>
@@ -259,9 +277,28 @@ export default function PlacePage({ slug }: PlacePageProps) {
       </article>
 
       <div className="dir-sticky-save">
-        <button type="button" className="dir-btn-primary w-full" onClick={joinCta}>
-          Save in BawoSocial
-        </button>
+        {mapsUrl ? (
+          <>
+            <a
+              href={mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="dir-btn-primary flex-1"
+            >
+              <Navigation className="h-4 w-4" aria-hidden />
+              Directions
+            </a>
+            <button type="button" className="dir-btn-secondary" onClick={joinCta}>
+              <Bookmark className="h-4 w-4" aria-hidden />
+              Save
+            </button>
+          </>
+        ) : (
+          <button type="button" className="dir-btn-primary w-full" onClick={joinCta}>
+            <Bookmark className="h-4 w-4" aria-hidden />
+            Save in BawoSocial
+          </button>
+        )}
       </div>
     </DirectoryShell>
   );

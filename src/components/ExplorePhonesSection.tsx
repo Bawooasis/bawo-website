@@ -5,31 +5,31 @@ import { IMAGES } from "../constants/images";
 
 const SCREENS = [
   {
-    badge: "Explore Map · Verified NYC Spots",
-    title: "BUKA & verified NYC spots",
+    badge: "Explore map",
+    title: "Every spot on one map",
     caption:
-      "Filter by Food, Shop, Resources & Services across NYC with golden photo pins, ratings, and one-tap directions.",
+      "Pins for food, shops, salons and wellness. Tap one and the nearest places line up below.",
     image: IMAGES.showcase.explore,
     imageShot: IMAGES.showcase.exploreShot,
-    alt: "BawoSocial Explore Map with BUKA place card and Directions 5.5 mi",
+    alt: "BawoSocial Explore map of Brooklyn with category pins and a list of 29 places nearby",
   },
   {
-    badge: "Community Spaces · Discover",
-    title: "NYC Community Lounge",
+    badge: "Shop",
+    title: "African groceries, beauty and shops",
     caption:
-      "Find your people in Discover with Circles like NYC Community Lounge — purpose, laughs, and absolutely no pressure.",
+      "Find markets like Small Mommi and Ecowas African Food Market in Brooklyn, with directions in one tap.",
     image: IMAGES.showcase.community,
     imageShot: IMAGES.showcase.communityShot,
-    alt: "BawoSocial Community screen showing NYC Community Lounge with Join",
+    alt: "BawoSocial Explore Shop screen listing African markets in East New York, Bed-Stuy and Bushwick, Brooklyn",
   },
   {
-    badge: "Community Circles · Careers",
-    title: "NYC Jobs & Career Network",
+    badge: "Eat",
+    title: "Food that tastes like home",
     caption:
-      "Join the professional Circle — jobs, hiring, and growth with your people.",
+      "BUKA, Laduns Chops, Chuka’s Kitchen and more, each with directions in one tap.",
     image: IMAGES.showcase.circleFeed,
     imageShot: IMAGES.showcase.jobsShot,
-    alt: "BawoSocial Community Circles screen featuring NYC Jobs & Career Network",
+    alt: "BawoSocial Explore Eat screen with African and Caribbean kitchens like BUKA and Chuka’s Kitchen",
   },
 ] as const;
 
@@ -42,19 +42,18 @@ export default function ExplorePhonesSection() {
     >
       <div className="relative z-10 container mx-auto px-5 sm:px-6 max-w-6xl h-full flex flex-col justify-center pt-14 md:pt-16 pb-10 md:pb-12">
         <div className="text-center max-w-2xl mx-auto space-y-3 mb-7 md:mb-9">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/35 bg-[#1C132B]/75 px-3.5 py-1 text-sm font-bold tracking-wide text-[#D6B26A]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/35 bg-[#180B24]/75 px-3.5 py-1 text-sm font-bold tracking-wide text-[#F5B82E]">
             <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden />
             <span>Inside BawoSocial</span>
           </div>
           <h2
             id="explore-phones-heading"
-            className="text-2xl sm:text-3xl md:text-[2.35rem] font-bold font-display text-[#F7F3FA] leading-tight"
+            className="text-2xl sm:text-3xl md:text-[2.35rem] font-bold font-display text-[#F4ECDE] leading-tight"
           >
-            Explore spots, join Circles, and pull up
+            Real screens from the app
           </h2>
-          <p className="text-sm sm:text-base text-[#F7F3FA]/75 leading-relaxed">
-            From verified kitchens like Brooklyn Suya Spot to Circles with a purpose — why
-            we gather, who’s in it, and the next hang.
+          <p className="text-sm sm:text-base text-[#F4ECDE]/75 leading-relaxed">
+            The map, places to eat and places to shop, the way they look on your phone today.
           </p>
         </div>
 
@@ -94,13 +93,13 @@ export default function ExplorePhonesSection() {
                 </AppScreenShot>
               </div>
               <figcaption className="pt-5 space-y-2 text-center sm:text-left">
-                <span className="inline-block rounded-full border border-[#D6B26A]/30 bg-[#D6B26A]/10 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-[#F7E7C4] whitespace-nowrap">
+                <span className="inline-block rounded-full border border-[#F5B82E]/30 bg-[#F5B82E]/10 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-[#FFE5A0] whitespace-nowrap">
                   {screen.badge}
                 </span>
-                <h3 className="text-lg sm:text-xl font-bold font-display text-[#F7F3FA] leading-snug">
+                <h3 className="text-lg sm:text-xl font-bold font-display text-[#F4ECDE] leading-snug">
                   {screen.title}
                 </h3>
-                <p className="text-sm text-[#F7F3FA]/75 leading-relaxed">
+                <p className="text-sm text-[#F4ECDE]/75 leading-relaxed">
                   {screen.caption}
                 </p>
               </figcaption>

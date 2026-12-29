@@ -5,15 +5,15 @@
   --portal-panel: #221525;
   --portal-panel-2: #2A1438;
   --portal-copper: #B87333;
-  --portal-copper-soft: #E9CF94;
-  --portal-pumpkin: #D6B26A;
-  --portal-gold: #D6B26A;
+  --portal-copper-soft: #F9C84A;
+  --portal-pumpkin: #F5B82E;
+  --portal-gold: #F5B82E;
   --portal-text: #F4F4F5;
   --portal-muted: rgba(244, 244, 245, 0.62);
-  --portal-border: rgba(214, 178, 106, 0.2);
+  --portal-border: rgba(245, 184, 46, 0.2);
   --portal-border-soft: rgba(255, 255, 255, 0.075);
-  --portal-success: #D6B26A;
-  --portal-warning: #E9CF94;
+  --portal-success: #F5B82E;
+  --portal-warning: #F9C84A;
   --portal-danger: #ff7777;
 }
 
@@ -166,7 +166,7 @@
 .portal-alert { margin: 1rem clamp(1rem, 3vw, 3rem) 0; padding: 0.9rem 1rem; border: 1px solid; border-radius: 14px; font-size: 0.875rem; }
 .portal-alert.is-error { color: #ffd0d0; border-color: rgba(255, 119, 119, 0.4); background: rgba(255, 119, 119, 0.1); }
 .portal-alert.is-success { color: #c9ffe3; border-color: rgba(97, 210, 154, 0.35); background: rgba(97, 210, 154, 0.1); }
-.portal-alert.is-warning { color: #ffe9c2; border-color: rgba(233, 207, 148, 0.45); background: rgba(233, 207, 148, 0.1); }
+.portal-alert.is-warning { color: #ffe9c2; border-color: rgba(249, 200, 74, 0.45); background: rgba(249, 200, 74, 0.1); }
 
 .portal-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
 .portal-metrics-admin { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -276,7 +276,7 @@
 .portal-row-actions button { min-height: 38px; display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.5rem 0.7rem; border: 1px solid var(--portal-border); border-radius: 10px; color: var(--portal-text); background: rgba(184, 115, 51, 0.08); cursor: pointer; font-size: 0.875rem; }
 .portal-row-actions button:hover { border-color: rgba(242, 179, 126, 0.35); background: rgba(184, 115, 51, 0.14); }
 .portal-row-actions button.is-danger { color: #ffc2c2; border-color: rgba(255, 119, 119, 0.25); }
-.portal-row-actions button.is-primary { color: #08060C; border-color: rgba(255, 205, 163, 0.35); background: linear-gradient(135deg, #F7E7C4, #D6B26A); font-weight: 800; }
+.portal-row-actions button.is-primary { color: #08060C; border-color: rgba(255, 205, 163, 0.35); background: linear-gradient(135deg, #FFE5A0, #F5B82E); font-weight: 800; }
 .portal-row-actions button:disabled,
 .portal-primary-button:disabled { opacity: 0.55; cursor: wait; }
 .portal-row-actions svg { width: 13px; height: 13px; }
@@ -298,7 +298,7 @@
 .portal-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
 .portal-form textarea { resize: vertical; }
 .portal-form-note { margin: 0; color: var(--portal-muted); font-size: 0.875rem; line-height: 1.5; }
-.portal-primary-button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; border: 1px solid rgba(255, 205, 163, 0.35); border-radius: 999px; padding: 0.75rem 1.2rem; color: #08060C; background: linear-gradient(135deg, #F7E7C4, #D6B26A); box-shadow: 0 12px 30px rgba(214, 178, 106, 0.22); font-weight: 800; text-decoration: none; cursor: pointer; }
+.portal-primary-button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; border: 1px solid rgba(255, 205, 163, 0.35); border-radius: 999px; padding: 0.75rem 1.2rem; color: #08060C; background: linear-gradient(135deg, #FFE5A0, #F5B82E); box-shadow: 0 12px 30px rgba(245, 184, 46, 0.22); font-weight: 800; text-decoration: none; cursor: pointer; }
 .portal-primary-button svg { width: 16px; height: 16px; margin-right: 0.45rem; }
 
 .social-ops-hero { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 2rem; overflow: hidden; padding: clamp(1.3rem, 3vw, 2.2rem); border: 1px solid rgba(242, 179, 126, 0.28); border-radius: 24px; background: radial-gradient(circle at 78% 20%, rgba(255, 104, 166, 0.16), transparent 16rem), radial-gradient(circle at 100% 100%, rgba(68, 197, 255, 0.13), transparent 17rem), linear-gradient(135deg, rgba(44, 17, 49, 0.97), rgba(14, 7, 21, 0.98)); box-shadow: 0 24px 70px rgba(0, 0, 0, 0.22); }
@@ -357,7 +357,7 @@
 .social-schedule-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 0.4rem; }
 .social-schedule-row input,
 .social-schedule-row button { min-width: 0; min-height: 38px; border: 1px solid var(--portal-border); border-radius: 9px; padding: 0.45rem 0.55rem; color: var(--portal-text); background: rgba(6, 3, 12, 0.7); font-size: 0.875rem; }
-.social-schedule-row button { color: #08060C; background: linear-gradient(135deg, #F7E7C4, #D6B26A); font-weight: 800; cursor: pointer; }
+.social-schedule-row button { color: #08060C; background: linear-gradient(135deg, #FFE5A0, #F5B82E); font-weight: 800; cursor: pointer; }
 .social-tiktok-controls p { margin: 0; min-height: 0; color: var(--portal-muted); font-size: 0.875rem; line-height: 1.5; }
 .social-tiktok-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
 .social-tiktok-actions button,
@@ -398,7 +398,7 @@
 .crm-lead-controls svg { width: 14px; height: 14px; }
 .crm-activity-composer { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr auto; gap: 0.55rem; }
 .crm-activity-composer textarea { min-height: 70px; border: 1px solid var(--portal-border); border-radius: 11px; padding: 0.7rem; color: var(--portal-text); background: rgba(6, 3, 12, 0.65); resize: vertical; }
-.crm-activity-composer button { align-self: stretch; color: #08060C; background: linear-gradient(135deg, #F7E7C4, #D6B26A); font-weight: 800; cursor: pointer; }
+.crm-activity-composer button { align-self: stretch; color: #08060C; background: linear-gradient(135deg, #FFE5A0, #F5B82E); font-weight: 800; cursor: pointer; }
 
 .portal-callout { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .portal-callout h2 { max-width: 700px; font-size: clamp(1.45rem, 3vw, 2rem); }
@@ -836,20 +836,20 @@
  * BAWOSOCIAL BUSINESS PORTAL — DEEP EGGPLANT + SIGNATURE GOLD + LIQUID GLASS
  * ============================================================================ */
 :root {
-  --portal-bg: #0E0A14;
-  --portal-bg-soft: #1C132B;
-  --portal-panel: #1C132B;
+  --portal-bg: #07050B;
+  --portal-bg-soft: #180B24;
+  --portal-panel: #180B24;
   --portal-panel-2: #2A193D;
-  --portal-copper: #A07636;
-  --portal-copper-soft: #F7E7C4;
-  --portal-pumpkin: #D6B26A;
-  --portal-gold: #D6B26A;
-  --portal-text: #F7F3FA;
-  --portal-muted: rgba(247, 243, 250, 0.72);
-  --portal-border: rgba(214, 178, 106, 0.26);
-  --portal-border-soft: rgba(214, 178, 106, 0.14);
-  --portal-success: #D6B26A;
-  --portal-warning: #F7E7C4;
+  --portal-copper: #B8750E;
+  --portal-copper-soft: #FFE5A0;
+  --portal-pumpkin: #F5B82E;
+  --portal-gold: #F5B82E;
+  --portal-text: #F4ECDE;
+  --portal-muted: rgba(244, 236, 222, 0.72);
+  --portal-border: rgba(245, 184, 46, 0.26);
+  --portal-border-soft: rgba(245, 184, 46, 0.14);
+  --portal-success: #F5B82E;
+  --portal-warning: #FFE5A0;
 }
 
 .portal-shell,
@@ -858,9 +858,9 @@
   font-family: "Outfit", system-ui, sans-serif;
   background:
     radial-gradient(ellipse 60% 42% at 14% 16%, rgba(168, 42, 136, 0.16), transparent 68%),
-    radial-gradient(ellipse 55% 38% at 86% 20%, rgba(214, 178, 106, 0.14), transparent 65%),
-    linear-gradient(180deg, #07050B 0%, #0E0A14 50%, #160F24 100%) !important;
-  color: #F7F3FA;
+    radial-gradient(ellipse 55% 38% at 86% 20%, rgba(245, 184, 46, 0.14), transparent 65%),
+    linear-gradient(180deg, #07050B 0%, #07050B 50%, #160F24 100%) !important;
+  color: #F4ECDE;
 }
 
 .portal-topbar h1,
@@ -877,19 +877,19 @@
 .portal-row-actions button.is-primary,
 .social-schedule-row button,
 .crm-activity-composer button {
-  background: linear-gradient(135deg, #F7E7C4 0%, #D6B26A 55%, #A07636 100%) !important;
-  color: #0E0A14 !important;
+  background: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 55%, #B8750E 100%) !important;
+  color: #07050B !important;
   font-family: "Outfit", system-ui, sans-serif !important;
   font-weight: 700 !important;
-  border: 1px solid rgba(247, 231, 196, 0.58) !important;
+  border: 1px solid rgba(255, 229, 160, 0.58) !important;
   box-shadow:
-    0 12px 30px rgba(214, 178, 106, 0.28),
-    inset 0 1px 0 rgba(247, 231, 196, 0.65) !important;
+    0 12px 30px rgba(245, 184, 46, 0.28),
+    inset 0 1px 0 rgba(255, 229, 160, 0.65) !important;
 }
 
 .portal-primary-button:hover:not(:disabled) {
-  background: linear-gradient(135deg, #E9CF94 0%, #E9CF94 55%, #A07636 100%) !important;
-  color: #0E0A14 !important;
+  background: linear-gradient(135deg, #F9C84A 0%, #F9C84A 55%, #B8750E 100%) !important;
+  color: #07050B !important;
 }
 
 .portal-ghost-button {
@@ -899,9 +899,9 @@
   min-height: 42px;
   padding: 0.55rem 1rem;
   border-radius: 999px;
-  background: linear-gradient(160deg, rgba(28, 19, 43, 0.72) 0%, rgba(14, 10, 22, 0.84) 100%);
-  border: 1px solid rgba(214, 178, 106, 0.32);
-  color: #F7E7C4;
+  background: linear-gradient(160deg, rgba(24, 11, 36, 0.72) 0%, rgba(14, 10, 22, 0.84) 100%);
+  border: 1px solid rgba(245, 184, 46, 0.32);
+  color: #FFE5A0;
   font-size: 0.875rem;
   font-weight: 700;
   text-decoration: none;
@@ -909,8 +909,8 @@
 }
 
 .portal-ghost-button:hover {
-  border-color: rgba(214, 178, 106, 0.65);
-  color: #F7F3FA;
+  border-color: rgba(245, 184, 46, 0.65);
+  color: #F4ECDE;
 }
 
 .portal-business-highlight-card,
@@ -920,50 +920,50 @@
 .portal-metric {
   background: linear-gradient(
     160deg,
-    rgba(28, 19, 43, 0.74) 0%,
+    rgba(24, 11, 36, 0.74) 0%,
     rgba(14, 10, 22, 0.86) 100%
   ) !important;
-  border: 1px solid rgba(214, 178, 106, 0.24) !important;
+  border: 1px solid rgba(245, 184, 46, 0.24) !important;
   backdrop-filter: blur(28px) saturate(165%) !important;
   -webkit-backdrop-filter: blur(28px) saturate(165%) !important;
   box-shadow:
     0 22px 54px rgba(5, 2, 10, 0.58),
-    inset 0 1px 0 rgba(247, 231, 196, 0.28) !important;
+    inset 0 1px 0 rgba(255, 229, 160, 0.28) !important;
 }
 
 .portal-business-badge-row .portal-kicker {
-  background: rgba(214, 178, 106, 0.14) !important;
-  border: 1px solid rgba(214, 178, 106, 0.4) !important;
-  color: #F7E7C4 !important;
+  background: rgba(245, 184, 46, 0.14) !important;
+  border: 1px solid rgba(245, 184, 46, 0.4) !important;
+  color: #FFE5A0 !important;
 }
 
 .portal-business-highlight-icon {
-  background: linear-gradient(135deg, rgba(247, 231, 196, 0.22), rgba(168, 42, 136, 0.2)) !important;
-  border: 1px solid rgba(214, 178, 106, 0.4) !important;
-  color: #D6B26A !important;
+  background: linear-gradient(135deg, rgba(255, 229, 160, 0.22), rgba(168, 42, 136, 0.2)) !important;
+  border: 1px solid rgba(245, 184, 46, 0.4) !important;
+  color: #F5B82E !important;
 }
 
 .portal-business-category-pill {
-  background: rgba(28, 19, 43, 0.68) !important;
-  border: 1px solid rgba(214, 178, 106, 0.24) !important;
-  color: #F7E7C4 !important;
+  background: rgba(24, 11, 36, 0.68) !important;
+  border: 1px solid rgba(245, 184, 46, 0.24) !important;
+  color: #FFE5A0 !important;
 }
 
 .portal-business-category-pill svg {
-  color: #D6B26A !important;
+  color: #F5B82E !important;
 }
 
 .portal-auth-tab.is-active {
-  background: linear-gradient(135deg, #F7E7C4 0%, #D6B26A 55%, #A07636 100%) !important;
-  border: 1px solid rgba(247, 231, 196, 0.6) !important;
-  color: #0E0A14 !important;
+  background: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 55%, #B8750E 100%) !important;
+  border: 1px solid rgba(255, 229, 160, 0.6) !important;
+  color: #07050B !important;
   font-weight: 700 !important;
 }
 
 .portal-text-link,
 .portal-business-auth-card small a,
 .portal-business-auth-logo span {
-  color: #D6B26A !important;
+  color: #F5B82E !important;
 }
 
 /* —— Control Center / Business free auth recovery & OAuth —— */
@@ -1019,8 +1019,8 @@
 }
 
 .portal-oauth-button:hover {
-  border-color: rgba(214, 178, 106, 0.45);
-  background: rgba(214, 178, 106, 0.1);
+  border-color: rgba(245, 184, 46, 0.45);
+  background: rgba(245, 184, 46, 0.1);
   transform: translateY(-1px);
 }
 
@@ -1029,8 +1029,8 @@
   gap: 0.75rem;
   padding: 0.95rem 1rem;
   border-radius: 14px;
-  border: 1px solid rgba(214, 178, 106, 0.22);
-  background: rgba(214, 178, 106, 0.06);
+  border: 1px solid rgba(245, 184, 46, 0.22);
+  background: rgba(245, 184, 46, 0.06);
 }
 
 .portal-recovery-hint {
@@ -1046,9 +1046,9 @@
 }
 
 .portal-alert.is-info {
-  border-color: rgba(214, 178, 106, 0.35);
-  background: rgba(214, 178, 106, 0.12);
-  color: #F7E7C4;
+  border-color: rgba(245, 184, 46, 0.35);
+  background: rgba(245, 184, 46, 0.12);
+  color: #FFE5A0;
 }
 
 .portal-topbar-change-password {
@@ -1085,7 +1085,7 @@
 
 .portal-recovery-steps code {
   font-size: 0.875rem;
-  color: #F7E7C4;
+  color: #FFE5A0;
   word-break: break-all;
 }
 
@@ -1160,7 +1160,7 @@
 }
 
 .social-preview-card:hover {
-  border-color: rgba(214, 178, 106, 0.45);
+  border-color: rgba(245, 184, 46, 0.45);
   transform: translateY(-2px);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
 }
@@ -1179,7 +1179,7 @@
   border: 1px solid var(--portal-border-soft);
   border-radius: 999px;
   color: var(--portal-copper-soft);
-  background: rgba(214, 178, 106, 0.08);
+  background: rgba(245, 184, 46, 0.08);
   font-size: 0.875rem;
   font-weight: 800;
   letter-spacing: 0.04em;
@@ -1218,7 +1218,7 @@
   overflow: hidden;
   border-radius: 12px;
   background:
-    radial-gradient(circle at 30% 20%, rgba(214, 178, 106, 0.18), transparent 55%),
+    radial-gradient(circle at 30% 20%, rgba(245, 184, 46, 0.18), transparent 55%),
     rgba(6, 3, 12, 0.75);
 }
 
@@ -1291,7 +1291,7 @@
 }
 
 .social-calendar-chip:hover {
-  border-color: rgba(214, 178, 106, 0.4);
+  border-color: rgba(245, 184, 46, 0.4);
 }
 
 .social-calendar-chip strong {
@@ -1347,7 +1347,7 @@
   width: 32px;
   height: 32px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #D6B26A, #B87333);
+  background: linear-gradient(135deg, #F5B82E, #B87333);
 }
 
 .social-preview-avatar.is-square {
@@ -1507,10 +1507,10 @@
   width: min(1120px, 100%);
   max-height: min(92vh, 960px);
   overflow: auto;
-  border: 1px solid rgba(214, 178, 106, 0.28);
+  border: 1px solid rgba(245, 184, 46, 0.28);
   border-radius: 22px;
   background:
-    radial-gradient(circle at 12% 0%, rgba(214, 178, 106, 0.12), transparent 22rem),
+    radial-gradient(circle at 12% 0%, rgba(245, 184, 46, 0.12), transparent 22rem),
     linear-gradient(160deg, #1a1222, #0c0812 70%);
   box-shadow: 0 30px 90px rgba(0, 0, 0, 0.45);
 }
@@ -1585,7 +1585,7 @@
 .social-preview-switch button.is-active {
   color: #08060C;
   border-color: transparent;
-  background: linear-gradient(135deg, #F7E7C4, #D6B26A);
+  background: linear-gradient(135deg, #FFE5A0, #F5B82E);
 }
 
 .social-detail-ny,
@@ -1635,7 +1635,7 @@
 .social-detail-actions button.is-primary {
   color: #08060C;
   border-color: transparent;
-  background: linear-gradient(135deg, #F7E7C4, #D6B26A);
+  background: linear-gradient(135deg, #FFE5A0, #F5B82E);
 }
 
 .social-detail-actions svg {
@@ -1647,9 +1647,9 @@
   display: grid;
   gap: 0.55rem;
   padding: 0.85rem;
-  border: 1px solid rgba(214, 178, 106, 0.22);
+  border: 1px solid rgba(245, 184, 46, 0.22);
   border-radius: 14px;
-  background: rgba(214, 178, 106, 0.05);
+  background: rgba(245, 184, 46, 0.05);
 }
 
 .social-detail-schedule h3 {
@@ -1679,7 +1679,7 @@
   display: grid;
   gap: 0.75rem;
   padding: 1.1rem;
-  border: 1px solid rgba(214, 178, 106, 0.3);
+  border: 1px solid rgba(245, 184, 46, 0.3);
   border-radius: 16px;
   background: #16101e;
 }

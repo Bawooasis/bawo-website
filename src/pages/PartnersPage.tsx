@@ -71,7 +71,7 @@ const TABS: PartnerTab[] = [
     benefits: [
       "Society partner link for welcome packets",
       "Co-hosted mixer / orientation event pages",
-      "Warm intro into Community Circles",
+      "Warm intro into Spaces",
     ],
     steps: [
       "Apply with your campus or alumni chapter",
@@ -198,7 +198,7 @@ export default function PartnersPage() {
   return (
     <DirectoryShell active="partners" joinOnPage>
       <section className="dir-hero">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#D6B26A]">
+        <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#F5B82E]">
           Partner with BawoSocial
         </p>
         <h1>
@@ -242,7 +242,7 @@ export default function PartnersPage() {
               <ol className="mt-3 space-y-3">
                 {active.steps.map((step, index) => (
                   <li key={step} className="flex gap-3 text-sm text-[#F7F2EA]/75">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#D6B26A]/35 text-xs font-bold text-[#D6B26A]">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#F5B82E]/35 text-xs font-bold text-[#F5B82E]">
                       {index + 1}
                     </span>
                     {step}
@@ -256,7 +256,7 @@ export default function PartnersPage() {
               <div className="mt-3 space-y-4">
                 {active.faq.map((item) => (
                   <div key={item.q}>
-                    <p className="font-semibold text-[#F7E7C4]">{item.q}</p>
+                    <p className="font-semibold text-[#FFE5A0]">{item.q}</p>
                     <p className="mt-1 text-sm text-[#F7F2EA]/65">{item.a}</p>
                   </div>
                 ))}
@@ -266,10 +266,10 @@ export default function PartnersPage() {
 
           <div className="space-y-6">
             <div className="dir-card dir-kit-preview p-6" ref={kitRef} id="partners-kit-preview">
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#D6B26A]">
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#F5B82E]">
                 Kit preview
               </p>
-              <p className="mt-2 break-all text-sm text-[#F7E7C4]/85">{sampleLink}</p>
+              <p className="mt-2 break-all text-sm text-[#FFE5A0]/85">{sampleLink}</p>
               <div className="mt-4 dir-qr">
                 {qrDataUrl ? (
                   <img
@@ -294,7 +294,7 @@ export default function PartnersPage() {
                 Your name
                 <input
                   required
-                  className="mt-1 w-full rounded-xl border border-[#D6B26A]/25 bg-[#160F24] px-3 py-2.5"
+                  className="mt-1 w-full rounded-xl border border-[#F5B82E]/25 bg-[#160F24] px-3 py-2.5"
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
                 />
@@ -304,7 +304,7 @@ export default function PartnersPage() {
                 <input
                   required
                   type="email"
-                  className="mt-1 w-full rounded-xl border border-[#D6B26A]/25 bg-[#160F24] px-3 py-2.5"
+                  className="mt-1 w-full rounded-xl border border-[#F5B82E]/25 bg-[#160F24] px-3 py-2.5"
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
                 />
@@ -313,7 +313,7 @@ export default function PartnersPage() {
                 Organization / brand
                 <input
                   required
-                  className="mt-1 w-full rounded-xl border border-[#D6B26A]/25 bg-[#160F24] px-3 py-2.5"
+                  className="mt-1 w-full rounded-xl border border-[#F5B82E]/25 bg-[#160F24] px-3 py-2.5"
                   value={form.organization}
                   onChange={(e) =>
                     setForm({ ...form, organization: e.target.value })
@@ -323,7 +323,7 @@ export default function PartnersPage() {
               <label className="block text-sm">
                 City
                 <input
-                  className="mt-1 w-full rounded-xl border border-[#D6B26A]/25 bg-[#160F24] px-3 py-2.5"
+                  className="mt-1 w-full rounded-xl border border-[#F5B82E]/25 bg-[#160F24] px-3 py-2.5"
                   value={form.city}
                   onChange={(e) => setForm({ ...form, city: e.target.value })}
                 />
@@ -331,7 +331,7 @@ export default function PartnersPage() {
               <label className="block text-sm">
                 Website or social
                 <input
-                  className="mt-1 w-full rounded-xl border border-[#D6B26A]/25 bg-[#160F24] px-3 py-2.5"
+                  className="mt-1 w-full rounded-xl border border-[#F5B82E]/25 bg-[#160F24] px-3 py-2.5"
                   value={form.website}
                   onChange={(e) => setForm({ ...form, website: e.target.value })}
                 />
@@ -340,7 +340,7 @@ export default function PartnersPage() {
                 Tell us about your nights / venue / society
                 <textarea
                   rows={4}
-                  className="mt-1 w-full rounded-xl border border-[#D6B26A]/25 bg-[#160F24] px-3 py-2.5"
+                  className="mt-1 w-full rounded-xl border border-[#F5B82E]/25 bg-[#160F24] px-3 py-2.5"
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                 />
@@ -357,7 +357,7 @@ export default function PartnersPage() {
               <p className="text-xs text-[#F7F2EA]/5">
                 Submissions route for manual review. You can also claim a listing
                 anytime in the{" "}
-                <a href="/businesses" className="text-[#D6B26A]">
+                <a href="/businesses" className="text-[#F5B82E]">
                   Business Portal
                 </a>
                 .

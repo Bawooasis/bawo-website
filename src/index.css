@@ -15,11 +15,11 @@
   }
 
   .bawo-forest-text {
-    color: var(--bawo-gold, #D6B26A);
+    color: var(--bawo-gold, #F5B82E);
   }
 
   .bawo-gold-text {
-    color: var(--bawo-gold, #D6B26A);
+    color: var(--bawo-gold, #F5B82E);
   }
 
   .bawo-eyebrow {
@@ -35,8 +35,8 @@
 
   @media (hover: hover) {
     .bawo-hub-ring:hover {
-      --tw-ring-color: rgba(214, 178, 106, 0.5);
-      box-shadow: 0 32px 90px rgba(214, 178, 106, 0.16);
+      --tw-ring-color: rgba(245, 184, 46, 0.5);
+      box-shadow: 0 32px 90px rgba(245, 184, 46, 0.16);
     }
   }
 }
@@ -115,7 +115,7 @@
 
 /* Gold filled CTAs: dark crown. Outline/waitlist keeps cream/gold crown. */
 .bawo-pill-cta-surface svg {
-  color: #0E0A14 !important;
+  color: #07050B !important;
   filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.25));
 }
 
@@ -687,7 +687,7 @@ a.bawo-cta-quiet:active {
 
 /** Solid page canvas background. */
 .bawo-page-bg-base {
-  background-color: var(--bawo-canvas, #0E0A14);
+  background-color: var(--bawo-canvas, #07050B);
 }
 
 /** Hero CTA cluster — quiet secondary links */
@@ -1116,7 +1116,7 @@ a.bawo-cta-quiet:active {
     overflow-x: clip;
     overflow-y: auto;
     min-height: 100%;
-    background-color: var(--bawo-canvas, #0E0A14);
+    background-color: var(--bawo-canvas, #07050B);
     color: var(--bawo-text-primary, #F4F4F5);
     touch-action: pan-y;
     overscroll-behavior-y: auto;
@@ -1163,7 +1163,7 @@ a.bawo-cta-quiet:active {
 
 @media (hover: hover) {
   .glass-card:hover {
-    border-color: rgba(214, 178, 106, 0.45);
+    border-color: rgba(245, 184, 46, 0.45);
     background: var(--bawo-card, #221525);
   }
 }
@@ -1250,7 +1250,7 @@ a.bawo-cta-quiet:active {
     scroll-padding-inline: 0.5rem;
     padding-bottom: 0.85rem;
     -webkit-overflow-scrolling: touch;
-    scrollbar-color: rgba(214, 178, 106, 0.45) transparent;
+    scrollbar-color: rgba(245, 184, 46, 0.45) transparent;
   }
 
   .bawo-circle-card {
@@ -1279,7 +1279,7 @@ a.bawo-cta-quiet:active {
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, transparent 28%),
     rgba(34, 21, 37, 0.88);
-  border: 1px solid rgba(214, 178, 106, 0.16);
+  border: 1px solid rgba(245, 184, 46, 0.16);
   border-radius: var(--bawo-radius-lg, 1rem);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.07),
@@ -1386,7 +1386,7 @@ a.bawo-cta-quiet:active {
   background: linear-gradient(
     90deg,
     rgba(255, 107, 0, 0.55) 0%,
-    rgba(214, 178, 106, 0.22) 55%,
+    rgba(245, 184, 46, 0.22) 55%,
     transparent 100%
   );
   opacity: 0;
@@ -1644,10 +1644,10 @@ a.bawo-cta-quiet:active {
   max-width: 100%;
   background-image: linear-gradient(
     90deg,
-    #F7E7C4 0%,
-    #E9CF94 33%,
-    #D6B26A 66%,
-    #A07636 100%
+    #FFE5A0 0%,
+    #F9C84A 33%,
+    #F5B82E 66%,
+    #B8750E 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -1659,8 +1659,8 @@ a.bawo-cta-quiet:active {
   background-image: none;
   -webkit-background-clip: border-box;
   background-clip: border-box;
-  color: #A07636;
-  -webkit-text-fill-color: #A07636;
+  color: #B8750E;
+  -webkit-text-fill-color: #B8750E;
 }
 
 /* Image fallback stays for no-CSS / crawlers; hide once text wordmark is available */
@@ -1750,13 +1750,13 @@ a.bawo-cta-quiet:active {
   -ms-overflow-style: none;
   padding: 0.2rem 0.35rem;
   border-radius: 9999px;
-  border: 1px solid rgba(214, 178, 106, 0.22);
+  border: 1px solid rgba(245, 184, 46, 0.22);
   background: rgba(26, 10, 40, 0.62);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
   backdrop-filter: blur(14px) saturate(150%);
   box-shadow:
     0 8px 24px rgba(0, 0, 0, 0.28),
-    inset 0 1px 0 rgba(247, 231, 196, 0.12);
+    inset 0 1px 0 rgba(255, 229, 160, 0.12);
 }
 
 .bawo-site-header__pill-track::-webkit-scrollbar {
@@ -1810,8 +1810,8 @@ a.bawo-cta-quiet:active {
 
 @media (hover: hover) {
   .bawo-site-header__pill-item:hover {
-    color: #F7E7C4;
-    background: rgba(214, 178, 106, 0.12);
+    color: #FFE5A0;
+    background: rgba(245, 184, 46, 0.12);
   }
 }
 
@@ -1925,7 +1925,7 @@ a.bawo-cta-quiet:active {
 }
 
 .bawo-site-header__menu-btn:focus-visible {
-  outline: 2px solid rgba(214, 178, 106, 0.7);
+  outline: 2px solid rgba(245, 184, 46, 0.7);
   outline-offset: 2px;
 }
 
@@ -1953,7 +1953,7 @@ a.bawo-cta-quiet:active {
 
 .bawo-site-header__businesses-chip:focus-visible,
 .bawo-site-header__join-btn:focus-visible {
-  outline: 2px solid rgba(214, 178, 106, 0.7);
+  outline: 2px solid rgba(245, 184, 46, 0.7);
   outline-offset: 2px;
 }
 
@@ -2031,17 +2031,17 @@ a.bawo-cta-quiet:active {
   top: var(--bawo-header-offset);
   bottom: 0;
   z-index: 55;
-  border-top: 1px solid rgba(214, 178, 106, 0.16);
+  border-top: 1px solid rgba(245, 184, 46, 0.16);
   background: linear-gradient(
     165deg,
-    rgba(28, 19, 43, 0.92) 0%,
+    rgba(24, 11, 36, 0.92) 0%,
     rgba(14, 10, 22, 0.96) 100%
   );
   -webkit-backdrop-filter: blur(24px) saturate(165%);
   backdrop-filter: blur(24px) saturate(165%);
   box-shadow:
     0 18px 40px rgba(5, 2, 10, 0.45),
-    inset 0 1px 0 rgba(247, 231, 196, 0.12);
+    inset 0 1px 0 rgba(255, 229, 160, 0.12);
   max-height: none;
   height: calc(100dvh - var(--bawo-header-offset));
   min-height: calc(100vh - var(--bawo-header-offset));
@@ -2117,7 +2117,7 @@ body.bawo-menu-open .mobile-sticky-cta {
 }
 
 .bawo-site-header__mobile-link:focus-visible {
-  outline: 2px solid rgba(214, 178, 106, 0.7);
+  outline: 2px solid rgba(245, 184, 46, 0.7);
   outline-offset: 2px;
 }
 
@@ -2216,7 +2216,7 @@ body.bawo-menu-open .mobile-sticky-cta {
 .bawo-hero-neon {
   color: var(--bawo-peach, #FF8C42);
   text-shadow:
-    0 0 1px rgba(214, 178, 106, 0.55),
+    0 0 1px rgba(245, 184, 46, 0.55),
     0 0 18px rgba(255, 107, 0, 0.28),
     0 0 42px rgba(255, 107, 0, 0.14);
 }
@@ -2228,7 +2228,7 @@ body.bawo-menu-open .mobile-sticky-cta {
 .bawo-hero-cinematic__copy {
   max-width: 30rem;
   margin: 0;
-  color: rgba(247, 243, 250, 0.62);
+  color: rgba(244, 236, 222, 0.62);
   font-family: "Outfit", system-ui, sans-serif;
   font-size: clamp(0.8125rem, 1.05vw, 0.875rem);
   font-weight: 400;
@@ -2259,7 +2259,7 @@ body.bawo-menu-open .mobile-sticky-cta {
 }
 
 .bawo-hero-cinematic__textlink:hover {
-  color: #D6B26A;
+  color: #F5B82E;
 }
 
 .bawo-hero-cinematic__pill {
@@ -2283,7 +2283,7 @@ body.bawo-menu-open .mobile-sticky-cta {
 }
 
 .bawo-hero-cinematic__pill:hover {
-  border-color: rgba(214, 178, 106, 0.55);
+  border-color: rgba(245, 184, 46, 0.55);
   background: rgba(255, 107, 0, 0.12);
 }
 
@@ -2294,7 +2294,7 @@ body.bawo-menu-open .mobile-sticky-cta {
 }
 
 .bawo-hero-cinematic__pill--solid:hover {
-  background: #D6B26A;
+  background: #F5B82E;
   color: #08060C;
   border-color: transparent;
 }
@@ -2564,10 +2564,10 @@ body.bawo-menu-open .mobile-sticky-cta {
   min-height: 38rem;
   border-radius: 1.75rem;
   overflow: hidden;
-  border: 1px solid rgba(214, 178, 106, 0.28);
+  border: 1px solid rgba(245, 184, 46, 0.28);
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.08), transparent 32%),
-    radial-gradient(ellipse 70% 60% at 30% 20%, rgba(214, 178, 106, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 60% at 30% 20%, rgba(245, 184, 46, 0.12) 0%, transparent 55%),
     radial-gradient(ellipse 60% 50% at 80% 70%, rgba(255, 107, 0, 0.06) 0%, transparent 60%),
     rgba(8, 6, 12, 0.72);
   backdrop-filter: blur(18px) saturate(1.3);
@@ -2594,12 +2594,12 @@ body.bawo-menu-open .mobile-sticky-cta {
 .bawo-next-preview__active-card {
   padding: 1.15rem 1.2rem 1.25rem;
   border-radius: 1.25rem;
-  border: 1px solid rgba(214, 178, 106, 0.35);
+  border: 1px solid rgba(245, 184, 46, 0.35);
   background:
     linear-gradient(160deg, rgba(36, 22, 52, 0.88), rgba(16, 10, 26, 0.78));
   box-shadow:
     0 16px 40px rgba(0, 0, 0, 0.35),
-    inset 0 1px 0 rgba(247, 231, 196, 0.14);
+    inset 0 1px 0 rgba(255, 229, 160, 0.14);
 }
 
 .bawo-next-preview__device-wrap {
@@ -2717,7 +2717,7 @@ body.bawo-menu-open .mobile-sticky-cta {
 @media (hover: hover) {
   .bawo-next-preview__expand:hover {
     background: rgba(25, 13, 31, 0.94);
-    border-color: rgba(214, 178, 106, 0.62);
+    border-color: rgba(245, 184, 46, 0.62);
   }
 }
 
@@ -3450,69 +3450,69 @@ body.bawo-menu-open .mobile-sticky-cta {
   letter-spacing: 0.015em;
   color: #fff6ea;
   text-decoration: none;
-  background: linear-gradient(135deg, rgba(214, 178, 106, 0.18), rgba(160, 118, 54, 0.14));
-  border: 1px solid rgba(214, 178, 106, 0.45);
+  background: linear-gradient(135deg, rgba(245, 184, 46, 0.18), rgba(184, 117, 14, 0.14));
+  border: 1px solid rgba(245, 184, 46, 0.45);
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
   transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
 }
 
 .bawo-site-header__businesses-chip:hover {
-  border-color: rgba(214, 178, 106, 0.8);
-  background: linear-gradient(135deg, rgba(214, 178, 106, 0.28), rgba(160, 118, 54, 0.22));
+  border-color: rgba(245, 184, 46, 0.8);
+  background: linear-gradient(135deg, rgba(245, 184, 46, 0.28), rgba(184, 117, 14, 0.22));
   transform: translateY(-1px);
 }
 
 .bawo-site-header__nav-link--business {
-  color: #F7E7C4 !important;
-  background: rgba(214, 178, 106, 0.08);
-  border: 1px solid rgba(214, 178, 106, 0.26);
+  color: #FFE5A0 !important;
+  background: rgba(245, 184, 46, 0.08);
+  border: 1px solid rgba(245, 184, 46, 0.26);
 }
 
 .bawo-site-header__nav-link--business:hover {
-  background: rgba(214, 178, 106, 0.16) !important;
-  border-color: rgba(214, 178, 106, 0.52);
+  background: rgba(245, 184, 46, 0.16) !important;
+  border-color: rgba(245, 184, 46, 0.52);
 }
 
 .bawo-hero-cinematic__pill--business {
   display: inline-flex;
   align-items: center;
   gap: 0.42rem;
-  border-color: rgba(214, 178, 106, 0.5) !important;
-  background: linear-gradient(135deg, rgba(214, 178, 106, 0.2), rgba(160, 118, 54, 0.14)) !important;
+  border-color: rgba(245, 184, 46, 0.5) !important;
+  background: linear-gradient(135deg, rgba(245, 184, 46, 0.2), rgba(184, 117, 14, 0.14)) !important;
   color: #fff8ee !important;
 }
 
 .bawo-hero-cinematic__pill--business:hover {
-  border-color: rgba(214, 178, 106, 0.85) !important;
-  background: linear-gradient(135deg, rgba(214, 178, 106, 0.3), rgba(160, 118, 54, 0.24)) !important;
+  border-color: rgba(245, 184, 46, 0.85) !important;
+  background: linear-gradient(135deg, rgba(245, 184, 46, 0.3), rgba(184, 117, 14, 0.24)) !important;
 }
 
 /* ============================================================================
  * BAWOSOCIAL $50,000 FLAGSHIP THEME OVERRIDES
- * Deep Eggplant (#07050B -> #0E0A14 -> #160F24) + Signature Warm Gold (#D6B26A)
+ * Deep Eggplant (#07050B -> #07050B -> #160F24) + Signature Warm Gold (#F5B82E)
  * + True Liquid Glass + Outfit (single brand typeface)
  * ============================================================================ */
 
 :root {
-  --bawo-canvas: #0E0A14;
+  --bawo-canvas: #07050B;
   --bawo-ink: #07050B;
-  --bawo-navy: #0E0A14;
+  --bawo-navy: #07050B;
   --bawo-eggplant: #160F24;
   --bawo-eggplant-light: #2A193D;
-  --bawo-card: #1C132B;
-  --bawo-glass-card-bg: rgba(28, 19, 43, 0.72);
-  --bawo-pumpkin: #D6B26A;
-  --bawo-peach: #F7E7C4;
-  --bawo-gold: #D6B26A;
-  --bawo-gold-glow: #E9CF94;
-  --bawo-gold-deep: #A07636;
-  --bawo-copper: #A07636;
-  --bawo-brand-cta-orange: #D6B26A;
-  --bawo-text-primary: #F7F3FA;
-  --bawo-cta-text: #0E0A14;
-  --bawo-liquid-glass-fill: #D6B26A;
-  --bawo-liquid-glass-hover-bg: #E9CF94;
-  --bawo-pill-gradient: linear-gradient(135deg, #F7E7C4 0%, #D6B26A 55%, #A07636 100%);
+  --bawo-card: #180B24;
+  --bawo-glass-card-bg: rgba(24, 11, 36, 0.72);
+  --bawo-pumpkin: #F5B82E;
+  --bawo-peach: #FFE5A0;
+  --bawo-gold: #F5B82E;
+  --bawo-gold-glow: #F9C84A;
+  --bawo-gold-deep: #B8750E;
+  --bawo-copper: #B8750E;
+  --bawo-brand-cta-orange: #F5B82E;
+  --bawo-text-primary: #F4ECDE;
+  --bawo-cta-text: #07050B;
+  --bawo-liquid-glass-fill: #F5B82E;
+  --bawo-liquid-glass-hover-bg: #F9C84A;
+  --bawo-pill-gradient: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 55%, #B8750E 100%);
 }
 
 html,
@@ -3520,8 +3520,8 @@ body {
   font-family: "Outfit", system-ui, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
-  background-color: #0E0A14;
-  color: #F7F3FA;
+  background-color: #07050B;
+  color: #F4ECDE;
 }
 
 button,
@@ -3537,10 +3537,10 @@ footer {
 
 /* Solid Deep Eggplant canvas — no magenta/purple wash on first paint. */
 .bawo-page-bg-base {
-  background-color: #0E0A14;
+  background-color: #07050B;
   background-image:
-    radial-gradient(ellipse 55% 40% at 84% 24%, rgba(214, 178, 106, 0.1) 0%, transparent 65%),
-    linear-gradient(180deg, #07050B 0%, #0E0A14 55%, #0E0A14 100%);
+    radial-gradient(ellipse 55% 40% at 84% 24%, rgba(245, 184, 46, 0.1) 0%, transparent 65%),
+    linear-gradient(180deg, #07050B 0%, #07050B 55%, #07050B 100%);
 }
 
 /* Outfit display / heading typography */
@@ -3560,7 +3560,7 @@ h3.font-display,
   max-width: 14ch;
   font-size: clamp(2.75rem, 6.6vw, 5.25rem);
   line-height: 0.98;
-  color: #F7F3FA;
+  color: #F4ECDE;
   text-shadow: 0 12px 38px rgba(7, 5, 11, 0.72);
 }
 
@@ -3570,29 +3570,29 @@ h3.font-display,
 
 .bawo-hero-neon,
 .bawo-text-cta-gradient {
-  background: linear-gradient(135deg, #F7E7C4 0%, #D6B26A 52%, #A07636 100%);
+  background: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 52%, #B8750E 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent !important;
   -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 32px rgba(214, 178, 106, 0.24);
+  text-shadow: 0 0 32px rgba(245, 184, 46, 0.24);
 }
 
-/* Signature Warm Gold Primary CTAs with Dark Eggplant #0E0A14 Bold Text */
+/* Signature Warm Gold Primary CTAs with Dark Eggplant #07050B Bold Text */
 .bawo-cta-quiet,
 .bawo-cta-premium,
 .bawo-pill-cta-surface,
 .bawo-cta-glass-primary,
 .liquid-glass-cta {
-  background: linear-gradient(135deg, #F7E7C4 0%, #D6B26A 55%, #A07636 100%) !important;
-  color: #0E0A14 !important;
+  background: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 55%, #B8750E 100%) !important;
+  color: #07050B !important;
   font-family: "Outfit", system-ui, sans-serif !important;
   font-weight: 700 !important;
-  border: 1px solid rgba(247, 231, 196, 0.55) !important;
+  border: 1px solid rgba(255, 229, 160, 0.55) !important;
   box-shadow:
-    0 12px 32px rgba(214, 178, 106, 0.28),
+    0 12px 32px rgba(245, 184, 46, 0.28),
     0 4px 12px rgba(7, 5, 11, 0.45),
-    inset 0 1px 0 rgba(247, 231, 196, 0.65) !important;
+    inset 0 1px 0 rgba(255, 229, 160, 0.65) !important;
 }
 
 .bawo-cta-quiet:hover,
@@ -3600,20 +3600,20 @@ h3.font-display,
 .bawo-pill-cta-surface:hover,
 .bawo-cta-glass-primary:hover,
 .liquid-glass-cta:hover:not(:disabled) {
-  background: linear-gradient(135deg, #F7E7C4 0%, #E9CF94 55%, #D6B26A 100%) !important;
-  color: #0E0A14 !important;
-  border-color: rgba(247, 231, 196, 0.8) !important;
+  background: linear-gradient(135deg, #FFE5A0 0%, #F9C84A 55%, #F5B82E 100%) !important;
+  color: #07050B !important;
+  border-color: rgba(255, 229, 160, 0.8) !important;
   box-shadow:
-    0 16px 38px rgba(214, 178, 106, 0.38),
+    0 16px 38px rgba(245, 184, 46, 0.38),
     0 6px 16px rgba(7, 5, 11, 0.5),
-    inset 0 1px 0 rgba(247, 231, 196, 0.8) !important;
+    inset 0 1px 0 rgba(255, 229, 160, 0.8) !important;
 }
 
 .bawo-cta-quiet span,
 .bawo-cta-premium span,
 .bawo-pill-cta-surface span,
 .liquid-glass-cta span {
-  color: #0E0A14 !important;
+  color: #07050B !important;
   text-shadow: none !important;
   font-weight: 700 !important;
 }
@@ -3622,7 +3622,7 @@ h3.font-display,
 .bawo-cta-premium svg,
 .bawo-pill-cta-surface svg,
 .liquid-glass-cta svg {
-  color: #0E0A14 !important;
+  color: #07050B !important;
 }
 
 /* Secondary / Outline Liquid Glass Pill Buttons */
@@ -3630,38 +3630,38 @@ h3.font-display,
 .bawo-cta-secondary,
 .bawo-cta-glass-secondary {
   background: linear-gradient(160deg, rgba(34, 22, 52, 0.76) 0%, rgba(16, 10, 26, 0.88) 100%) !important;
-  color: #F7F3FA !important;
-  border: 1px solid rgba(214, 178, 106, 0.34) !important;
+  color: #F4ECDE !important;
+  border: 1px solid rgba(245, 184, 46, 0.34) !important;
   backdrop-filter: blur(24px) saturate(165%);
   -webkit-backdrop-filter: blur(24px) saturate(165%);
   box-shadow:
     0 10px 28px rgba(5, 2, 10, 0.48),
-    inset 0 1px 0 rgba(247, 231, 196, 0.24) !important;
+    inset 0 1px 0 rgba(255, 229, 160, 0.24) !important;
 }
 
 .bawo-cta-outline span,
 .bawo-cta-secondary span,
 .bawo-cta-glass-secondary span {
-  color: #F7F3FA !important;
+  color: #F4ECDE !important;
 }
 
 .bawo-cta-outline svg,
 .bawo-cta-secondary svg,
 .bawo-cta-glass-secondary svg {
-  color: #E9CF94 !important;
+  color: #F9C84A !important;
 }
 
 .bawo-cta-outline:hover,
 .bawo-cta-secondary:hover,
 .bawo-cta-glass-secondary:hover {
-  border-color: rgba(214, 178, 106, 0.65) !important;
+  border-color: rgba(245, 184, 46, 0.65) !important;
   background: linear-gradient(160deg, rgba(44, 28, 66, 0.84) 0%, rgba(22, 14, 36, 0.92) 100%) !important;
 }
 
 /* Sticky mobile Businesses outline: high-contrast label on dark bar */
 .mobile-sticky-cta .bawo-cta-outline {
-  border-color: rgba(233, 207, 148, 0.72) !important;
-  color: #F7E7C4 !important;
+  border-color: rgba(249, 200, 74, 0.72) !important;
+  color: #FFE5A0 !important;
   background: linear-gradient(
     160deg,
     rgba(42, 28, 62, 0.92) 0%,
@@ -3670,11 +3670,11 @@ h3.font-display,
 }
 
 .mobile-sticky-cta .bawo-cta-outline span {
-  color: #F7E7C4 !important;
+  color: #FFE5A0 !important;
 }
 
 .mobile-sticky-cta .bawo-cta-outline svg {
-  color: #E9CF94 !important;
+  color: #F9C84A !important;
 }
 
 /* True Liquid Glass Surfaces across Cards, Header, Showcase Panels & FAQ */
@@ -3682,21 +3682,21 @@ h3.font-display,
 .bawo-faq-panel {
   background: linear-gradient(
     160deg,
-    rgba(28, 19, 43, 0.72) 0%,
+    rgba(24, 11, 36, 0.72) 0%,
     rgba(14, 10, 22, 0.84) 100%
   ) !important;
-  border: 1px solid rgba(214, 178, 106, 0.24) !important;
+  border: 1px solid rgba(245, 184, 46, 0.24) !important;
   backdrop-filter: blur(28px) saturate(165%) !important;
   -webkit-backdrop-filter: blur(28px) saturate(165%) !important;
   box-shadow:
     0 20px 48px rgba(5, 2, 10, 0.56),
-    inset 0 1px 0 rgba(247, 231, 196, 0.28) !important;
+    inset 0 1px 0 rgba(255, 229, 160, 0.28) !important;
 }
 
 @media (hover: hover) {
   .glass-card:hover,
   .bawo-faq-panel:hover {
-    border-color: rgba(214, 178, 106, 0.48) !important;
+    border-color: rgba(245, 184, 46, 0.48) !important;
     background: linear-gradient(
       160deg,
       rgba(36, 24, 56, 0.78) 0%,
@@ -3704,8 +3704,8 @@ h3.font-display,
     ) !important;
     box-shadow:
       0 24px 56px rgba(5, 2, 10, 0.64),
-      0 0 28px rgba(214, 178, 106, 0.1),
-      inset 0 1px 0 rgba(247, 231, 196, 0.36) !important;
+      0 0 28px rgba(245, 184, 46, 0.1),
+      inset 0 1px 0 rgba(255, 229, 160, 0.36) !important;
   }
 }
 
@@ -3715,19 +3715,19 @@ h3.font-display,
     rgba(32, 20, 48, 0.74) 0%,
     rgba(16, 10, 26, 0.84) 100%
   ) !important;
-  border: 1px solid rgba(214, 178, 106, 0.26) !important;
+  border: 1px solid rgba(245, 184, 46, 0.26) !important;
   backdrop-filter: blur(20px) saturate(160%) !important;
   -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
-  box-shadow: inset 0 1px 0 rgba(247, 231, 196, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 229, 160, 0.22);
 }
 
 /* Top nav blends into hero — no hairline, border, shadow, or hard fade edge */
 .bawo-site-header {
   background: linear-gradient(
     180deg,
-    rgba(14, 10, 20, 0.72) 0%,
-    rgba(14, 10, 20, 0.22) 42%,
-    rgba(14, 10, 20, 0) 100%
+    rgba(7, 5, 11, 0.72) 0%,
+    rgba(7, 5, 11, 0.22) 42%,
+    rgba(7, 5, 11, 0) 100%
   ) !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
@@ -3749,12 +3749,12 @@ h3.font-display,
 
 .bawo-site-header--scrolled,
 .bawo-site-header--menu-open {
-  background: rgba(14, 10, 20, 0.78) !important;
+  background: rgba(7, 5, 11, 0.78) !important;
   -webkit-backdrop-filter: blur(18px) saturate(160%) !important;
   backdrop-filter: blur(18px) saturate(160%) !important;
   padding-bottom: 0 !important;
   box-shadow: 0 10px 28px rgba(5, 2, 10, 0.28) !important;
-  border-bottom: 1px solid rgba(214, 178, 106, 0.12) !important;
+  border-bottom: 1px solid rgba(245, 184, 46, 0.12) !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -3777,11 +3777,11 @@ h3.font-display,
 }
 
 .bawo-site-header__mobile-panel {
-  border-top: 1px solid rgba(214, 178, 106, 0.14) !important;
+  border-top: 1px solid rgba(245, 184, 46, 0.14) !important;
   /* Keep sheet opaque enough that hero copy never peeks/clips under the edge */
   background: linear-gradient(
     165deg,
-    rgba(28, 19, 43, 0.94) 0%,
+    rgba(24, 11, 36, 0.94) 0%,
     rgba(14, 10, 22, 0.97) 100%
   ) !important;
   -webkit-backdrop-filter: blur(24px) saturate(165%) !important;
@@ -3798,29 +3798,29 @@ h3.font-display,
 /* Prominent Gold Businesses Chip in Top Bar */
 .bawo-site-header__businesses-chip {
   font-family: "Outfit", system-ui, sans-serif;
-  background: linear-gradient(135deg, rgba(247, 231, 196, 0.2), rgba(214, 178, 106, 0.12));
-  border: 1px solid rgba(214, 178, 106, 0.48);
-  color: #F7E7C4;
+  background: linear-gradient(135deg, rgba(255, 229, 160, 0.2), rgba(245, 184, 46, 0.12));
+  border: 1px solid rgba(245, 184, 46, 0.48);
+  color: #FFE5A0;
   box-shadow:
     0 6px 20px rgba(5, 2, 10, 0.38),
-    inset 0 1px 0 rgba(247, 231, 196, 0.28);
+    inset 0 1px 0 rgba(255, 229, 160, 0.28);
 }
 
 .bawo-site-header__businesses-chip:hover {
-  background: linear-gradient(135deg, #F7E7C4 0%, #D6B26A 55%, #A07636 100%);
-  color: #0E0A14;
-  border-color: rgba(247, 231, 196, 0.85);
+  background: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 55%, #B8750E 100%);
+  color: #07050B;
+  border-color: rgba(255, 229, 160, 0.85);
 }
 
 .bawo-site-header__businesses-chip:hover svg {
-  color: #0E0A14 !important;
+  color: #07050B !important;
 }
 
 /* Hero cinematic stage shade over the solid page canvas */
 .bawo-hero-cinematic__shade {
   background:
-    radial-gradient(ellipse 52% 46% at 62% 48%, rgba(14, 10, 20, 0.14) 0%, transparent 72%),
-    linear-gradient(to top, rgba(14, 10, 20, 0.48) 0%, transparent 32%) !important;
+    radial-gradient(ellipse 52% 46% at 62% 48%, rgba(7, 5, 11, 0.14) 0%, transparent 72%),
+    linear-gradient(to top, rgba(7, 5, 11, 0.48) 0%, transparent 32%) !important;
 }
 
 .bawo-hero-cinematic__pill {
@@ -3828,24 +3828,24 @@ h3.font-display,
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
   background: rgba(24, 15, 38, 0.68) !important;
-  border: 1px solid rgba(214, 178, 106, 0.24) !important;
-  box-shadow: inset 0 1px 0 rgba(247, 231, 196, 0.18);
+  border: 1px solid rgba(245, 184, 46, 0.24) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 229, 160, 0.18);
 }
 
 .bawo-hero-cinematic__pill:hover {
-  border-color: rgba(214, 178, 106, 0.55) !important;
+  border-color: rgba(245, 184, 46, 0.55) !important;
   background: rgba(36, 22, 56, 0.82) !important;
 }
 
 .bawo-hero-cinematic__pill--business {
-  background: linear-gradient(135deg, rgba(247, 231, 196, 0.22), rgba(214, 178, 106, 0.14)) !important;
-  border-color: rgba(214, 178, 106, 0.55) !important;
-  color: #F7E7C4 !important;
+  background: linear-gradient(135deg, rgba(255, 229, 160, 0.22), rgba(245, 184, 46, 0.14)) !important;
+  border-color: rgba(245, 184, 46, 0.55) !important;
+  color: #FFE5A0 !important;
 }
 
 /* Founding Member Checkout Modal in Deep Eggplant + Gold */
 .bawo-modal-panel {
-  border: 1px solid rgba(214, 178, 106, 0.32) !important;
+  border: 1px solid rgba(245, 184, 46, 0.32) !important;
   background: linear-gradient(
     165deg,
     rgba(32, 20, 48, 0.96) 0%,
@@ -3854,8 +3854,8 @@ h3.font-display,
   ) !important;
   box-shadow:
     0 28px 72px rgba(5, 2, 10, 0.72),
-    0 0 44px rgba(214, 178, 106, 0.12),
-    inset 0 1px 0 rgba(247, 231, 196, 0.28) !important;
+    0 0 44px rgba(245, 184, 46, 0.12),
+    inset 0 1px 0 rgba(255, 229, 160, 0.28) !important;
 }
 
 /* Readable type floor: no visible UI text below 14px */
@@ -3867,3 +3867,9 @@ h3.font-display,
   font-size: max(0.875rem, 1em);
   line-height: 1.45;
 }
+
+/* Brand kit v2 lockup, sized everywhere (directory, legal and portal pages too) */
+.bawo-site-logo--lockup { max-width: none; overflow: visible; flex-shrink: 0; display: inline-flex; align-items: center; }
+.bawo-site-logo__lockup { display: block; height: 2.6rem; width: auto; max-width: none; object-fit: contain; }
+@media (max-width: 479px) { .bawo-site-logo__lockup { height: 2.15rem; } }
+@media (min-width: 1024px) { .bawo-site-logo__lockup { height: 3rem; } }

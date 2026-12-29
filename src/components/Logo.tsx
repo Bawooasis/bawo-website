@@ -1,24 +1,18 @@
 import { IMAGES } from '../constants/images';
 
+/** BawoSocial horizontal lockup from brand kit v2 (dark surfaces). */
 const Logo = () => {
   return (
-    <div className="relative inline-flex items-center gap-2">
+    <div className="relative inline-flex items-center">
       <img
-        src={IMAGES.assets.mark}
-        alt=""
-        className="h-8 w-8 sm:h-9 sm:w-9 object-contain"
-        width={256}
-        height={256}
-        decoding="async"
-        aria-hidden
-      />
-      <span className="bawo-site-logo__wordmark text-[1.35rem] sm:text-[1.5rem] md:text-[1.65rem] transition-transform duration-300 hover:scale-[1.02]">
-        BawoSocial
-      </span>
-      <img
-        src={IMAGES.assets.logo}
+        src={IMAGES.assets.lockup}
+        srcSet={`${IMAGES.assets.lockup} 600w, ${IMAGES.assets.lockup2x} 1200w`}
+        sizes="220px"
         alt="BawoSocial"
-        className="sr-only"
+        className="h-10 sm:h-12 w-auto object-contain"
+        width={600}
+        height={200}
+        decoding="async"
       />
     </div>
   );

@@ -1,14 +1,14 @@
 /**
  * Tier-1 palette — Deep Eggplant + App Gold + Liquid Glass
  * Mirrors the BawoSocial mobile app gold:
- *   Primary Gold: #D6B26A / light #F7E7C4 / glow #E9CF94 / deep #A07636
- *   Deep Eggplant Canvas: #07050B -> #0E0A14 -> #160F24
- *   Gold CTA Button Text: #0E0A14 (Dark Eggplant Bold)
+ *   Primary Gold: #F5B82E / light #FFE5A0 / glow #F9C84A / deep #B8750E
+ *   Deep Eggplant Canvas: #07050B -> #07050B -> #160F24
+ *   Gold CTA Button Text: #07050B (Dark Eggplant Bold)
  */
-const BRAND_CTA_GOLD = "#D6B26A";
-const GOLD_LIGHT = "#F7E7C4";
-const GOLD_GLOW = "#E9CF94";
-const GOLD_DEEP = "#A07636";
+const BRAND_CTA_GOLD = "#F5B82E";
+const GOLD_LIGHT = "#FFE5A0";
+const GOLD_GLOW = "#F9C84A";
+const GOLD_DEEP = "#B8750E";
 
 /** Content palette — UI accents & surfaces */
 export const contentPalette = {
@@ -18,17 +18,17 @@ export const contentPalette = {
   goldGlow: GOLD_GLOW,
   goldDeep: GOLD_DEEP,
   ink: "#07050B",
-  navy: "#0E0A14",
+  navy: "#07050B",
   eggplant: "#160F24",
   eggplantLight: "#2A193D",
 };
 
 export const palette = {
   obsidian: {
-    /** Deep Eggplant base (#07050B–#0E0A14) */
-    canvas: "#0E0A14",
+    /** Deep Eggplant base (#07050B–#07050B) */
+    canvas: "#07050B",
     /** Cards, panels, elevated surfaces — Liquid Glass deep eggplant */
-    elevated: "#1C132B",
+    elevated: "#180B24",
     depth: "#160F24",
   },
   content: contentPalette,
@@ -42,7 +42,7 @@ export const palette = {
   heritageGold: contentPalette.gold,
   sectionTitleAccent: contentPalette.gold,
   /** Dark Eggplant Bold text on all Gold CTA buttons/pills/tabs */
-  textOnCta: "#0E0A14",
+  textOnCta: "#07050B",
   glass: {
     fill: "rgba(28, 19, 43, 0.72)",
     fillRaised: "rgba(38, 24, 58, 0.80)",

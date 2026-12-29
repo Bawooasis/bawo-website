@@ -18,18 +18,18 @@ export default function CommunityMissionSection() {
               className="glass-card rounded-xl p-3.5 flex flex-col justify-between gap-2 transition-transform duration-300 hover:-translate-y-0.5"
             >
               <div className="space-y-0.5">
-                <span className="inline-flex items-center gap-1.5 text-[0.65rem] font-bold uppercase tracking-wider text-[#D6B26A]">
+                <span className="inline-flex items-center gap-1.5 text-[0.65rem] font-bold uppercase tracking-wider text-[#F5B82E]">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#10B981] animate-pulse" aria-hidden />
                   {b.spotsCount}
                 </span>
-                <h3 className="text-base font-bold font-display text-[#F7F3FA] leading-snug">
+                <h3 className="text-base font-bold font-display text-[#F4ECDE] leading-snug">
                   {b.name}
                 </h3>
-                <p className="text-[0.7rem] font-semibold text-[#F7E7C4]/90 leading-snug line-clamp-2">
+                <p className="text-[0.7rem] font-semibold text-[#FFE5A0]/90 leading-snug line-clamp-2">
                   {b.tag}
                 </p>
               </div>
-              <p className="text-[0.7rem] sm:text-xs text-[#F7F3FA]/75 leading-snug line-clamp-3">
+              <p className="text-[0.7rem] sm:text-xs text-[#F4ECDE]/75 leading-snug line-clamp-3">
                 {b.highlight}
               </p>
             </div>
@@ -37,7 +37,7 @@ export default function CommunityMissionSection() {
         </div>
 
         <div className="mx-auto max-w-3xl text-center space-y-2">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] bawo-eyebrow text-[#D6B26A]">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] bawo-eyebrow text-[#F5B82E]">
             Why we built this
           </p>
           <h2

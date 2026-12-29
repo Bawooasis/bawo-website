@@ -37,7 +37,7 @@ function PlaceCard({ place }: { place: PlaceRecord }) {
         {place.imageUrl ? (
           <img src={place.imageUrl} alt="" loading="lazy" decoding="async" />
         ) : (
-          <div className="flex h-full items-center justify-center text-sm text-[#F7E7C4]/45">
+          <div className="flex h-full items-center justify-center text-sm text-[#FFE5A0]/45">
             {place.category}
           </div>
         )}
@@ -63,7 +63,7 @@ function EventCard({ event }: { event: EventRecord }) {
         {event.imageUrl ? (
           <img src={event.imageUrl} alt="" loading="lazy" decoding="async" />
         ) : (
-          <div className="flex h-full items-center justify-center text-sm text-[#F7E7C4]/45">
+          <div className="flex h-full items-center justify-center text-sm text-[#FFE5A0]/45">
             Event
           </div>
         )}
@@ -177,7 +177,7 @@ export default function NycDirectoryPage() {
   return (
     <DirectoryShell active="nyc">
       <section className="dir-hero">
-        <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/30 bg-[#1C132B]/70 px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#D6B26A]">
+        <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/30 bg-[#180B24]/70 px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#F5B82E]">
           <Sparkles className="h-3.5 w-3.5" aria-hidden />
           NYC Culture Directory
         </p>
@@ -193,7 +193,7 @@ export default function NycDirectoryPage() {
 
         <div className="dir-search">
           <label className="dir-search__field">
-            <Search className="h-4 w-4 text-[#D6B26A]" aria-hidden />
+            <Search className="h-4 w-4 text-[#F5B82E]" aria-hidden />
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -335,7 +335,7 @@ export default function NycDirectoryPage() {
       <div className="dir-partner-strip">
         <div className="dir-partner-strip__inner">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#D6B26A]">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#F5B82E]">
               Grow with BawoSocial
             </p>
             <h2 className="mt-2 text-xl font-bold sm:text-2xl">

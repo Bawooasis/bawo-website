@@ -1,25 +1,28 @@
 // Website Images Constants - Organized by Usage
 
 import adoraImage from "../assets/images/ADORA.jpg";
-import bawoMark from "../assets/images/bawo-mark.png";
+import bawoMark from "../assets/images/brand/bawo-emblem-256.png";
+import bawoLockup600 from "../assets/images/brand/bawo-lockup-600.png";
+import bawoLockup1200 from "../assets/images/brand/bawo-lockup-1200.png";
 import bawoSocialWordmark from "../assets/images/bawosocial-logo.png";
 import bawoSocialWordmarkDeep from "../assets/images/bawosocial-logo-deep.png";
 import emekaImage from "../assets/images/Emeka.jpg";
 import fatimaImage from "../assets/images/Fatima.jpg";
 import newSplashScreen from "../assets/images/new-splash-screen.jpg";
+import exploreEatPhone from "../assets/images/phone-explore-eat-860.webp";
 
-// Community Circles cover images
-import groupWellnessGoldenHour from "../assets/images/groups/wellness-golden-hour.jpg";
-import groupNewToNyc from "../assets/images/groups/new-to-nyc.jpg";
-import groupSafeSpaceSisterhood from "../assets/images/groups/safe-space-sisterhood.jpg";
-import groupAfroFoodChop from "../assets/images/groups/afro-food-chop.jpg";
-import groupBrotherhoodNyc from "../assets/images/groups/brotherhood-nyc.jpg";
+// Spaces cover images: real photos from the Dec 2026 fellowship deck (no AI images)
+import groupWellnessGoldenHour from "../assets/images/groups/real-faith-reflection.jpg";
+import groupNewToNyc from "../assets/images/groups/real-new-to-nyc.jpg";
+import groupSafeSpaceSisterhood from "../assets/images/groups/real-safe-space.jpg";
+import groupAfroFoodChop from "../assets/images/groups/real-food-chop.jpg";
+import groupBrotherhoodNyc from "../assets/images/groups/real-brotherhood-court.jpg";
 
 // Borough images — pinned covers from Circles/network polish (#23)
-import bx06 from "../assets/images/bronx/bx-06.png";
-import bkBrooklyn02 from "../assets/images/brooklyn/bk-02.png";
+import bx06 from "../assets/images/bronx/bx-09.png";
+import bkBrooklyn02 from "../assets/images/brooklyn/bk-05.png";
 import hm06 from "../assets/images/harlem/hm-06.png";
-import qn06 from "../assets/images/queens/qn-06.png";
+import qn06 from "../assets/images/queens/qn-03.png";
 import si01 from "../assets/images/staten/si-01.png";
 import nj01 from "../assets/images/newjersey/nj-01.jpg";
 // Inside the App Images — Alexander approved framed phones (webshots Nov 2026)
@@ -30,25 +33,25 @@ import appAskAiScreen from "../assets/images/app-concierge.jpg";
 import appEventsScreen from "../assets/images/app-events-screen.jpg";
 import appExploreScreen from "../assets/images/app-resources-full.jpg";
 
-import heroAppCommunityJpg from "../assets/images/hero-app-community-mockup.jpg";
-import heroAppCommunityWebp from "../assets/images/hero-app-community-mockup.webp";
-import heroAppCommunityAvif from "../assets/images/hero-app-community-mockup.avif";
-import heroAppCommunityJpg860 from "../assets/images/hero-app-community-mockup-860.jpg";
-import heroAppCommunityWebp860 from "../assets/images/hero-app-community-mockup-860.webp";
-import heroAppCommunityAvif860 from "../assets/images/hero-app-community-mockup-860.avif";
+import heroAppEventsJpg from "../assets/images/hero-app-events-mockup.jpg";
+import heroAppEventsWebp from "../assets/images/hero-app-events-mockup.webp";
+import heroAppEventsAvif from "../assets/images/hero-app-events-mockup.avif";
+import heroAppEventsJpg860 from "../assets/images/hero-app-events-mockup-860.jpg";
+import heroAppEventsWebp860 from "../assets/images/hero-app-events-mockup-860.webp";
+import heroAppEventsAvif860 from "../assets/images/hero-app-events-mockup-860.avif";
 
-import phoneCommunityJpg from "../assets/images/phone-community.jpg";
-import phoneCommunityJpg860 from "../assets/images/phone-community-860.jpg";
-import phoneCommunityJpg645 from "../assets/images/phone-community-645.jpg";
-import phoneCommunityJpg430 from "../assets/images/phone-community-430.jpg";
-import phoneCommunityWebp from "../assets/images/phone-community.webp";
-import phoneCommunityWebp860 from "../assets/images/phone-community-860.webp";
-import phoneCommunityWebp645 from "../assets/images/phone-community-645.webp";
-import phoneCommunityWebp430 from "../assets/images/phone-community-430.webp";
-import phoneCommunityAvif from "../assets/images/phone-community.avif";
-import phoneCommunityAvif860 from "../assets/images/phone-community-860.avif";
-import phoneCommunityAvif645 from "../assets/images/phone-community-645.avif";
-import phoneCommunityAvif430 from "../assets/images/phone-community-430.avif";
+import phoneCommunityJpg from "../assets/images/phone-explore-shop.jpg";
+import phoneCommunityJpg860 from "../assets/images/phone-explore-shop-860.jpg";
+import phoneCommunityJpg645 from "../assets/images/phone-explore-shop-645.jpg";
+import phoneCommunityJpg430 from "../assets/images/phone-explore-shop-430.jpg";
+import phoneCommunityWebp from "../assets/images/phone-explore-shop.webp";
+import phoneCommunityWebp860 from "../assets/images/phone-explore-shop-860.webp";
+import phoneCommunityWebp645 from "../assets/images/phone-explore-shop-645.webp";
+import phoneCommunityWebp430 from "../assets/images/phone-explore-shop-430.webp";
+import phoneCommunityAvif from "../assets/images/phone-explore-shop.avif";
+import phoneCommunityAvif860 from "../assets/images/phone-explore-shop-860.avif";
+import phoneCommunityAvif645 from "../assets/images/phone-explore-shop-645.avif";
+import phoneCommunityAvif430 from "../assets/images/phone-explore-shop-430.avif";
 
 import phoneEventsJpg from "../assets/images/phone-events.jpg";
 import phoneEventsJpg860 from "../assets/images/phone-events-860.jpg";
@@ -63,31 +66,31 @@ import phoneEventsAvif860 from "../assets/images/phone-events-860.avif";
 import phoneEventsAvif645 from "../assets/images/phone-events-645.avif";
 import phoneEventsAvif430 from "../assets/images/phone-events-430.avif";
 
-import phoneExploreJpg from "../assets/images/phone-explore.jpg";
-import phoneExploreJpg860 from "../assets/images/phone-explore-860.jpg";
-import phoneExploreJpg645 from "../assets/images/phone-explore-645.jpg";
-import phoneExploreJpg430 from "../assets/images/phone-explore-430.jpg";
-import phoneExploreWebp from "../assets/images/phone-explore.webp";
-import phoneExploreWebp860 from "../assets/images/phone-explore-860.webp";
-import phoneExploreWebp645 from "../assets/images/phone-explore-645.webp";
-import phoneExploreWebp430 from "../assets/images/phone-explore-430.webp";
-import phoneExploreAvif from "../assets/images/phone-explore.avif";
-import phoneExploreAvif860 from "../assets/images/phone-explore-860.avif";
-import phoneExploreAvif645 from "../assets/images/phone-explore-645.avif";
-import phoneExploreAvif430 from "../assets/images/phone-explore-430.avif";
+import phoneExploreJpg from "../assets/images/phone-explore-map.jpg";
+import phoneExploreJpg860 from "../assets/images/phone-explore-map-860.jpg";
+import phoneExploreJpg645 from "../assets/images/phone-explore-map-645.jpg";
+import phoneExploreJpg430 from "../assets/images/phone-explore-map-430.jpg";
+import phoneExploreWebp from "../assets/images/phone-explore-map.webp";
+import phoneExploreWebp860 from "../assets/images/phone-explore-map-860.webp";
+import phoneExploreWebp645 from "../assets/images/phone-explore-map-645.webp";
+import phoneExploreWebp430 from "../assets/images/phone-explore-map-430.webp";
+import phoneExploreAvif from "../assets/images/phone-explore-map.avif";
+import phoneExploreAvif860 from "../assets/images/phone-explore-map-860.avif";
+import phoneExploreAvif645 from "../assets/images/phone-explore-map-645.avif";
+import phoneExploreAvif430 from "../assets/images/phone-explore-map-430.avif";
 
-import phoneJobsJpg from "../assets/images/phone-jobs.jpg";
-import phoneJobsJpg860 from "../assets/images/phone-jobs-860.jpg";
-import phoneJobsJpg645 from "../assets/images/phone-jobs-645.jpg";
-import phoneJobsJpg430 from "../assets/images/phone-jobs-430.jpg";
-import phoneJobsWebp from "../assets/images/phone-jobs.webp";
-import phoneJobsWebp860 from "../assets/images/phone-jobs-860.webp";
-import phoneJobsWebp645 from "../assets/images/phone-jobs-645.webp";
-import phoneJobsWebp430 from "../assets/images/phone-jobs-430.webp";
-import phoneJobsAvif from "../assets/images/phone-jobs.avif";
-import phoneJobsAvif860 from "../assets/images/phone-jobs-860.avif";
-import phoneJobsAvif645 from "../assets/images/phone-jobs-645.avif";
-import phoneJobsAvif430 from "../assets/images/phone-jobs-430.avif";
+import phoneJobsJpg from "../assets/images/phone-explore-eat.jpg";
+import phoneJobsJpg860 from "../assets/images/phone-explore-eat-860.jpg";
+import phoneJobsJpg645 from "../assets/images/phone-explore-eat-645.jpg";
+import phoneJobsJpg430 from "../assets/images/phone-explore-eat-430.jpg";
+import phoneJobsWebp from "../assets/images/phone-explore-eat.webp";
+import phoneJobsWebp860 from "../assets/images/phone-explore-eat-860.webp";
+import phoneJobsWebp645 from "../assets/images/phone-explore-eat-645.webp";
+import phoneJobsWebp430 from "../assets/images/phone-explore-eat-430.webp";
+import phoneJobsAvif from "../assets/images/phone-explore-eat.avif";
+import phoneJobsAvif860 from "../assets/images/phone-explore-eat-860.avif";
+import phoneJobsAvif645 from "../assets/images/phone-explore-eat-645.avif";
+import phoneJobsAvif430 from "../assets/images/phone-explore-eat-430.avif";
 
 import phoneAskAiJpg from "../assets/images/phone-ask-ai.jpg";
 import phoneAskAiJpg860 from "../assets/images/phone-ask-ai-860.jpg";
@@ -244,12 +247,12 @@ const startCircleShot = shot(
 );
 
 const heroShot: AppScreenshotSources = {
-  jpg: heroAppCommunityJpg,
-  webp: heroAppCommunityWebp,
-  avif: heroAppCommunityAvif,
-  jpgSrcSet: `${heroAppCommunityJpg860} 860w, ${heroAppCommunityJpg} 1070w`,
-  webpSrcSet: `${heroAppCommunityWebp860} 860w, ${heroAppCommunityWebp} 1070w`,
-  avifSrcSet: `${heroAppCommunityAvif860} 860w, ${heroAppCommunityAvif} 1070w`,
+  jpg: heroAppEventsJpg,
+  webp: heroAppEventsWebp,
+  avif: heroAppEventsAvif,
+  jpgSrcSet: `${heroAppEventsJpg860} 860w, ${heroAppEventsJpg} 1070w`,
+  webpSrcSet: `${heroAppEventsWebp860} 860w, ${heroAppEventsWebp} 1070w`,
+  avifSrcSet: `${heroAppEventsAvif860} 860w, ${heroAppEventsAvif} 1070w`,
   width: 1070,
   height: 2242,
   sizes: "(max-width: 1024px) 55vw, 420px",
@@ -266,6 +269,8 @@ const appFeatureScreens = [
 
 export const IMAGES = {
   newSplashScreen,
+  /** Real Explore · Eat screen (Dec 16 build) used in the Circles section in place of the AI globe artwork. */
+  exploreEatPhone,
 
   groups: {
     newToNyc: groupNewToNyc,
@@ -278,17 +283,20 @@ export const IMAGES = {
   // Local Assets
   assets: {
     globe: newSplashScreen,
-    /** Vite-bundled wordmark (app gold #D6B26A for dark surfaces) */
+    /** Vite-bundled wordmark (app gold #F5B82E for dark surfaces) */
     logo: bawoSocialWordmark,
-    /** Wordmark for light/ivory surfaces (#A07636) */
+    /** Wordmark for light/ivory surfaces (#B8750E) */
     logoDeep: bawoSocialWordmarkDeep,
-    /** Gold glass kola nut brand mark (Alexander-approved) */
+    /** Brand kit v2 emblem: two figures forming a B with a map pin */
     mark: bawoMark,
+    /** Brand kit v2 horizontal lockup (emblem + BawoSocial) for dark surfaces */
+    lockup: bawoLockup600,
+    lockup2x: bawoLockup1200,
   },
 
   // App Preview/Demo Images
   previews: {
-    /** NYC Community Lounge — hero phone (eager LCP). */
+    /** Events tab from fellowship deck v4 — hero phone (eager LCP). */
     main: heroShot.jpg,
     mainShot: heroShot,
     splash: newSplashScreen,
@@ -382,12 +390,12 @@ export const IMAGES = {
 
   // Public assets (from public folder)
   public: {
-    favicon: "/favicon.ico?v=13",
-    favicon32: "/favicon-32.png?v=13",
-    appleTouchIcon: "/apple-touch-icon.png?v=13",
-    icon512: "/favicon-512.png?v=13",
-    ogImage: "/og-image-1200x630.png?v=13",
-    mark: "/bawo-logo.png?v=13",
+    favicon: "/favicon.ico?v=14",
+    favicon32: "/favicon-32.png?v=14",
+    appleTouchIcon: "/apple-touch-icon.png?v=14",
+    icon512: "/favicon-512.png?v=14",
+    ogImage: "/og-image-1200x630.png?v=14",
+    mark: "/bawo-logo.png?v=14",
     foundingMemberBg: "/founding-member-background.png",
     heroSection: "/hero-section.png",
     phoneMockup: "/phone-mockup.png",

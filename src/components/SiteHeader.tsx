@@ -18,7 +18,7 @@ import { CONTENT } from "../constants/content";
  * Partner lives once as the gold header chip (not repeated in the pill).
  */
 const PILL_LINKS = [
-  { label: "Circles", href: "#community-circles" },
+  { label: "Spaces", href: "#community-circles" },
   { label: "Network", href: "#building-the-network" },
   { label: "About", href: "#about" },
   { label: "Features", href: "#features" },
@@ -168,7 +168,7 @@ function SiteHeader({ onJoinClick }: SiteHeaderProps) {
               aria-label="Partner with us"
               data-bawo-header-partner
             >
-              <Building2 className="h-3 w-3 text-[#D6B26A] shrink-0" aria-hidden />
+              <Building2 className="h-3 w-3 text-[#F5B82E] shrink-0" aria-hidden />
               <span className="bawo-site-header__businesses-chip-label">Partner with us</span>
             </a>
 

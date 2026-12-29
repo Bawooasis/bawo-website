@@ -93,12 +93,16 @@ export default function EventPage({ slug }: EventPageProps) {
   return (
     <DirectoryShell active="nyc">
       <article className="dir-detail">
+        <a href="/nyc#events" className="dir-back">← Back to events</a>
         <div className="dir-detail__hero">
-          <div className="dir-detail__photo">
+          <div className="dir-detail__photo dir-detail__photo--flyer">
             {event.imageUrl ? (
-              <img src={event.imageUrl} alt={event.title} />
+              <>
+                <img src={event.imageUrl} alt="" aria-hidden className="dir-detail__photo-bg" />
+                <img src={event.imageUrl} alt={event.title} className="dir-detail__photo-fg" />
+              </>
             ) : (
-              <div className="flex h-full items-center justify-center text-[#F7E7C4]/5">
+              <div className="flex h-full items-center justify-center text-[#FFE5A0]/50">
                 Event flyer
               </div>
             )}
@@ -107,17 +111,17 @@ export default function EventPage({ slug }: EventPageProps) {
             {sharedByPartner ? (
               <span className="dir-badge mb-3">Shared by partner</span>
             ) : null}
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#D6B26A]">
-              NYC event
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#F5B82E]">
+              {event.city ? `Event · ${event.city}` : "Event"}
             </p>
             <h1 className="mt-2 text-3xl font-bold sm:text-4xl">{event.title}</h1>
-            <p className="mt-3 inline-flex items-start gap-2 text-sm text-[#F7E7C4]/85">
-              <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#D6B26A]" aria-hidden />
+            <p className="mt-3 inline-flex items-start gap-2 text-sm text-[#FFE5A0]/85">
+              <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#F5B82E]" aria-hidden />
               {formatRange(event.startsAt, event.endsAt)}
             </p>
             {(event.venueName || event.location || event.city) && (
               <p className="mt-2 inline-flex items-start gap-2 text-sm text-[#F7F2EA]/72">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D6B26A]" aria-hidden />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#F5B82E]" aria-hidden />
                 {[event.venueName, event.location || event.city]
                   .filter(Boolean)
                   .join(" · ")}
@@ -133,7 +137,7 @@ export default function EventPage({ slug }: EventPageProps) {
               </div>
             ) : null}
             {event.description ? (
-              <p className="mt-4 text-[#F7F2EA]/72 leading-relaxed line-clamp-6">
+              <p className="mt-4 text-[#F7F2EA]/72 leading-relaxed whitespace-pre-line">
                 {event.description}
               </p>
             ) : null}
@@ -157,7 +161,7 @@ export default function EventPage({ slug }: EventPageProps) {
             </div>
 
             <div className="dir-claim-strip">
-              <p className="text-sm font-bold text-[#F7E7C4]">Hosting here?</p>
+              <p className="text-sm font-bold text-[#FFE5A0]">Hosting here?</p>
               <p className="mt-1 text-sm text-[#F7F2EA]/65">
                 Claim your venue listing to keep details accurate and promote
                 upcoming nights.
@@ -171,9 +175,33 @@ export default function EventPage({ slug }: EventPageProps) {
       </article>
 
       <div className="dir-sticky-save">
-        <button type="button" className="dir-btn-primary w-full" onClick={joinCta}>
-          Save in BawoSocial
-        </button>
+        {ticketHref ? (
+          <>
+            <a
+              href={ticketHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="dir-btn-primary flex-1"
+            >
+              <Ticket className="h-4 w-4" aria-hidden />
+              Get tickets
+            </a>
+            <button
+              type="button"
+              className="dir-btn-secondary"
+              onClick={joinCta}
+              aria-label="Save in BawoSocial"
+            >
+              <Bookmark className="h-4 w-4" aria-hidden />
+              Save
+            </button>
+          </>
+        ) : (
+          <button type="button" className="dir-btn-primary w-full" onClick={joinCta}>
+            <Bookmark className="h-4 w-4" aria-hidden />
+            Save in BawoSocial
+          </button>
+        )}
       </div>
     </DirectoryShell>
   );

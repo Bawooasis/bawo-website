@@ -60,28 +60,28 @@ export default function BawoPillButton({
     "inline-flex flex-row items-center justify-center gap-2 rounded-full font-bold outline-none relative overflow-hidden " +
     "transition-[filter,transform,border-color,box-shadow] duration-200 ease-out " +
     "disabled:opacity-45 disabled:cursor-not-allowed disabled:hover:brightness-100 disabled:active:scale-100 " +
-    "focus-visible:ring-2 focus-visible:ring-[#D6B26A]/60 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bawo-canvas,#0E0A14)]";
+    "focus-visible:ring-2 focus-visible:ring-[#F5B82E]/60 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bawo-canvas,#07050B)]";
 
   const basePremium =
     "inline-flex flex-row items-center justify-center gap-2.5 rounded-full font-bold outline-none overflow-hidden relative " +
     "transition-[transform,box-shadow,filter] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] " +
     "active:translate-y-0 active:scale-[0.98] " +
     "disabled:opacity-[0.55] disabled:cursor-not-allowed disabled:hover:translate-y-0 disabled:active:scale-100 " +
-    "focus-visible:ring-2 focus-visible:ring-[#D6B26A]/60 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bawo-canvas,#0E0A14)] " +
+    "focus-visible:ring-2 focus-visible:ring-[#F5B82E]/60 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bawo-canvas,#07050B)] " +
     "before:absolute before:inset-0 before:rounded-full before:opacity-0 before:transition-opacity before:duration-300 " +
     "hover:before:opacity-100";
 
   const primaryQuiet = isOutline
-    ? "text-[#F7F3FA] bawo-cta-outline"
-    : "text-[#0E0A14] bawo-cta-quiet";
+    ? "text-[#F4ECDE] bawo-cta-outline"
+    : "text-[#07050B] bawo-cta-quiet";
 
   const primaryPremium =
-    "text-[#0E0A14] bawo-cta-premium hover:-translate-y-0.5 disabled:hover:translate-y-0 active:brightness-[0.95] " +
+    "text-[#07050B] bawo-cta-premium hover:-translate-y-0.5 disabled:hover:translate-y-0 active:brightness-[0.95] " +
     "before:bg-[radial-gradient(circle_at_50%_0%,rgba(255,255,255,0.35)_0%,transparent_60%)]";
 
   const secondaryPremium =
-    "bawo-cta-secondary text-[#F7F3FA] hover:-translate-y-0.5 " +
-    "before:bg-[radial-gradient(circle_at_50%_0%,rgba(214,178,106,0.2)_0%,transparent_55%)]";
+    "bawo-cta-secondary text-[#F4ECDE] hover:-translate-y-0.5 " +
+    "before:bg-[radial-gradient(circle_at_50%_0%,rgba(245, 184, 46,0.2)_0%,transparent_55%)]";
 
   const base =
     variant === "secondary"
@@ -114,8 +114,8 @@ export default function BawoPillButton({
         <Icon
           className={`relative z-[1] shrink-0 ${
             isGoldPrimary
-              ? "text-[#0E0A14]"
-              : "text-[#D6B26A] drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]"
+              ? "text-[#07050B]"
+              : "text-[#F5B82E] drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]"
           }`}
           size={m.icon}
           strokeWidth={2.35}
@@ -124,7 +124,7 @@ export default function BawoPillButton({
       ) : null}
       <span
         className={`relative z-[1] min-w-0 leading-snug [text-wrap:balance] font-bold ${
-          isGoldPrimary ? "text-[#0E0A14]" : "text-[#F7F3FA]"
+          isGoldPrimary ? "text-[#07050B]" : "text-[#F4ECDE]"
         } ${fullWidth ? "flex-1 text-center" : "shrink-0 text-center px-0.5"}`}
       >
         {label}

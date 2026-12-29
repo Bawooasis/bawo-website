@@ -673,7 +673,7 @@ export default function PortalApp({ mode }: PortalAppProps) {
     return (
       <div className="portal-auth-shell">
         <a className="portal-auth-brand" href="/">
-          <img src="/bawo-logo.png?v=13" alt="" width={512} height={512} decoding="async" />
+          <img src="/bawo-logo.png?v=14" alt="" width={512} height={512} decoding="async" />
           <span>BawoSocial</span>
         </a>
         <form className="portal-auth-card" onSubmit={submitNewPassword}>
@@ -748,7 +748,7 @@ export default function PortalApp({ mode }: PortalAppProps) {
               href="/"
               aria-label="BawoSocial home"
             >
-              <img src="/bawo-logo.png?v=13" alt="" width={512} height={512} decoding="async" />
+              <img src="/bawo-logo.png?v=14" alt="" width={512} height={512} decoding="async" />
               <div>
                 <strong>BawoSocial</strong>
                 <span>Partner with BawoSocial</span>
@@ -1096,7 +1096,7 @@ export default function PortalApp({ mode }: PortalAppProps) {
     return (
       <div className="portal-auth-shell">
         <a className="portal-auth-brand" href="/">
-          <img src="/bawo-logo.png?v=13" alt="" width={512} height={512} decoding="async" />
+          <img src="/bawo-logo.png?v=14" alt="" width={512} height={512} decoding="async" />
           <span>BawoSocial</span>
         </a>
         <div className="portal-auth-card portal-admin-auth-card">

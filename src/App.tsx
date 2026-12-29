@@ -22,6 +22,7 @@ import { IMAGES } from "./constants/images";
 import { SOCIAL_LINKS } from "./constants/social";
 import { AFFILIATE_DISCLOSURE_LINE } from "./constants/legal";
 import { scrollToWaitlist } from "./utils/scrollToWaitlist";
+import "./styles/refresh.css";
 
 const BOROUGH_NODE_IMAGES = [
   IMAGES.globalReach.brooklyn,
@@ -169,7 +170,7 @@ function App() {
   }, []);
 
   return (
-    <div className="min-h-screen relative">
+    <div className="bawo-refresh min-h-screen relative">
       <div className="fixed inset-0 z-0 bawo-page-bg-base" aria-hidden />
 
       <SiteHeader onJoinClick={scrollToWaitlist} />
@@ -187,7 +188,7 @@ function App() {
               href="/businesses"
               className="bawo-hero-cinematic__pill bawo-hero-cinematic__pill--business"
             >
-              <Building2 className="h-3 w-3 text-[#D6B26A] shrink-0" aria-hidden />
+              <Building2 className="h-3 w-3 text-[#F5B82E] shrink-0" aria-hidden />
               <span>Partner with us</span>
             </a>
             <button
@@ -202,8 +203,8 @@ function App() {
           <div className="bawo-hero-cinematic__stage relative z-10 flex flex-col">
             <div className="bawo-hero-cinematic__main">
               <div className="bawo-hero-cinematic__copy-col">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/40 bg-[#1C132B]/75 px-3.5 py-1.5 text-sm font-bold tracking-wide text-[#F7E7C4] backdrop-blur-xl mb-1">
-                  <Sparkles className="h-3.5 w-3.5 text-[#D6B26A]" aria-hidden />
+                <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/40 bg-[#180B24]/75 px-3.5 py-1.5 text-sm font-bold tracking-wide text-[#FFE5A0] backdrop-blur-xl mb-1">
+                  <Sparkles className="h-3.5 w-3.5 text-[#F5B82E]" aria-hidden />
                   <span>{CONTENT.hero.kicker}</span>
                 </div>
                 <h1 ref={headlineRef} className="bawo-hero-cinematic__title font-display">
@@ -221,10 +222,18 @@ function App() {
                     See events
                   </a>
                   <a href="/businesses" className="bawo-hero-cinematic__pill bawo-hero-cinematic__pill--business">
-                    <Building2 className="h-3 w-3 text-[#D6B26A]" aria-hidden />
+                    <Building2 className="h-3 w-3 text-[#F5B82E]" aria-hidden />
                     <span>Partner with us</span>
                   </a>
                 </div>
+                <ul className="bawo-hero-proof" aria-label="BawoSocial at a glance">
+                  {["140+ verified spots", "Starting in NY + NJ", "Spaces with a purpose"].map((item) => (
+                    <li key={item} className="bawo-hero-proof__item">
+                      <span className="bawo-hero-proof__dot" aria-hidden />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
               <div ref={mockupRef} className="bawo-hero-cinematic__phone">
                 <HeroAppPreview className="bawo-hero-mockup--compact" />
@@ -261,17 +270,17 @@ function App() {
           <div className="relative z-10 container mx-auto px-5 sm:px-6 h-full flex flex-col justify-center py-6 md:py-8">
             <div className="text-center space-y-4 md:space-y-5 max-w-[1400px] mx-auto w-full">
               <div className="space-y-3 md:space-y-4">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/35 bg-[#1C132B]/75 px-4 py-1.5 text-sm font-bold uppercase tracking-wider text-[#D6B26A] backdrop-blur-xl">
+                <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/35 bg-[#180B24]/75 px-4 py-1.5 text-sm font-bold uppercase tracking-wider text-[#F5B82E] backdrop-blur-xl">
                   <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden />
-                  <span>Live NYC Borough Pulse · 5 Boroughs + NJ Corridor</span>
+                  <span>First stop</span>
                 </div>
-                <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#F7F3FA] font-display leading-[1.05] tracking-tight">
+                <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#F4ECDE] font-display leading-[1.05] tracking-tight">
                   {CONTENT.globalReach.title}
                 </h2>
-                <p className="text-lg sm:text-xl md:text-2xl font-medium text-[#F7F3FA]/85 max-w-3xl mx-auto leading-snug">
+                <p className="text-lg sm:text-xl md:text-2xl font-medium text-[#F4ECDE]/85 max-w-3xl mx-auto leading-snug">
                   {CONTENT.globalReach.subtitle}
                 </p>
-                <p className="text-sm sm:text-base md:text-lg font-medium text-[#F7E7C4] max-w-3xl mx-auto leading-relaxed">
+                <p className="text-sm sm:text-base md:text-lg font-medium text-[#FFE5A0] max-w-3xl mx-auto leading-relaxed">
                   {CONTENT.globalReach.description}
                 </p>
               </div>
@@ -291,16 +300,16 @@ function App() {
                             key={city.name}
                             className="city-stat animate-on-scroll text-center space-y-2 w-full max-w-[10.5rem] sm:max-w-[11.5rem] mx-auto"
                           >
-                            <div className="bawo-hub-ring relative w-[4.75rem] h-[4.75rem] sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 mx-auto overflow-hidden rounded-full shadow-[0_16px_40px_rgba(0,0,0,0.65)] ring-1 ring-[#D6B26A]/35 transition-transform duration-300 hover:scale-[1.04] hover:ring-[#D6B26A]/75">
+                            <div className="bawo-hub-ring relative w-[4.75rem] h-[4.75rem] sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 mx-auto overflow-hidden rounded-full shadow-[0_16px_40px_rgba(0,0,0,0.65)] ring-1 ring-[#F5B82E]/35 transition-transform duration-300 hover:scale-[1.04] hover:ring-[#F5B82E]/75">
                               <img
                                 src={BOROUGH_NODE_IMAGES[index]}
-                                alt={`${city.name} hub, BawoSocial NYC`}
+                                alt={`${city.name} hub on BawoSocial`}
                                 className="h-full w-full object-cover"
                                 loading={index < 3 ? "eager" : "lazy"}
                                 decoding="async"
                               />
                             </div>
-                            <h3 className="font-bold text-[#F7F3FA] text-[0.7rem] sm:text-sm md:text-base tracking-[0.1em] drop-shadow-[0_2px_16px_rgba(0,0,0,0.65)]">
+                            <h3 className="font-bold text-[#F4ECDE] text-[0.7rem] sm:text-sm md:text-base tracking-[0.1em] drop-shadow-[0_2px_16px_rgba(0,0,0,0.65)]">
                               {city.name.toUpperCase()}
                             </h3>
                           </div>
@@ -328,7 +337,7 @@ function App() {
           className="relative bawo-scroll-anchor flex items-center justify-center bg-transparent py-20 md:py-28"
         >
           <div className="relative z-10 container mx-auto px-6 flex flex-col items-center">
-            <div className="text-[#F7F3FA] space-y-12 w-full max-w-4xl mx-auto glass-card rounded-3xl p-8 sm:p-12 md:p-16">
+            <div className="text-[#F4ECDE] space-y-12 w-full max-w-4xl mx-auto glass-card rounded-3xl p-8 sm:p-12 md:p-16">
               <h2 className="text-5xl sm:text-6xl md:text-7xl font-bold font-display leading-tight text-center tracking-tight">
                 {CONTENT.origin.title.lead}
                 <span className="bawo-text-cta-gradient">
@@ -344,13 +353,13 @@ function App() {
                         ? paragraph.slice(0, 32)
                         : paragraph.highlight
                     }
-                    className="text-[#F7F3FA]/90 text-lg sm:text-xl md:text-2xl leading-relaxed md:leading-[1.8]"
+                    className="text-[#F4ECDE]/90 text-lg sm:text-xl md:text-2xl leading-relaxed md:leading-[1.8]"
                   >
                     {typeof paragraph === "string" ? (
                       paragraph
                     ) : (
                       <>
-                        <span className="text-[#D6B26A] font-bold">
+                        <span className="text-[#F5B82E] font-bold">
                           {paragraph.highlight}
                         </span>
                         {paragraph.text}
@@ -370,7 +379,7 @@ function App() {
           className="relative bawo-scroll-anchor bg-transparent py-20 md:py-28"
         >
           <div className="relative z-10 container mx-auto px-6 py-12 md:py-16 max-w-2xl">
-            <div className="space-y-10 text-[#F7F3FA]">
+            <div className="space-y-10 text-[#F4ECDE]">
               <div className="space-y-3 text-center">
                 <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold font-display leading-tight">
                   {CONTENT.earlyAccess.title}{" "}
@@ -378,7 +387,7 @@ function App() {
                     {CONTENT.earlyAccess.titleHighlight}
                   </span>
                 </h2>
-                <p className="text-sm md:text-base font-bold text-[#F7E7C4] uppercase tracking-wider">
+                <p className="text-sm md:text-base font-bold text-[#FFE5A0] uppercase tracking-wider">
                   {CONTENT.earlyAccess.subtitle}
                 </p>
               </div>
@@ -387,15 +396,15 @@ function App() {
                 {CONTENT.earlyAccess.benefits.map((benefit) => (
                   <li key={benefit.title} className="glass-card flex items-start gap-3.5 p-5 sm:p-6">
                     <BadgeCheck
-                      className="w-5 h-5 text-[#D6B26A] flex-shrink-0 mt-0.5"
+                      className="w-5 h-5 text-[#F5B82E] flex-shrink-0 mt-0.5"
                       strokeWidth={2.25}
                       aria-hidden
                     />
                     <div>
-                      <p className="font-display font-bold text-xl text-[#F7F3FA]">
+                      <p className="font-display font-bold text-xl text-[#F4ECDE]">
                         {benefit.title}
                       </p>
-                      <p className="text-sm text-[#F7F3FA]/75 mt-1 leading-relaxed">
+                      <p className="text-sm text-[#F4ECDE]/75 mt-1 leading-relaxed">
                         {benefit.description}
                       </p>
                     </div>
@@ -403,7 +412,7 @@ function App() {
                 ))}
               </ul>
 
-              <p className="text-sm text-[#F7E7C4]/80 font-medium text-center leading-relaxed">
+              <p className="text-sm text-[#FFE5A0]/80 font-medium text-center leading-relaxed">
                 {CONTENT.earlyAccess.missionText}
               </p>
 
@@ -428,7 +437,7 @@ function App() {
           id="features"
           className="relative bawo-scroll-anchor flex items-center justify-center bg-transparent py-20 md:py-28 section-contain"
         >
-          <div className="relative z-10 text-[#F7F3FA] px-6 md:px-10 max-w-7xl py-12 md:py-16 mx-auto w-full">
+          <div className="relative z-10 text-[#F4ECDE] px-6 md:px-10 max-w-7xl py-12 md:py-16 mx-auto w-full">
             <h2
               className={`text-5xl md:text-6xl lg:text-7xl font-bold text-center mb-16 ${TAILWIND_COLORS.primary.text} font-display`}
             >
@@ -440,10 +449,10 @@ function App() {
                   key={item.title}
                   className="feature-card glass-card space-y-3 p-7 text-center md:text-left"
                 >
-                  <h3 className="text-2xl md:text-3xl font-bold font-display text-[#F7F3FA]">
+                  <h3 className="text-2xl md:text-3xl font-bold font-display text-[#F4ECDE]">
                     {item.title}
                   </h3>
-                  <p className="text-base leading-relaxed text-[#F7F3FA]/80">
+                  <p className="text-base leading-relaxed text-[#F4ECDE]/80">
                     {item.description}
                   </p>
                 </div>
@@ -461,10 +470,10 @@ function App() {
           <div className="relative z-10 container mx-auto px-6 py-12 md:py-16">
             <div className="text-center space-y-10 max-w-3xl mx-auto glass-card rounded-3xl p-8 sm:p-12">
               <div className="space-y-4">
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#F7F3FA] font-display leading-tight">
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#F4ECDE] font-display leading-tight">
                   {CONTENT.finalCta.title}
                 </h2>
-                <p className="text-base sm:text-lg md:text-xl text-[#F7F3FA]/80">
+                <p className="text-base sm:text-lg md:text-xl text-[#F4ECDE]/80">
                   {CONTENT.finalCta.subtitle}
                 </p>
                 {/* Borough tags */}
@@ -472,7 +481,7 @@ function App() {
                   {CONTENT.globalReach.cities.map((city) => (
                     <span
                       key={city.name}
-                      className="glass-pill px-4 py-1.5 text-[#F7E7C4] text-sm font-semibold"
+                      className="glass-pill px-4 py-1.5 text-[#FFE5A0] text-sm font-semibold"
                     >
                       {city.name}
                     </span>
@@ -486,17 +495,17 @@ function App() {
                   href="/businesses"
                   className="bawo-cta-premium inline-flex min-h-[48px] w-full max-w-[19.5rem] sm:w-auto items-center justify-center gap-2 rounded-full px-7 text-sm font-bold no-underline transition-transform hover:-translate-y-0.5"
                 >
-                  <Building2 className="h-4 w-4 shrink-0 text-[#0E0A14]" aria-hidden />
+                  <Building2 className="h-4 w-4 shrink-0 text-[#07050B]" aria-hidden />
                   <span>Partner with us</span>
                 </a>
               </div>
 
               <div className="flex items-center gap-4 max-w-2xl mx-auto w-full">
-                <span className="flex-1 h-px bg-[#D6B26A]/25" aria-hidden />
-                <span className="text-[#F7E7C4]/75 font-bold text-sm uppercase tracking-wider px-2">
+                <span className="flex-1 h-px bg-[#F5B82E]/25" aria-hidden />
+                <span className="text-[#FFE5A0]/75 font-bold text-sm uppercase tracking-wider px-2">
                   Or leave your email
                 </span>
-                <span className="flex-1 h-px bg-[#D6B26A]/25" aria-hidden />
+                <span className="flex-1 h-px bg-[#F5B82E]/25" aria-hidden />
               </div>
 
               <MailchimpSignupRow
@@ -513,14 +522,14 @@ function App() {
         <footer className="py-12 bg-transparent">
           {/* Phone sticky CTA — only below sm, where header Join is hidden */}
           <div
-            className="sm:hidden mobile-sticky-cta bg-[#0E0A14]/92 backdrop-blur-xl border-t border-[#D6B26A]/25"
+            className="sm:hidden mobile-sticky-cta bg-[#07050B]/92 backdrop-blur-xl border-t border-[#F5B82E]/25"
             data-bawo-mobile-sticky
           >
             <div className="px-4 py-3 flex items-center justify-between gap-3">
               <div className="flex flex-col min-w-0 gap-0.5">
-                <span className="text-[#F7F3FA] font-bold text-sm">BawoSocial NYC</span>
-                <span className="text-[#F7E7C4]/75 font-medium text-sm tracking-wide">
-                  Community across NYC
+                <span className="text-[#F4ECDE] font-bold text-sm">BawoSocial</span>
+                <span className="text-[#FFE5A0]/75 font-medium text-sm tracking-wide">
+                  For the Afro diaspora
                 </span>
               </div>
               <div className="flex shrink-0 items-center gap-2">
@@ -547,7 +556,7 @@ function App() {
                     }}
                   />
                 </div>
-                <p className="text-[#F7F3FA]/75 text-sm mb-4 leading-relaxed">
+                <p className="text-[#F4ECDE]/75 text-sm mb-4 leading-relaxed">
                   {CONTENT.footer.tagline}
                 </p>
                 <div className="flex justify-center md:justify-start gap-4">
@@ -557,7 +566,7 @@ function App() {
                       href={link.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center text-[#F7E7C4]/75 hover:text-[#D6B26A] text-sm font-semibold"
+                      className="inline-flex min-h-11 items-center text-[#FFE5A0]/75 hover:text-[#F5B82E] text-sm font-semibold"
                     >
                       {link.label}
                     </a>
@@ -567,7 +576,7 @@ function App() {
 
               {/* Quick Links */}
               <div className="text-center md:text-left">
-                <h3 className="text-[#F7F3FA] font-display text-xl font-bold mb-3">
+                <h3 className="text-[#F4ECDE] font-display text-xl font-bold mb-3">
                   {CONTENT.footer.sections.quickLinks.title}
                 </h3>
                 <div className="space-y-1.5">
@@ -575,7 +584,7 @@ function App() {
                     <a
                       key={link.href}
                       href={link.href}
-                      className="flex min-h-10 items-center justify-center text-[#F7F3FA]/80 hover:text-[#D6B26A] text-sm font-medium md:justify-start"
+                      className="flex min-h-10 items-center justify-center text-[#F4ECDE]/80 hover:text-[#F5B82E] text-sm font-medium md:justify-start"
                     >
                       {link.label}
                     </a>
@@ -585,7 +594,7 @@ function App() {
 
               {/* Legal */}
               <div className="text-center md:text-left">
-                <h3 className="text-[#F7F3FA] font-display text-xl font-bold mb-3">Legal</h3>
+                <h3 className="text-[#F4ECDE] font-display text-xl font-bold mb-3">Legal</h3>
                 <div className="space-y-1.5">
                   {[
                     { label: "Privacy Policy", href: "/privacy" },
@@ -596,14 +605,14 @@ function App() {
                     <a
                       key={link.href}
                       href={link.href}
-                      className="flex min-h-10 items-center justify-center text-[#F7F3FA]/80 hover:text-[#D6B26A] text-sm font-medium md:justify-start"
+                      className="flex min-h-10 items-center justify-center text-[#F4ECDE]/80 hover:text-[#F5B82E] text-sm font-medium md:justify-start"
                     >
                       {link.label}
                     </a>
                   ))}
                   <a
                     href="/admin"
-                    className="flex min-h-10 items-center justify-center text-[#F7F3FA]/50 hover:text-[#D6B26A] text-sm font-medium md:justify-start"
+                    className="flex min-h-10 items-center justify-center text-[#F4ECDE]/50 hover:text-[#F5B82E] text-sm font-medium md:justify-start"
                   >
                     Platform access
                   </a>
@@ -612,17 +621,17 @@ function App() {
             </div>
 
             {/* Bottom Bar */}
-            <div className="border-t border-[#D6B26A]/15 pt-8 text-center space-y-3">
-              <p className="text-[#F7E7C4]/70 text-xs sm:text-sm leading-relaxed max-w-3xl mx-auto">
+            <div className="border-t border-[#F5B82E]/15 pt-8 text-center space-y-3">
+              <p className="text-[#FFE5A0]/70 text-xs sm:text-sm leading-relaxed max-w-3xl mx-auto">
                 {AFFILIATE_DISCLOSURE_LINE}{" "}
                 <a
                   href="/affiliate-disclosure"
-                  className="font-semibold text-[#D6B26A] underline-offset-2 hover:underline"
+                  className="font-semibold text-[#F5B82E] underline-offset-2 hover:underline"
                 >
                   Affiliate disclosure
                 </a>
               </p>
-              <p className="text-[#F7F3FA]/65 text-sm">
+              <p className="text-[#F4ECDE]/65 text-sm">
                 {CONTENT.footer.copyright}
               </p>
             </div>

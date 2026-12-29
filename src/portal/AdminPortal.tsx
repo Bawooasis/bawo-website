@@ -516,7 +516,7 @@ export default function AdminPortal({
                     disabled={busy}
                     onClick={() =>
                       confirmAction(
-                        `Approve and publish "${ev.title}" to the BawoSocial NYC Events feed?`,
+                        `Approve and publish "${ev.title}" to the BawoSocial Events feed?`,
                         { action: "review_event_submission", targetId: ev.id, decision: "approved" },
                         "Event approved and published to the NYC feed.",
                       )

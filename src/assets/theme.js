@@ -38,7 +38,7 @@ export const semanticTokens = {
       ink: palette.content.ink,
     },
     text: {
-      primary: "#F7F3FA",
+      primary: "#F4ECDE",
       secondary: "rgba(247, 243, 250, 0.9)",
       muted: "rgba(231, 221, 240, 0.68)",
       onAction: textOnCta,
