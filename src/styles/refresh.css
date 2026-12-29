@@ -574,3 +574,12 @@ html:has(.bawo-refresh) {
   inset: auto 0 0.25rem;
   justify-content: center;
 }
+.bawo-refresh .bawo-next-preview__device img,
+.bawo-refresh .bawo-next-preview__device picture {
+  border-radius: 2.25rem;
+}
+.bawo-refresh .bawo-next-preview__device {
+  border-radius: 2.25rem;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(245, 184, 46, 0.18);
+  overflow: hidden;
+}
