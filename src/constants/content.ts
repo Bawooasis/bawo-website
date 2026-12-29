@@ -218,7 +218,7 @@ export const CONTENT = {
         description:
           "Real talk and goals with brothers who show up.",
         image: IMAGES.groups.brotherhoodNyc,
-        imagePosition: "object-[center_42%]",
+        imagePosition: "object-[center_30%]",
       },
     ],
     showcase: {
