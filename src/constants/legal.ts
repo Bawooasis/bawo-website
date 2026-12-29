@@ -40,7 +40,7 @@ export const PRIVACY_PAGE = {
   title: "Privacy Policy",
   updated: "December 2026",
   intro:
-    "This Privacy Policy explains how BawoSocial Inc. (“BawoSocial”, “we”, “us”) collects, uses, stores, and shares information when you use joinbawo.com and the BawoSocial iOS app. BawoSocial is operated from the United States, with a New York focus for our NYC community launch.",
+    "This Privacy Policy explains how BawoSocial (“BawoSocial”, “we”, “us”), operated by Alexander Adegbenro, collects, uses, stores, and shares information when you use joinbawo.com and the BawoSocial iOS app. BawoSocial is operated from the United States, with a New York focus for our NYC community launch.",
   sections: [
     {
       heading: "Who we are",
@@ -140,7 +140,7 @@ export const TERMS_PAGE = {
   title: "Terms of Service",
   updated: "December 2026",
   intro:
-    "These Terms of Service (“Terms”) govern your use of joinbawo.com and the BawoSocial iOS app operated by BawoSocial Inc. By creating an account or using BawoSocial, you agree to these Terms.",
+    "These Terms of Service (“Terms”) govern your use of joinbawo.com and the BawoSocial iOS app, which are operated by Alexander Adegbenro (“BawoSocial”, “we”, “us”). By creating an account or using BawoSocial, you agree to these Terms.",
   sections: [
     {
       heading: "The service",
