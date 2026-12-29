@@ -13,7 +13,7 @@ export const CONTENT = {
   communityMission: {
     title: "What you’d usually ask the group chat for.",
     subtitle:
-      "BawoSocial is for the Afro diaspora, wherever you are. Find people to meet up with, places that feel like home, and what’s on this week, from Owambe to Afrobeats nights.",
+      "BawoSocial is for the Afro diaspora, wherever you are. Find people to meet up with, places that feel like home, and what’s on this week, from Afrobeats nights to big family parties.",
     pillars: [
       {
         title: "Spots people vouch for",
@@ -23,7 +23,7 @@ export const CONTENT = {
       {
         title: "Events worth leaving the house for",
         description:
-          "Afrobeats nights, Owambe parties, supper clubs and mixers near you.",
+          "Afrobeats nights, parties, supper clubs and mixers near you.",
       },
       {
         title: "Spaces with a purpose",
@@ -45,6 +45,8 @@ export const CONTENT = {
     ctaMicrocopy: "Spaces and events near you.",
     ctaSecondary: "Join BawoSocial",
     joinHref: "#join",
+    testflightHref: "https://testflight.apple.com/join/RU883akC",
+    testflightCta: "Get the iPhone beta",
     partnerHref: "/businesses",
     partnerCta: "Partner with us",
     shareWhatsApp:
@@ -99,7 +101,7 @@ export const CONTENT = {
         liveMetric: "Next gathering on the calendar",
         highlights: [
           "Brotherhood NYC: goals, check-ins and events",
-          "See the next hang before you decide to pull up",
+          "See the next hang before you decide to go",
           "Friday Wins & Check-In with the brothers who show up",
         ],
         description:
@@ -111,7 +113,7 @@ export const CONTENT = {
       },
       {
         kicker: "Events",
-        title: "Afrobeats, Owambe and linkups",
+        title: "Afrobeats nights and parties",
         badge: "New events every week",
         liveMetric: "Rooftops, supper clubs, founder mixers",
         highlights: [
@@ -120,7 +122,7 @@ export const CONTENT = {
           "See who from your Space is going",
         ],
         description:
-          "Afrobeats nights, Owambe parties, supper clubs, rooftop linkups and mixers near you.",
+          "Afrobeats nights, parties, supper clubs, rooftop hangs and mixers near you.",
         image: IMAGES.showcase.events,
         imageShot: IMAGES.showcase.eventsShot,
         imageAlt:
@@ -153,10 +155,12 @@ export const CONTENT = {
     eyebrow: "Spaces",
     title: "Spaces that actually meet up",
     subtitle:
-      "Every Space has a reason to exist, real people in it and a next hang on the calendar. There’s chat inside, but the point is showing up.",
+      "Groups with a reason to meet, real people in them and a next hang on the calendar.",
     items: [
       {
         id: "new-to-nyc",
+        short:
+          "Just moved here? Get help with apartments, the subway and meeting people who already figured it out.",
         badge: "New in the city",
         title: "New to NYC",
         members: "Newcomers to the city",
@@ -170,12 +174,14 @@ export const CONTENT = {
       },
       {
         id: "safe-space-girls",
+        short:
+          "Brunch, beauty tips, career wins and honest talk, for women only.",
         badge: "Sisterhood",
         title: "Safe Space for the Girls",
         members: "Women only",
         purpose: "Brunch, career talk and real talk, in person.",
         nextGathering: "Next hang: rooftop brunch",
-        prompt: "Sisterhood, soft life and showing up for each other.",
+        prompt: "Sisterhood and showing up for each other.",
         description:
           "A women-only Space for rooftop brunches, beauty tips, career wins and honest conversation.",
         image: IMAGES.groups.safeSpaceSisterhood,
@@ -183,12 +189,14 @@ export const CONTENT = {
       },
       {
         id: "afro-food-chop",
+        short:
+          "Find the jollof, suya and groceries worth the trip, then eat together.",
         badge: "Food & chop",
         title: "Food & Chop NYC",
-        members: "Jollof, swallow, suya, groceries",
+        members: "Jollof, suya, groceries",
         purpose: "Meet up for jollof and suya, and share the grocery store worth crossing boroughs for.",
         nextGathering: "Next hang: suya night in Brooklyn",
-        prompt: "Eat together, share your plugs, pull up.",
+        prompt: "Eat together and share your favorite spots.",
         description:
           "Smoky party jollof, suya, pepper soup, efo riro and pounded yam. Food is the reason to meet.",
         image: IMAGES.groups.afroFoodChop,
@@ -196,6 +204,8 @@ export const CONTENT = {
       },
       {
         id: "wellness-reflection",
+        short:
+          "Faith, check-ins and real support, with no judgment.",
         badge: "Faith and wellness",
         title: "Mental Wellness, Faith & Reflection",
         members: "Sunday after church",
@@ -209,12 +219,14 @@ export const CONTENT = {
       },
       {
         id: "brotherhood-nyc",
+        short:
+          "Goals, real talk and brothers who show up.",
         badge: "Brothers",
         title: "Brotherhood NYC",
         members: "Goals and real talk",
         purpose: "Career, faith and friendship with brothers who show up.",
         nextGathering: "Next hang: weekday goals check-in",
-        prompt: "Set a goal, then pull up together.",
+        prompt: "Set a goal, then show up together.",
         description:
           "Real talk and goals with brothers who show up.",
         image: IMAGES.groups.brotherhoodNyc,
@@ -281,7 +293,7 @@ export const CONTENT = {
       {
         title: "Spots, events and Spaces",
         description:
-          "Places to eat and shop, Afrobeats and Owambe nights, Spaces and Ask AI, all in one app.",
+          "Places to eat and shop, Afrobeats nights and parties, Spaces and Ask AI, all in one app.",
       },
       {
         title: "For business owners",
@@ -321,12 +333,12 @@ export const CONTENT = {
     title: "Spots, events and Spaces",
     items: [
       {
-        title: "Verified spots",
+        title: "Places to eat and shop",
         description:
           "Find and save restaurants, services and shops near you.",
       },
       {
-        title: "Owambe and events",
+        title: "Events and parties",
         description: "See what’s on this week and who’s going.",
       },
       {
@@ -390,7 +402,7 @@ export const CONTENT = {
     "Explore Map: Verified kitchens, markets, salons, and services near you.",
     "Ask AI: Instant recommendations for dining, nightlife and groceries near you.",
     "Spaces: New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC.",
-    "Curated Events: Afrobeats nights, Owambe parties, supper clubs, and professional mixers.",
+    "Curated Events: Afrobeats nights, parties, supper clubs, and professional mixers.",
     "Partner with us: Claim your listing, update hours & photos, and reach the Afro diaspora on BawoSocial.",
   ],
 

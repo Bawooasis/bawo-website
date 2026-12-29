@@ -1,0 +1,55 @@
+import { Users } from "lucide-react";
+import { CONTENT } from "../constants/content";
+import { scrollToWaitlist } from "../utils/scrollToWaitlist";
+
+/**
+ * Spaces as big photo cards with a Liquid Glass panel (same look as the app).
+ * No carousel: every card is shown whole, 3 + 2 on desktop, one per row on phones.
+ */
+export default function SpacesGallery() {
+  const { eyebrow, title, subtitle, items } = CONTENT.communityCircles;
+
+  return (
+    <section
+      id="spaces"
+      className="v3-section relative bawo-scroll-anchor"
+      aria-labelledby="spaces-heading"
+    >
+      <span id="community-circles" aria-hidden="true" className="absolute top-0" />
+      <div className="v3-wrap">
+        <header className="v3-head">
+          <p className="v3-eyebrow">
+            <Users className="h-4 w-4" aria-hidden />
+            {eyebrow}
+          </p>
+          <h2 id="spaces-heading" className="v3-h2">
+            {title}
+          </h2>
+          <p className="v3-lead">{subtitle}</p>
+        </header>
+
+        <ul className="v3-spaces" role="list">
+          {items.map((space) => (
+            <li key={space.id} className="v3-space">
+              <img
+                src={space.image}
+                alt={`${space.title}, a BawoSocial Space`}
+                className={`v3-space__img ${space.imagePosition}`}
+                loading="lazy"
+                decoding="async"
+              />
+              <div className="v3-space__shade" aria-hidden />
+              <div className="v3-space__glass">
+                <h3 className="v3-space__title">{space.title}</h3>
+                <p className="v3-space__line">{space.short}</p>
+                <button type="button" className="v3-btn v3-btn--solid v3-space__cta" onClick={scrollToWaitlist}>
+                  Join BawoSocial
+                </button>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}

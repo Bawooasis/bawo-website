@@ -1,28 +1,22 @@
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { BadgeCheck, Building2, MapPin, Sparkles } from "lucide-react";
+import { Building2, Sparkles } from "lucide-react";
 import { useEffect, useRef } from "react";
-import BoroughNetworkGraphic from "./components/BoroughNetworkGraphic";
-import CommunityCirclesSection from "./components/CommunityCirclesSection";
-import CommunityMissionSection from "./components/CommunityMissionSection";
+import BoroughNetwork from "./components/BoroughNetwork";
+import { FaqV3, FeaturesV3, FooterV3, JoinV3, MissionV3, WhyV3 } from "./components/HomeLowerV3";
+import SpacesGallery from "./components/SpacesGallery";
 import ExplorePhonesSection from "./components/ExplorePhonesSection";
-import FaqSection from "./components/FaqSection";
 import FoundingMemberButton from "./components/FoundingMemberButton";
 import HeroAppPreview from "./components/HeroAppPreview";
 import HeroNextPreview from "./components/HeroNextPreview";
 import HeroSecondaryBar from "./components/HeroSecondaryBar";
-import MailchimpSignupRow from "./components/MailchimpSignupRow";
-import MobileAppDownloadRow from "./components/MobileAppDownloadRow";
 import PartnerWithUsSection from "./components/PartnerWithUsSection";
 import SiteHeader from "./components/SiteHeader";
-import SiteLogo from "./components/SiteLogo";
-import { TAILWIND_COLORS } from "./constants/colors";
 import { CONTENT } from "./constants/content";
 import { IMAGES } from "./constants/images";
-import { SOCIAL_LINKS } from "./constants/social";
-import { AFFILIATE_DISCLOSURE_LINE } from "./constants/legal";
 import { scrollToWaitlist } from "./utils/scrollToWaitlist";
 import "./styles/refresh.css";
+import "./styles/v3.css";
 
 const BOROUGH_NODE_IMAGES = [
   IMAGES.globalReach.brooklyn,
@@ -44,10 +38,6 @@ function App() {
   const subheadlineRef = useRef(null);
   const ctaRef = useRef(null);
   const mockupRef = useRef(null);
-  const earlyAccessRef = useRef(null);
-  const featuresRef = useRef(null);
-  const globalReachRef = useRef(null);
-  const finalCtaRef = useRef(null);
 
   // Animation setup
   useEffect(() => {
@@ -123,54 +113,14 @@ function App() {
           }),
       });
 
-      // Feature cards — single trigger, play once (no reverse jank on scroll-up)
-      gsap.fromTo(
-        "#features .feature-card",
-        { y: 20, opacity: 0 },
-        {
-          y: 0,
-          opacity: 1,
-          duration: 0.65,
-          stagger: 0.1,
-          ease: "power2.out",
-          force3D: true,
-          clearProps: "transform",
-          scrollTrigger: {
-            trigger: featuresRef.current,
-            start: "top 85%",
-            once: true,
-            fastScrollEnd: true,
-          },
-        },
-      );
 
-      // Borough tiles — single trigger, play once
-      gsap.fromTo(
-        ".city-stat",
-        { y: 16, opacity: 0 },
-        {
-          y: 0,
-          opacity: 1,
-          duration: 0.6,
-          stagger: 0.08,
-          ease: "power2.out",
-          force3D: true,
-          clearProps: "transform",
-          scrollTrigger: {
-            trigger: globalReachRef.current,
-            start: "top 85%",
-            once: true,
-            fastScrollEnd: true,
-          },
-        },
-      );
     });
 
     return () => ctx.revert();
   }, []);
 
   return (
-    <div className="bawo-refresh min-h-screen relative">
+    <div className="bawo-refresh bawo-v3 min-h-screen relative">
       <div className="fixed inset-0 z-0 bawo-page-bg-base" aria-hidden />
 
       <SiteHeader onJoinClick={scrollToWaitlist} />
@@ -227,7 +177,7 @@ function App() {
                   </a>
                 </div>
                 <ul className="bawo-hero-proof" aria-label="BawoSocial at a glance">
-                  {["140+ verified spots", "Starting in NY + NJ", "Spaces with a purpose"].map((item) => (
+                  {["140+ places we’ve checked", "Starting in NY + NJ", "Spaces with a purpose"].map((item) => (
                     <li key={item} className="bawo-hero-proof__item">
                       <span className="bawo-hero-proof__dot" aria-hidden />
                       {item}
@@ -257,269 +207,26 @@ function App() {
           </div>
         </section>
 
-        <CommunityCirclesSection />
+        <SpacesGallery />
 
         <ExplorePhonesSection />
 
-        {/* Building the Network — compact full-viewport borough map (6 hubs) */}
-        <section
-          ref={globalReachRef}
-          id="building-the-network"
-          className="relative bawo-scroll-anchor bawo-scene bawo-scene--network bg-transparent overflow-x-hidden section-contain"
-        >
-          <div className="relative z-10 container mx-auto px-5 sm:px-6 h-full flex flex-col justify-center py-6 md:py-8">
-            <div className="text-center space-y-4 md:space-y-5 max-w-[1400px] mx-auto w-full">
-              <div className="space-y-3 md:space-y-4">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/35 bg-[#180B24]/75 px-4 py-1.5 text-sm font-bold uppercase tracking-wider text-[#F5B82E] backdrop-blur-xl">
-                  <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden />
-                  <span>First stop</span>
-                </div>
-                <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#F4ECDE] font-display leading-[1.05] tracking-tight">
-                  {CONTENT.globalReach.title}
-                </h2>
-                <p className="text-lg sm:text-xl md:text-2xl font-medium text-[#F4ECDE]/85 max-w-3xl mx-auto leading-snug">
-                  {CONTENT.globalReach.subtitle}
-                </p>
-                <p className="text-sm sm:text-base md:text-lg font-medium text-[#FFE5A0] max-w-3xl mx-auto leading-relaxed">
-                  {CONTENT.globalReach.description}
-                </p>
-              </div>
+        <BoroughNetwork images={BOROUGH_NODE_IMAGES} />
 
-              <div className="relative mx-auto w-full max-w-[980px] mt-3 md:mt-4">
-                <BoroughNetworkGraphic className="pointer-events-none absolute inset-0 z-0 hidden h-full w-full opacity-[0.94] md:block [mask-image:radial-gradient(ellipse_88%_78%_at_50%_48%,#000_32%,transparent_72%)]" />
-                <div className="relative z-[1] flex flex-col items-stretch gap-5 sm:gap-6 md:gap-8 pt-1 pb-2">
-                  {[0, 3].map((start) => (
-                    <div
-                      key={start}
-                      className="grid grid-cols-3 gap-3 sm:gap-5 md:gap-8 justify-items-center w-full"
-                    >
-                      {CONTENT.globalReach.cities.slice(start, start + 3).map((city, offset) => {
-                        const index = start + offset;
-                        return (
-                          <div
-                            key={city.name}
-                            className="city-stat animate-on-scroll text-center space-y-2 w-full max-w-[10.5rem] sm:max-w-[11.5rem] mx-auto"
-                          >
-                            <div className="bawo-hub-ring relative w-[4.75rem] h-[4.75rem] sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 mx-auto overflow-hidden rounded-full shadow-[0_16px_40px_rgba(0,0,0,0.65)] ring-1 ring-[#F5B82E]/35 transition-transform duration-300 hover:scale-[1.04] hover:ring-[#F5B82E]/75">
-                              <img
-                                src={BOROUGH_NODE_IMAGES[index]}
-                                alt={`${city.name} hub on BawoSocial`}
-                                className="h-full w-full object-cover"
-                                loading={index < 3 ? "eager" : "lazy"}
-                                decoding="async"
-                              />
-                            </div>
-                            <h3 className="font-bold text-[#F4ECDE] text-[0.7rem] sm:text-sm md:text-base tracking-[0.1em] drop-shadow-[0_2px_16px_rgba(0,0,0,0.65)]">
-                              {city.name.toUpperCase()}
-                            </h3>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        <MissionV3 />
 
-        <CommunityMissionSection />
+        <PartnerWithUsSection />
 
-        <div className="relative bg-transparent pt-6 md:pt-8 pb-6 md:pb-10 section-contain">
-          <div className="relative z-10">
-            <PartnerWithUsSection />
-          </div>
-        </div>
+        <WhyV3 />
 
-        {/* Origin Story Section – structured block with clear hierarchy */}
-        <section
-          id="about"
-          className="relative bawo-scroll-anchor flex items-center justify-center bg-transparent py-20 md:py-28"
-        >
-          <div className="relative z-10 container mx-auto px-6 flex flex-col items-center">
-            <div className="text-[#F4ECDE] space-y-12 w-full max-w-4xl mx-auto glass-card rounded-3xl p-8 sm:p-12 md:p-16">
-              <h2 className="text-5xl sm:text-6xl md:text-7xl font-bold font-display leading-tight text-center tracking-tight">
-                {CONTENT.origin.title.lead}
-                <span className="bawo-text-cta-gradient">
-                  {CONTENT.origin.title.highlight}
-                </span>
-                {CONTENT.origin.title.closing}
-              </h2>
-              <div className="mx-auto max-w-3xl space-y-7 text-left">
-                {CONTENT.origin.paragraphs.map((paragraph) => (
-                  <p
-                    key={
-                      typeof paragraph === "string"
-                        ? paragraph.slice(0, 32)
-                        : paragraph.highlight
-                    }
-                    className="text-[#F4ECDE]/90 text-lg sm:text-xl md:text-2xl leading-relaxed md:leading-[1.8]"
-                  >
-                    {typeof paragraph === "string" ? (
-                      paragraph
-                    ) : (
-                      <>
-                        <span className="text-[#F5B82E] font-bold">
-                          {paragraph.highlight}
-                        </span>
-                        {paragraph.text}
-                      </>
-                    )}
-                  </p>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
+        <FeaturesV3 />
 
-        {/* Join BawoSocial — on-site signup */}
-        <section
-          ref={earlyAccessRef}
-          id="join"
-          className="relative bawo-scroll-anchor bg-transparent py-20 md:py-28"
-        >
-          <div className="relative z-10 container mx-auto px-6 py-12 md:py-16 max-w-2xl">
-            <div className="space-y-10 text-[#F4ECDE]">
-              <div className="space-y-3 text-center">
-                <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold font-display leading-tight">
-                  {CONTENT.earlyAccess.title}{" "}
-                  <span className="bawo-text-cta-gradient">
-                    {CONTENT.earlyAccess.titleHighlight}
-                  </span>
-                </h2>
-                <p className="text-sm md:text-base font-bold text-[#FFE5A0] uppercase tracking-wider">
-                  {CONTENT.earlyAccess.subtitle}
-                </p>
-              </div>
+        <JoinV3 />
 
-              <ul className="space-y-4">
-                {CONTENT.earlyAccess.benefits.map((benefit) => (
-                  <li key={benefit.title} className="glass-card flex items-start gap-3.5 p-5 sm:p-6">
-                    <BadgeCheck
-                      className="w-5 h-5 text-[#F5B82E] flex-shrink-0 mt-0.5"
-                      strokeWidth={2.25}
-                      aria-hidden
-                    />
-                    <div>
-                      <p className="font-display font-bold text-xl text-[#F4ECDE]">
-                        {benefit.title}
-                      </p>
-                      <p className="text-sm text-[#F4ECDE]/75 mt-1 leading-relaxed">
-                        {benefit.description}
-                      </p>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="text-sm text-[#FFE5A0]/80 font-medium text-center leading-relaxed">
-                {CONTENT.earlyAccess.missionText}
-              </p>
-
-              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-2">
-                <MobileAppDownloadRow className="items-stretch sm:max-w-[19.5rem]" />
-                <FoundingMemberButton
-                  label={CONTENT.earlyAccess.cta}
-                  variant="primary"
-                  appearance="outline"
-                  size="md"
-                  className="min-w-[14rem]"
-                  onClick={scrollToWaitlist}
-                />
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Features Section – 3-column cards with icons */}
-        <section
-          ref={featuresRef}
-          id="features"
-          className="relative bawo-scroll-anchor flex items-center justify-center bg-transparent py-20 md:py-28 section-contain"
-        >
-          <div className="relative z-10 text-[#F4ECDE] px-6 md:px-10 max-w-7xl py-12 md:py-16 mx-auto w-full">
-            <h2
-              className={`text-5xl md:text-6xl lg:text-7xl font-bold text-center mb-16 ${TAILWIND_COLORS.primary.text} font-display`}
-            >
-              {CONTENT.features.title}
-            </h2>
-            <div className="grid md:grid-cols-2 gap-8 md:gap-10 max-w-6xl mx-auto">
-              {CONTENT.features.items.map((item) => (
-                <div
-                  key={item.title}
-                  className="feature-card glass-card space-y-3 p-7 text-center md:text-left"
-                >
-                  <h3 className="text-2xl md:text-3xl font-bold font-display text-[#F4ECDE]">
-                    {item.title}
-                  </h3>
-                  <p className="text-base leading-relaxed text-[#F4ECDE]/80">
-                    {item.description}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Final CTA Section */}
-        <section
-          ref={finalCtaRef}
-          id="email-section"
-          className="relative bawo-scroll-anchor flex items-center justify-center bg-transparent py-20 md:py-28 section-contain"
-        >
-          <div className="relative z-10 container mx-auto px-6 py-12 md:py-16">
-            <div className="text-center space-y-10 max-w-3xl mx-auto glass-card rounded-3xl p-8 sm:p-12">
-              <div className="space-y-4">
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#F4ECDE] font-display leading-tight">
-                  {CONTENT.finalCta.title}
-                </h2>
-                <p className="text-base sm:text-lg md:text-xl text-[#F4ECDE]/80">
-                  {CONTENT.finalCta.subtitle}
-                </p>
-                {/* Borough tags */}
-                <div className="flex flex-wrap justify-center gap-2.5 pt-3">
-                  {CONTENT.globalReach.cities.map((city) => (
-                    <span
-                      key={city.name}
-                      className="glass-pill px-4 py-1.5 text-[#FFE5A0] text-sm font-semibold"
-                    >
-                      {city.name}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center w-full max-w-2xl mx-auto">
-                <MobileAppDownloadRow className="items-stretch sm:max-w-[19.5rem]" />
-                <a
-                  href="/businesses"
-                  className="bawo-cta-premium inline-flex min-h-[48px] w-full max-w-[19.5rem] sm:w-auto items-center justify-center gap-2 rounded-full px-7 text-sm font-bold no-underline transition-transform hover:-translate-y-0.5"
-                >
-                  <Building2 className="h-4 w-4 shrink-0 text-[#07050B]" aria-hidden />
-                  <span>Partner with us</span>
-                </a>
-              </div>
-
-              <div className="flex items-center gap-4 max-w-2xl mx-auto w-full">
-                <span className="flex-1 h-px bg-[#F5B82E]/25" aria-hidden />
-                <span className="text-[#FFE5A0]/75 font-bold text-sm uppercase tracking-wider px-2">
-                  Or leave your email
-                </span>
-                <span className="flex-1 h-px bg-[#F5B82E]/25" aria-hidden />
-              </div>
-
-              <MailchimpSignupRow
-                className="relative w-full max-w-2xl mx-auto"
-                buttonLabel={CONTENT.finalCta.ctaSecondary}
-              />
-            </div>
-          </div>
-        </section>
-
-        <FaqSection />
+        <FaqV3 />
 
         {/* Footer */}
-        <footer className="py-12 bg-transparent">
+        <div className="contents">
           {/* Phone sticky CTA — only below sm, where header Join is hidden */}
           <div
             className="sm:hidden mobile-sticky-cta bg-[#07050B]/92 backdrop-blur-xl border-t border-[#F5B82E]/25"
@@ -543,100 +250,8 @@ function App() {
               </div>
             </div>
           </div>
-          <div className="container mx-auto px-6">
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
-              {/* Company Info */}
-              <div className="text-center md:text-left">
-                <div className="mb-3 flex justify-center md:justify-start">
-                  <SiteLogo
-                    className="bawo-site-footer__logo"
-                    onClick={(event) => {
-                      event.preventDefault();
-                      window.scrollTo({ top: 0, behavior: "smooth" });
-                    }}
-                  />
-                </div>
-                <p className="text-[#F4ECDE]/75 text-sm mb-4 leading-relaxed">
-                  {CONTENT.footer.tagline}
-                </p>
-                <div className="flex justify-center md:justify-start gap-4">
-                  {SOCIAL_LINKS.map((link) => (
-                    <a
-                      key={link.id}
-                      href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center text-[#FFE5A0]/75 hover:text-[#F5B82E] text-sm font-semibold"
-                    >
-                      {link.label}
-                    </a>
-                  ))}
-                </div>
-              </div>
-
-              {/* Quick Links */}
-              <div className="text-center md:text-left">
-                <h3 className="text-[#F4ECDE] font-display text-xl font-bold mb-3">
-                  {CONTENT.footer.sections.quickLinks.title}
-                </h3>
-                <div className="space-y-1.5">
-                  {CONTENT.footer.sections.quickLinks.links.map((link) => (
-                    <a
-                      key={link.href}
-                      href={link.href}
-                      className="flex min-h-10 items-center justify-center text-[#F4ECDE]/80 hover:text-[#F5B82E] text-sm font-medium md:justify-start"
-                    >
-                      {link.label}
-                    </a>
-                  ))}
-                </div>
-              </div>
-
-              {/* Legal */}
-              <div className="text-center md:text-left">
-                <h3 className="text-[#F4ECDE] font-display text-xl font-bold mb-3">Legal</h3>
-                <div className="space-y-1.5">
-                  {[
-                    { label: "Privacy Policy", href: "/privacy" },
-                    { label: "Terms of Service", href: "/terms" },
-                    { label: "Support", href: "/support" },
-                    { label: "Affiliate disclosure", href: "/affiliate-disclosure" },
-                  ].map((link) => (
-                    <a
-                      key={link.href}
-                      href={link.href}
-                      className="flex min-h-10 items-center justify-center text-[#F4ECDE]/80 hover:text-[#F5B82E] text-sm font-medium md:justify-start"
-                    >
-                      {link.label}
-                    </a>
-                  ))}
-                  <a
-                    href="/admin"
-                    className="flex min-h-10 items-center justify-center text-[#F4ECDE]/50 hover:text-[#F5B82E] text-sm font-medium md:justify-start"
-                  >
-                    Platform access
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            {/* Bottom Bar */}
-            <div className="border-t border-[#F5B82E]/15 pt-8 text-center space-y-3">
-              <p className="text-[#FFE5A0]/70 text-xs sm:text-sm leading-relaxed max-w-3xl mx-auto">
-                {AFFILIATE_DISCLOSURE_LINE}{" "}
-                <a
-                  href="/affiliate-disclosure"
-                  className="font-semibold text-[#F5B82E] underline-offset-2 hover:underline"
-                >
-                  Affiliate disclosure
-                </a>
-              </p>
-              <p className="text-[#F4ECDE]/65 text-sm">
-                {CONTENT.footer.copyright}
-              </p>
-            </div>
-          </div>
-        </footer>
+        </div>
+        <FooterV3 />
 
       </div>
     </div>

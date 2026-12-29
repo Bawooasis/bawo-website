@@ -3,7 +3,7 @@ import { CONTENT } from "../constants/content";
 
 const audiences = [
   { label: "Restaurants, kitchens & nightlife", Icon: Home },
-  { label: "Braiding salons, barbers, gele & fashion", Icon: Store },
+  { label: "Braiding salons, barbers & fashion", Icon: Store },
   { label: "Immigration, legal, tax & healthcare pros", Icon: Scale },
   { label: "Food markets & cargo", Icon: Package },
 ] as const;
