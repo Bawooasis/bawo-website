@@ -45,7 +45,7 @@ export const PRIVACY_PAGE = {
     {
       heading: "Who we are",
       paragraphs: [
-        "BawoSocial is a home for the Afro diaspora, starting across New York City. Our website and app help people discover businesses, Community Circles, events, and community resources that feel like home.",
+        "BawoSocial is a home for the Afro diaspora, starting across New York City. Our website and app help people discover businesses, Spaces, events, and community resources that feel like home.",
         `Questions about privacy: ${SUPPORT_EMAIL}.`,
       ],
     },
@@ -65,7 +65,7 @@ export const PRIVACY_PAGE = {
         "Photos or videos you upload, such as profile photos, posts, flyers, and short video",
         "Audio data, such as voice notes and Go Live",
         "Emails or text messages, including in-app chat and direct messages",
-        "Other user content you create or send, including posts, comments, Circle activity, and reports",
+        "Other user content you create or send, including posts, comments, Space activity, and reports",
         "User ID",
         "Device ID, including push notification tokens and identifiers used by crash tools such as Sentry",
         "Purchase history for event tickets processed through Stripe",

@@ -7,10 +7,11 @@ export default function CommunityCirclesSection() {
 
   return (
     <section
-      id="community-circles"
+      id="spaces"
       className="relative bawo-scroll-anchor bawo-scene bawo-scene--circles py-10 md:py-14 bg-transparent section-contain"
-      aria-labelledby="community-circles-heading"
+      aria-labelledby="spaces-heading"
     >
+      <span id="community-circles" aria-hidden="true" className="absolute top-0" />
       <div className="relative z-10 container mx-auto px-5 sm:px-6 max-w-7xl">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12 md:mb-16">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/35 bg-[#180B24]/75 px-4 py-1.5 text-sm font-bold tracking-wide text-[#F5B82E] backdrop-blur-xl">
@@ -18,7 +19,7 @@ export default function CommunityCirclesSection() {
             <span>{eyebrow}</span>
           </div>
           <h2
-            id="community-circles-heading"
+            id="spaces-heading"
             className="text-4xl sm:text-5xl md:text-6xl font-bold text-[#F4ECDE] font-display leading-[1.1] tracking-tight"
           >
             {title}

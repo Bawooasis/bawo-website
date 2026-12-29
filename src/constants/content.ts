@@ -449,7 +449,7 @@ export const CONTENT = {
         title: "Quick Links",
         links: [
           { label: "Partner with us", href: "/businesses" },
-          { label: "Spaces", href: "#community-circles" },
+          { label: "Spaces", href: "#spaces" },
           { label: "Where we’re starting", href: "#building-the-network" },
           { label: "About BawoSocial", href: "#about" },
           { label: "Features", href: "#features" },
