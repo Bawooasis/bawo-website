@@ -23,7 +23,7 @@ export function PartnerLinkPreviewPage() {
   return (
     <div className="portal-shell" style={{ minHeight: "100vh" }}>
       <main className="portal-main" style={{ maxWidth: 960, margin: "0 auto", padding: "1.5rem" }}>
-        <p style={{ color: "#D6B26A", fontSize: 12, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" }}>
+        <p style={{ color: "#F5B82E", fontSize: 12, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" }}>
           Business Portal · Partner link tab preview
         </p>
         <div style={{ marginTop: "1rem" }}>
@@ -40,7 +40,7 @@ export function GrowthPreviewPage() {
   return (
     <div className="portal-shell" style={{ minHeight: "100vh" }}>
       <main className="portal-main" style={{ maxWidth: 1100, margin: "0 auto", padding: "1.5rem" }}>
-        <p style={{ color: "#D6B26A", fontSize: 12, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" }}>
+        <p style={{ color: "#F5B82E", fontSize: 12, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" }}>
           Control Center · Growth tab preview
         </p>
         <div style={{ marginTop: "1rem" }}>

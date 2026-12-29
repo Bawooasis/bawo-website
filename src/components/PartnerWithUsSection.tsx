@@ -22,17 +22,17 @@ export default function PartnerWithUsSection() {
       <div className="relative z-10 container mx-auto px-6 max-w-5xl">
         <div className="animate-on-scroll glass-card rounded-3xl p-7 sm:p-10">
           <div className="space-y-5 text-center sm:text-left">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/40 bg-[#D6B26A]/12 px-3.5 py-1.5 text-sm font-bold tracking-wide text-[#D6B26A]">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/40 bg-[#F5B82E]/12 px-3.5 py-1.5 text-sm font-bold tracking-wide text-[#F5B82E]">
               <Handshake className="w-3.5 h-3.5" aria-hidden />
               For organizers and owners
             </div>
             <h2
               id="partner-with-us-heading"
-              className="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-bold text-[#F7F3FA] leading-tight"
+              className="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-bold text-[#F4ECDE] leading-tight"
             >
               {headline}
             </h2>
-            <p className="text-sm sm:text-base md:text-lg text-[#F7F3FA]/80 leading-relaxed">
+            <p className="text-sm sm:text-base md:text-lg text-[#F4ECDE]/80 leading-relaxed">
               {body}
             </p>
 
@@ -40,9 +40,9 @@ export default function PartnerWithUsSection() {
               {audiences.map(({ label, Icon }) => (
                 <li
                   key={label}
-                  className="glass-pill inline-flex items-center gap-2 px-3.5 py-1.5 text-sm text-[#F7E7C4] font-semibold"
+                  className="glass-pill inline-flex items-center gap-2 px-3.5 py-1.5 text-sm text-[#FFE5A0] font-semibold"
                 >
-                  <Icon className="w-3.5 h-3.5 text-[#D6B26A] shrink-0" aria-hidden />
+                  <Icon className="w-3.5 h-3.5 text-[#F5B82E] shrink-0" aria-hidden />
                   {label}
                 </li>
               ))}
@@ -53,12 +53,12 @@ export default function PartnerWithUsSection() {
                 href="/businesses"
                 className="bawo-cta-premium inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full min-h-12 px-7 text-sm font-bold no-underline transition-transform hover:-translate-y-0.5"
               >
-                <Building2 className="w-4 h-4 shrink-0 text-[#0E0A14]" aria-hidden />
+                <Building2 className="w-4 h-4 shrink-0 text-[#07050B]" aria-hidden />
                 <span>{ctaLabel}</span>
               </a>
               <a
                 href={mailHref}
-                className="bawo-cta-outline inline-flex w-full sm:w-auto items-center justify-center rounded-full min-h-12 px-7 text-sm font-bold text-[#F7F3FA] no-underline transition-transform hover:-translate-y-0.5"
+                className="bawo-cta-outline inline-flex w-full sm:w-auto items-center justify-center rounded-full min-h-12 px-7 text-sm font-bold text-[#F4ECDE] no-underline transition-transform hover:-translate-y-0.5"
               >
                 Contact partnerships
               </a>

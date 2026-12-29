@@ -1,7 +1,9 @@
 // Website Images Constants - Organized by Usage
 
 import adoraImage from "../assets/images/ADORA.jpg";
-import bawoMark from "../assets/images/bawo-mark.png";
+import bawoMark from "../assets/images/brand/bawo-emblem-256.png";
+import bawoLockup600 from "../assets/images/brand/bawo-lockup-600.png";
+import bawoLockup1200 from "../assets/images/brand/bawo-lockup-1200.png";
 import bawoSocialWordmark from "../assets/images/bawosocial-logo.png";
 import bawoSocialWordmarkDeep from "../assets/images/bawosocial-logo-deep.png";
 import emekaImage from "../assets/images/Emeka.jpg";
@@ -281,12 +283,15 @@ export const IMAGES = {
   // Local Assets
   assets: {
     globe: newSplashScreen,
-    /** Vite-bundled wordmark (app gold #D6B26A for dark surfaces) */
+    /** Vite-bundled wordmark (app gold #F5B82E for dark surfaces) */
     logo: bawoSocialWordmark,
-    /** Wordmark for light/ivory surfaces (#A07636) */
+    /** Wordmark for light/ivory surfaces (#B8750E) */
     logoDeep: bawoSocialWordmarkDeep,
-    /** Gold glass kola nut brand mark (Alexander-approved) */
+    /** Brand kit v2 emblem: two figures forming a B with a map pin */
     mark: bawoMark,
+    /** Brand kit v2 horizontal lockup (emblem + BawoSocial) for dark surfaces */
+    lockup: bawoLockup600,
+    lockup2x: bawoLockup1200,
   },
 
   // App Preview/Demo Images
@@ -385,12 +390,12 @@ export const IMAGES = {
 
   // Public assets (from public folder)
   public: {
-    favicon: "/favicon.ico?v=13",
-    favicon32: "/favicon-32.png?v=13",
-    appleTouchIcon: "/apple-touch-icon.png?v=13",
-    icon512: "/favicon-512.png?v=13",
-    ogImage: "/og-image-1200x630.png?v=13",
-    mark: "/bawo-logo.png?v=13",
+    favicon: "/favicon.ico?v=14",
+    favicon32: "/favicon-32.png?v=14",
+    appleTouchIcon: "/apple-touch-icon.png?v=14",
+    icon512: "/favicon-512.png?v=14",
+    ogImage: "/og-image-1200x630.png?v=14",
+    mark: "/bawo-logo.png?v=14",
     foundingMemberBg: "/founding-member-background.png",
     heroSection: "/hero-section.png",
     phoneMockup: "/phone-mockup.png",

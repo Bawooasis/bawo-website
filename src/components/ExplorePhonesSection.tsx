@@ -42,17 +42,17 @@ export default function ExplorePhonesSection() {
     >
       <div className="relative z-10 container mx-auto px-5 sm:px-6 max-w-6xl h-full flex flex-col justify-center pt-14 md:pt-16 pb-10 md:pb-12">
         <div className="text-center max-w-2xl mx-auto space-y-3 mb-7 md:mb-9">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/35 bg-[#1C132B]/75 px-3.5 py-1 text-sm font-bold tracking-wide text-[#D6B26A]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/35 bg-[#180B24]/75 px-3.5 py-1 text-sm font-bold tracking-wide text-[#F5B82E]">
             <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden />
             <span>Inside BawoSocial</span>
           </div>
           <h2
             id="explore-phones-heading"
-            className="text-2xl sm:text-3xl md:text-[2.35rem] font-bold font-display text-[#F7F3FA] leading-tight"
+            className="text-2xl sm:text-3xl md:text-[2.35rem] font-bold font-display text-[#F4ECDE] leading-tight"
           >
             Real screens from the app
           </h2>
-          <p className="text-sm sm:text-base text-[#F7F3FA]/75 leading-relaxed">
+          <p className="text-sm sm:text-base text-[#F4ECDE]/75 leading-relaxed">
             Places to eat, places to shop and a map of Harlem, the way they look on your phone today.
           </p>
         </div>
@@ -93,13 +93,13 @@ export default function ExplorePhonesSection() {
                 </AppScreenShot>
               </div>
               <figcaption className="pt-5 space-y-2 text-center sm:text-left">
-                <span className="inline-block rounded-full border border-[#D6B26A]/30 bg-[#D6B26A]/10 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-[#F7E7C4] whitespace-nowrap">
+                <span className="inline-block rounded-full border border-[#F5B82E]/30 bg-[#F5B82E]/10 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-[#FFE5A0] whitespace-nowrap">
                   {screen.badge}
                 </span>
-                <h3 className="text-lg sm:text-xl font-bold font-display text-[#F7F3FA] leading-snug">
+                <h3 className="text-lg sm:text-xl font-bold font-display text-[#F4ECDE] leading-snug">
                   {screen.title}
                 </h3>
-                <p className="text-sm text-[#F7F3FA]/75 leading-relaxed">
+                <p className="text-sm text-[#F4ECDE]/75 leading-relaxed">
                   {screen.caption}
                 </p>
               </figcaption>

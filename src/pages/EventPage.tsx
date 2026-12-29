@@ -98,7 +98,7 @@ export default function EventPage({ slug }: EventPageProps) {
             {event.imageUrl ? (
               <img src={event.imageUrl} alt={event.title} />
             ) : (
-              <div className="flex h-full items-center justify-center text-[#F7E7C4]/5">
+              <div className="flex h-full items-center justify-center text-[#FFE5A0]/5">
                 Event flyer
               </div>
             )}
@@ -107,17 +107,17 @@ export default function EventPage({ slug }: EventPageProps) {
             {sharedByPartner ? (
               <span className="dir-badge mb-3">Shared by partner</span>
             ) : null}
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#D6B26A]">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#F5B82E]">
               NYC event
             </p>
             <h1 className="mt-2 text-3xl font-bold sm:text-4xl">{event.title}</h1>
-            <p className="mt-3 inline-flex items-start gap-2 text-sm text-[#F7E7C4]/85">
-              <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#D6B26A]" aria-hidden />
+            <p className="mt-3 inline-flex items-start gap-2 text-sm text-[#FFE5A0]/85">
+              <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#F5B82E]" aria-hidden />
               {formatRange(event.startsAt, event.endsAt)}
             </p>
             {(event.venueName || event.location || event.city) && (
               <p className="mt-2 inline-flex items-start gap-2 text-sm text-[#F7F2EA]/72">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D6B26A]" aria-hidden />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#F5B82E]" aria-hidden />
                 {[event.venueName, event.location || event.city]
                   .filter(Boolean)
                   .join(" · ")}
@@ -157,7 +157,7 @@ export default function EventPage({ slug }: EventPageProps) {
             </div>
 
             <div className="dir-claim-strip">
-              <p className="text-sm font-bold text-[#F7E7C4]">Hosting here?</p>
+              <p className="text-sm font-bold text-[#FFE5A0]">Hosting here?</p>
               <p className="mt-1 text-sm text-[#F7F2EA]/65">
                 Claim your venue listing to keep details accurate and promote
                 upcoming nights.

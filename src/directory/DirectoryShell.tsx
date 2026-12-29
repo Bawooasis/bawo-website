@@ -77,7 +77,7 @@ export default function DirectoryShell({
       <footer className="dir-footer">
         <p>
           BawoSocial · The Afro diaspora across NYC &amp; New Jersey ·{" "}
-          <a href="/affiliate-disclosure" className="text-[#D6B26A]">
+          <a href="/affiliate-disclosure" className="text-[#F5B82E]">
             Affiliate disclosure
           </a>
         </p>

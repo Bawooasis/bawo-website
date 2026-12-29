@@ -126,13 +126,13 @@ export default function PlacePage({ slug }: PlacePageProps) {
             {place.imageUrl ? (
               <img src={place.imageUrl} alt={place.name} />
             ) : (
-              <div className="flex h-full items-center justify-center text-[#F7E7C4]/5">
+              <div className="flex h-full items-center justify-center text-[#FFE5A0]/5">
                 {place.category}
               </div>
             )}
           </div>
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#D6B26A]">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#F5B82E]">
               {[place.cuisine || place.category, place.neighborhood || place.borough]
                 .filter(Boolean)
                 .join(" · ")}
@@ -141,7 +141,7 @@ export default function PlacePage({ slug }: PlacePageProps) {
             <div className="mt-3 flex flex-wrap items-center gap-3 text-sm text-[#F7F2EA]/75">
               {place.rating != null ? (
                 <span className="inline-flex items-center gap-1">
-                  <Star className="h-4 w-4 text-[#D6B26A]" aria-hidden />
+                  <Star className="h-4 w-4 text-[#F5B82E]" aria-hidden />
                   {place.rating.toFixed(1)}
                 </span>
               ) : null}
@@ -159,8 +159,8 @@ export default function PlacePage({ slug }: PlacePageProps) {
               <p className="mt-3 text-sm text-[#F7F2EA]/65">Hours: {place.hours}</p>
             ) : null}
             {place.address ? (
-              <p className="mt-3 inline-flex items-start gap-2 text-sm text-[#F7E7C4]/85">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D6B26A]" aria-hidden />
+              <p className="mt-3 inline-flex items-start gap-2 text-sm text-[#FFE5A0]/85">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#F5B82E]" aria-hidden />
                 {place.address}
               </p>
             ) : null}
@@ -248,7 +248,7 @@ export default function PlacePage({ slug }: PlacePageProps) {
         ) : null}
 
         <div className="dir-claim-strip">
-          <p className="text-sm font-bold text-[#F7E7C4]">Own this listing?</p>
+          <p className="text-sm font-bold text-[#FFE5A0]">Own this listing?</p>
           <p className="mt-1 text-sm text-[#F7F2EA]/65">
             Claim your business on BawoSocial to update hours, photos, and offers.
           </p>

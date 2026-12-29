@@ -1,53 +1,32 @@
-import { useState, type MouseEvent } from "react";
+import { type MouseEvent } from "react";
 import { IMAGES } from "../constants/images";
 
 type SiteLogoProps = {
   className?: string;
-  /** Use deep gold (#A07636) on light/ivory surfaces; default is app gold on dark. */
+  /** Kept for older callers; the brand kit lockup is made for dark surfaces only. */
   tone?: "gold" | "deep";
   onClick?: (event: MouseEvent<HTMLAnchorElement>) => void;
 };
 
-export default function SiteLogo({
-  className = "",
-  tone = "gold",
-  onClick,
-}: SiteLogoProps) {
-  const [markOk, setMarkOk] = useState(true);
-
+/** BawoSocial horizontal lockup from brand kit v2 (emblem + wordmark, dark surfaces). */
+export default function SiteLogo({ className = "", onClick }: SiteLogoProps) {
   return (
     <a
       href="#"
-      className={`bawo-site-logo ${tone === "deep" ? "bawo-site-logo--deep" : ""} ${className}`.trim()}
+      className={`bawo-site-logo bawo-site-logo--lockup ${className}`.trim()}
       onClick={onClick}
       aria-label="BawoSocial home"
     >
-      {markOk ? (
-        <img
-          src={IMAGES.assets.mark}
-          alt=""
-          className="bawo-site-logo__mark"
-          width={256}
-          height={256}
-          decoding="async"
-          fetchPriority="high"
-          aria-hidden
-          onError={() => setMarkOk(false)}
-        />
-      ) : null}
-      {/* Live Outfit SemiBold wordmark — champagne gradient / deep solid */}
-      <span className="bawo-site-logo__wordmark" aria-hidden>
-        BawoSocial
-      </span>
-      {/* Fallback image for crawlers / no-CSS; visually hidden when text wordmark paints */}
       <img
-        src={tone === "deep" ? IMAGES.assets.logoDeep : IMAGES.assets.logo}
-        alt=""
-        className="bawo-site-logo__img"
-        width={176}
-        height={36}
+        src={IMAGES.assets.lockup}
+        srcSet={`${IMAGES.assets.lockup} 600w, ${IMAGES.assets.lockup2x} 1200w`}
+        sizes="(max-width: 640px) 150px, 200px"
+        alt="BawoSocial"
+        className="bawo-site-logo__lockup"
+        width={600}
+        height={200}
         decoding="async"
-        aria-hidden
+        fetchPriority="high"
       />
     </a>
   );

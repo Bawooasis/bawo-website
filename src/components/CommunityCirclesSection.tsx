@@ -13,17 +13,17 @@ export default function CommunityCirclesSection() {
     >
       <div className="relative z-10 container mx-auto px-5 sm:px-6 max-w-7xl">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12 md:mb-16">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/35 bg-[#1C132B]/75 px-4 py-1.5 text-sm font-bold tracking-wide text-[#D6B26A] backdrop-blur-xl">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/35 bg-[#180B24]/75 px-4 py-1.5 text-sm font-bold tracking-wide text-[#F5B82E] backdrop-blur-xl">
             <Users className="w-3.5 h-3.5 shrink-0" aria-hidden />
             <span>{eyebrow}</span>
           </div>
           <h2
             id="community-circles-heading"
-            className="text-4xl sm:text-5xl md:text-6xl font-bold text-[#F7F3FA] font-display leading-[1.1] tracking-tight"
+            className="text-4xl sm:text-5xl md:text-6xl font-bold text-[#F4ECDE] font-display leading-[1.1] tracking-tight"
           >
             {title}
           </h2>
-          <p className="text-base sm:text-lg md:text-xl text-[#F7F3FA]/80 leading-relaxed">
+          <p className="text-base sm:text-lg md:text-xl text-[#F4ECDE]/80 leading-relaxed">
             {subtitle}
           </p>
         </div>
@@ -36,7 +36,7 @@ export default function CommunityCirclesSection() {
               role="listitem"
               className="bawo-circle-card glass-card group overflow-hidden rounded-2xl flex flex-col transition-all duration-300 hover:-translate-y-1.5"
             >
-              <div className="relative bawo-circle-card__media w-full overflow-hidden bg-[#0E0A14]">
+              <div className="relative bawo-circle-card__media w-full overflow-hidden bg-[#07050B]">
                 <img
                   src={circle.image}
                   alt={`${circle.title}, BawoSocial community Space`}
@@ -44,8 +44,8 @@ export default function CommunityCirclesSection() {
                   loading="lazy"
                   decoding="async"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0E0A14] via-[#0E0A14]/25 to-transparent" />
-                <span className="bawo-circle-card__badge absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-[#0E0A14]/85 backdrop-blur-md border border-[#D6B26A]/35 px-3 py-1.5 text-xs sm:text-sm font-bold text-[#D6B26A] whitespace-nowrap">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#07050B] via-[#07050B]/25 to-transparent" />
+                <span className="bawo-circle-card__badge absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-[#07050B]/85 backdrop-blur-md border border-[#F5B82E]/35 px-3 py-1.5 text-xs sm:text-sm font-bold text-[#F5B82E] whitespace-nowrap">
                   <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden />
                   <span>{circle.badge}</span>
                 </span>
@@ -53,42 +53,42 @@ export default function CommunityCirclesSection() {
 
               <div className="bawo-circle-card__body p-6 sm:p-7 flex-1 flex flex-col">
                 <div className="bawo-circle-card__copy space-y-3">
-                  <h3 className="bawo-circle-card__title text-[1.4rem] sm:text-[1.55rem] font-bold font-display text-[#F7F3FA] leading-[1.2]">
+                  <h3 className="bawo-circle-card__title text-[1.4rem] sm:text-[1.55rem] font-bold font-display text-[#F4ECDE] leading-[1.2]">
                     {circle.title}
                   </h3>
-                  <p className="bawo-circle-card__tag text-xs font-bold uppercase tracking-wider text-[#F7E7C4] flex items-center gap-1.5 h-5">
-                    <Users className="w-3.5 h-3.5 shrink-0 text-[#D6B26A]" aria-hidden />
+                  <p className="bawo-circle-card__tag text-xs font-bold uppercase tracking-wider text-[#FFE5A0] flex items-center gap-1.5 h-5">
+                    <Users className="w-3.5 h-3.5 shrink-0 text-[#F5B82E]" aria-hidden />
                     <span className="truncate">{circle.members}</span>
                   </p>
-                  <p className="bawo-circle-card__desc text-sm text-[#F7F3FA]/80 leading-[1.55]">
+                  <p className="bawo-circle-card__desc text-sm text-[#F4ECDE]/80 leading-[1.55]">
                     {circle.description}
                   </p>
                 </div>
 
                 <div className="bawo-circle-card__footer mt-auto space-y-3 pt-5">
-                  <div className="bawo-circle-card__voice rounded-xl border border-[#D6B26A]/25 bg-[#0E0A14]/65 px-3.5 py-2.5 flex items-start gap-2.5 min-h-[4.75rem]">
-                    <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#D6B26A] text-[#0E0A14]">
+                  <div className="bawo-circle-card__voice rounded-xl border border-[#F5B82E]/25 bg-[#07050B]/65 px-3.5 py-2.5 flex items-start gap-2.5 min-h-[4.75rem]">
+                    <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#F5B82E] text-[#07050B]">
                       <CalendarDays className="h-3.5 w-3.5" aria-hidden />
                     </span>
                     <div className="min-w-0 flex-1">
-                      <p className="text-sm font-semibold text-[#F7E7C4] leading-snug">
+                      <p className="text-sm font-semibold text-[#FFE5A0] leading-snug">
                         {circle.nextGathering}
                       </p>
-                      <p className="text-xs text-[#F7F3FA]/70 leading-snug mt-0.5 line-clamp-2">
+                      <p className="text-xs text-[#F4ECDE]/70 leading-snug mt-0.5 line-clamp-2">
                         {circle.purpose}
                       </p>
                     </div>
                   </div>
 
                   <div className="bawo-circle-card__gist rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-3">
-                    <p className="text-sm font-medium text-[#F7F3FA]/75 leading-snug">
+                    <p className="text-sm font-medium text-[#F4ECDE]/75 leading-snug">
                       {circle.prompt}
                     </p>
                   </div>
 
                   <a
                     href={CONTENT.hero.joinHref}
-                    className="inline-flex items-center gap-1.5 h-5 text-sm font-bold text-[#D6B26A] hover:text-[#F7E7C4] transition-colors"
+                    className="inline-flex items-center gap-1.5 h-5 text-sm font-bold text-[#F5B82E] hover:text-[#FFE5A0] transition-colors"
                   >
                     <span>Join BawoSocial →</span>
                   </a>
@@ -101,7 +101,7 @@ export default function CommunityCirclesSection() {
         <div className="glass-card rounded-3xl p-6 sm:p-8 md:p-10 overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-5 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/40 bg-[#D6B26A]/12 px-3.5 py-1.5 text-sm font-bold uppercase tracking-wider text-[#F7E7C4]">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/40 bg-[#F5B82E]/12 px-3.5 py-1.5 text-sm font-bold uppercase tracking-wider text-[#FFE5A0]">
                 <Compass className="w-3.5 h-3.5 shrink-0" aria-hidden />
                 <span>{showcase.kicker}</span>
               </div>
@@ -109,18 +109,18 @@ export default function CommunityCirclesSection() {
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
                 <img
                   src={IMAGES.assets.mark}
-                  alt="BawoSocial gold glass kola nut"
+                  alt="BawoSocial emblem"
                   className="w-14 h-14 object-contain shrink-0"
                   width={256}
                   height={256}
                   decoding="async"
                 />
-                <h3 className="text-3xl sm:text-4xl md:text-[2.65rem] font-bold font-display text-[#F7F3FA] leading-tight">
+                <h3 className="text-3xl sm:text-4xl md:text-[2.65rem] font-bold font-display text-[#F4ECDE] leading-tight">
                   {showcase.title}
                 </h3>
               </div>
 
-              <p className="text-[#F7F3FA]/85 text-base sm:text-lg leading-relaxed">
+              <p className="text-[#F4ECDE]/85 text-base sm:text-lg leading-relaxed">
                 {showcase.body}
               </p>
 
@@ -128,7 +128,7 @@ export default function CommunityCirclesSection() {
                 {showcase.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="glass-pill px-3.5 py-1.5 text-sm font-semibold text-[#F7E7C4]"
+                    className="glass-pill px-3.5 py-1.5 text-sm font-semibold text-[#FFE5A0]"
                   >
                     {tag}
                   </span>
@@ -140,12 +140,12 @@ export default function CommunityCirclesSection() {
                   href="/businesses"
                   className="bawo-cta-premium inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full min-h-12 px-7 text-sm font-bold no-underline transition-transform hover:-translate-y-0.5"
                 >
-                  <Building2 className="w-4 h-4 shrink-0 text-[#0E0A14]" aria-hidden />
+                  <Building2 className="w-4 h-4 shrink-0 text-[#07050B]" aria-hidden />
                   <span>Partner with us</span>
                 </a>
                 <a
                   href={CONTENT.hero.joinHref}
-                  className="bawo-cta-outline inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full min-h-12 px-7 text-sm font-bold text-[#F7F3FA] no-underline transition-transform hover:-translate-y-0.5"
+                  className="bawo-cta-outline inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full min-h-12 px-7 text-sm font-bold text-[#F4ECDE] no-underline transition-transform hover:-translate-y-0.5"
                 >
                   <span>Join BawoSocial</span>
                 </a>

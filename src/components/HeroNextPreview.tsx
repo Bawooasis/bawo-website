@@ -29,12 +29,12 @@ function HeroNextPreview({ className = "" }: HeroNextPreviewProps) {
       aria-label="Interactive BawoSocial App Showcase"
     >
       <div className="bawo-next-preview__header mb-3 flex flex-col items-center justify-between gap-3 sm:flex-row">
-        <div className="inline-flex items-center gap-2 rounded-full border border-[#D6B26A]/35 bg-[#1C132B]/75 px-3.5 py-1.5 text-sm font-bold uppercase tracking-wider text-[#D6B26A] backdrop-blur-xl">
+        <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/35 bg-[#180B24]/75 px-3.5 py-1.5 text-sm font-bold uppercase tracking-wider text-[#F5B82E] backdrop-blur-xl">
           <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden />
           <span>Take a look inside</span>
         </div>
-        <div className="inline-flex items-center gap-2 text-sm font-medium text-[#F7F3FA]/70">
-          <MapPin className="h-3.5 w-3.5 text-[#D6B26A]" aria-hidden />
+        <div className="inline-flex items-center gap-2 text-sm font-medium text-[#F4ECDE]/70">
+          <MapPin className="h-3.5 w-3.5 text-[#F5B82E]" aria-hidden />
           <span>{current.liveMetric}</span>
         </div>
       </div>
@@ -108,11 +108,11 @@ function HeroNextPreview({ className = "" }: HeroNextPreviewProps) {
             >
               {current.title}
             </h3>
-            <span className="rounded-full border border-[#D6B26A]/30 bg-[#D6B26A]/12 px-2.5 py-0.5 text-sm font-bold uppercase tracking-wider text-[#F7E7C4]">
+            <span className="rounded-full border border-[#F5B82E]/30 bg-[#F5B82E]/12 px-2.5 py-0.5 text-sm font-bold uppercase tracking-wider text-[#FFE5A0]">
               {current.badge}
             </span>
           </div>
-          <p className="bawo-next-preview__tab-body mt-3 text-base text-[#F7F3FA]/85 leading-relaxed">
+          <p className="bawo-next-preview__tab-body mt-3 text-base text-[#F4ECDE]/85 leading-relaxed">
             {current.description}
           </p>
         </div>
