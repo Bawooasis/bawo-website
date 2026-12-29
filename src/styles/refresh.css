@@ -168,12 +168,12 @@
 }
 
 /* Photo cards zoom gently on hover */
-.bawo-refresh #community-circles img {
+.bawo-refresh #spaces img {
   transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 @media (hover: hover) {
-  .bawo-refresh #community-circles li:hover img {
+  .bawo-refresh #spaces li:hover img {
     transform: scale(1.04);
   }
 }
