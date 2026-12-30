@@ -33,7 +33,7 @@ const ALL_SOCIAL_LINKS: readonly SocialLink[] = [
     href: "https://www.tiktok.com/@bawosocial",
   },
   { id: "linkedin", label: "LinkedIn", href: "" },
-  { id: "youtube", label: "YouTube", href: "" },
+  { id: "youtube", label: "YouTube", href: "https://www.youtube.com/@bawosocial" },
 ] as const;
 
 export const SOCIAL_LINKS: readonly SocialLink[] = ALL_SOCIAL_LINKS.filter(
