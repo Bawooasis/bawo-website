@@ -16,7 +16,7 @@ import groupWellnessGoldenHour from "../assets/images/groups/real-faith-reflecti
 import groupNewToNyc from "../assets/images/groups/real-new-to-nyc.jpg";
 import groupSafeSpaceSisterhood from "../assets/images/groups/real-safe-space.jpg";
 import groupAfroFoodChop from "../assets/images/groups/real-food-chop.jpg";
-import groupBrotherhoodNyc from "../assets/images/groups/real-brotherhood-court.jpg";
+import groupBrotherhoodNyc from "../assets/images/groups/real-brotherhood-walk.jpg";
 
 // Borough images — pinned covers from Circles/network polish (#23)
 import bx06 from "../assets/images/bronx/bx-09.png";

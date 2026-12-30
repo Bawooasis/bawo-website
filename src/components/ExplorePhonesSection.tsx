@@ -11,16 +11,16 @@ const SCREENS = [
       "Pins for food, shops, salons and wellness. Tap one and the nearest places line up below.",
     image: IMAGES.showcase.explore,
     imageShot: IMAGES.showcase.exploreShot,
-    alt: "BawoSocial Explore map of Brooklyn with category pins and a list of 29 places nearby",
+    alt: "BawoSocial Explore map with category pins and a list of 29 places nearby",
   },
   {
     badge: "Shop",
     title: "African groceries, beauty and shops",
     caption:
-      "Find markets like Small Mommi and Ecowas African Food Market in Brooklyn, with directions in one tap.",
+      "Find markets like Small Mommi and Ecowas African Food Market, with directions in one tap.",
     image: IMAGES.showcase.community,
     imageShot: IMAGES.showcase.communityShot,
-    alt: "BawoSocial Explore Shop screen listing African markets in East New York, Bed-Stuy and Bushwick, Brooklyn",
+    alt: "BawoSocial Explore Shop screen listing African markets nearby",
   },
   {
     badge: "Eat",

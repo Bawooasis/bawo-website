@@ -1,0 +1,657 @@
+/*
+ * BawoSocial homepage v3 (Dec 29, 2026): bigger, airier, fewer boxes.
+ * Loaded after refresh.css and scoped to `.bawo-v3` on the homepage root.
+ */
+
+.bawo-v3 {
+  --v3-gold: #F5B82E;
+  --v3-gold-deep: #B8750E;
+  --v3-gold-hi: #FFE5A0;
+  --v3-ivory: #F4ECDE;
+  --v3-plum: #180B24;
+  --v3-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --v3-gap: clamp(1.75rem, 3vw, 2.75rem);
+}
+
+/* ---------- Page canvas: more plum ---------- */
+.bawo-v3 .bawo-page-bg-base {
+  background-color: #0d0716;
+  background-image:
+    radial-gradient(55% 40% at 82% 12%, rgba(245, 184, 46, 0.18) 0%, transparent 62%),
+    radial-gradient(70% 55% at 8% 6%, rgba(122, 52, 190, 0.42) 0%, transparent 62%),
+    radial-gradient(60% 45% at 100% 55%, rgba(91, 42, 134, 0.32) 0%, transparent 65%),
+    radial-gradient(70% 50% at 0% 85%, rgba(91, 42, 134, 0.26) 0%, transparent 65%),
+    linear-gradient(180deg, #170a26 0%, #0d0716 45%, #0b0612 100%);
+}
+
+/* ---------- Header: bigger bar, bigger logo, room between buttons ---------- */
+.bawo-v3 { --bawo-header-height: 4.5rem; }
+@media (min-width: 640px) {
+  .bawo-v3 { --bawo-header-height: 5rem; }
+}
+@media (min-width: 1280px) {
+  .bawo-v3 { --bawo-header-height: 5.75rem; }
+  .bawo-v3 .bawo-site-header__inner { max-width: 96rem; padding-inline: 3rem; }
+}
+.bawo-v3 .bawo-site-header__bar { height: var(--bawo-header-height); }
+.bawo-v3 .bawo-site-header { min-height: var(--bawo-header-height); }
+.bawo-v3 .bawo-site-logo__lockup { height: 3.1rem; }
+@media (min-width: 640px) {
+  .bawo-v3 .bawo-site-logo__lockup { height: 3.6rem; }
+}
+@media (min-width: 1280px) {
+  .bawo-v3 .bawo-site-logo__lockup { height: 4.5rem; }
+}
+.bawo-v3 .bawo-site-header__pill-item {
+  font-size: 1rem;
+  padding: 0.7rem 1.05rem;
+}
+.bawo-v3 .bawo-site-header__actions { gap: 1.5rem; }
+.bawo-v3 .bawo-site-header__businesses-chip {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  padding: 0.5rem 0.25rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--v3-ivory);
+}
+.bawo-v3 .bawo-site-header__businesses-chip:hover { color: var(--v3-gold); }
+.bawo-v3 .bawo-site-header__join-btn {
+  background: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 55%, #D99A1E 100%) !important;
+  color: #07050B !important;
+  border-color: transparent !important;
+  min-height: 3rem;
+  padding-inline: 1.5rem !important;
+  font-size: 1rem !important;
+  font-weight: 800 !important;
+}
+.bawo-v3 .bawo-site-header__join-btn * { color: #07050B !important; }
+.bawo-v3 .bawo-site-header__menu-btn { width: 3rem; height: 3rem; }
+
+/* ---------- Hero: punchier plum, bigger type and buttons ---------- */
+.bawo-v3 .bawo-hero-cinematic::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 70% at 18% 40%, rgba(122, 52, 190, 0.55) 0%, transparent 65%),
+    radial-gradient(45% 55% at 85% 45%, rgba(245, 184, 46, 0.2) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(58, 24, 87, 0.55) 0%, rgba(13, 7, 22, 0) 85%);
+}
+.bawo-v3 .bawo-hero-cinematic__shade { opacity: 0.35; }
+@media (min-width: 1024px) {
+  .bawo-v3 .bawo-hero-cinematic__main {
+    max-width: 96rem;
+    padding: calc(var(--bawo-header-height) + 2.5rem) 3rem 3rem;
+    gap: 4rem;
+  }
+  .bawo-v3 .bawo-hero-cinematic__phone { width: min(30vw, 24rem); }
+  .bawo-v3 .bawo-hero-cinematic__copy-col { max-width: min(48rem, 56vw); }
+}
+.bawo-v3 .bawo-hero-cinematic__copy-col { gap: 1.75rem; }
+.bawo-v3 .bawo-hero-cinematic__title {
+  font-size: clamp(3rem, 7.4vw, 7.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  margin-block: 0.5rem 0.25rem;
+}
+@media (max-width: 639px) {
+  .bawo-v3 .bawo-hero-cinematic__title { font-size: clamp(2.9rem, 13vw, 3.6rem); }
+}
+.bawo-v3 .bawo-hero-cinematic__copy {
+  font-size: clamp(1.1rem, 1.5vw, 1.45rem);
+  max-width: 36ch;
+  color: rgba(244, 236, 222, 0.82);
+}
+.bawo-v3 .bawo-page-shell section p.bawo-hero-cinematic__copy { font-size: clamp(1.1rem, 1.5vw, 1.45rem); }
+.bawo-v3 .bawo-hero-cinematic__footer-actions { gap: 0.9rem; margin-top: 0.5rem; }
+.bawo-v3 .bawo-hero-cinematic__footer-actions .bawo-hero-cinematic__pill {
+  min-height: 3.5rem;
+  padding-inline: 1.75rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.bawo-v3 .bawo-hero-proof { font-size: 1rem; gap: 0.6rem 1.75rem; margin-top: 0.75rem; }
+
+/* ---------- Shared section rhythm ---------- */
+.bawo-v3 .v3-section {
+  position: relative;
+  z-index: 10;
+  padding-block: clamp(5rem, 11vw, 9.5rem);
+}
+.bawo-v3 .v3-wrap {
+  width: 100%;
+  max-width: 96rem;
+  margin-inline: auto;
+  padding-inline: var(--v3-gutter);
+}
+.bawo-v3 .v3-wrap--narrow { max-width: 54rem; }
+.bawo-v3 .v3-head {
+  max-width: 52rem;
+  margin: 0 auto clamp(3rem, 6vw, 5rem);
+  text-align: center;
+}
+.bawo-v3 .v3-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--v3-gold);
+}
+.bawo-v3 .bawo-page-shell section .v3-h2,
+.bawo-v3 .v3-h2 {
+  font-family: var(--font-display, inherit);
+  font-size: clamp(2.4rem, 5.6vw, 4.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  color: var(--v3-ivory);
+}
+.bawo-v3 .bawo-page-shell section p.v3-lead,
+.bawo-v3 .v3-lead {
+  margin-top: 1.5rem;
+  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  line-height: 1.55;
+  color: rgba(244, 236, 222, 0.78);
+}
+.bawo-v3 .v3-h3 {
+  font-family: var(--font-display, inherit);
+  font-size: clamp(1.35rem, 1.9vw, 1.75rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--v3-ivory);
+}
+.bawo-v3 .bawo-page-shell section p.v3-body,
+.bawo-v3 .v3-body {
+  font-size: 1.075rem;
+  line-height: 1.6;
+  color: rgba(244, 236, 222, 0.75);
+}
+.bawo-v3 .v3-gold { color: var(--v3-gold); }
+.bawo-v3 .v3-link { color: var(--v3-gold); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.bawo-v3 .bawo-page-shell section p.v3-fine,
+.bawo-v3 .v3-fine { font-size: 0.92rem; color: rgba(244, 236, 222, 0.6); }
+
+/* ---------- Buttons: two clearly different looks ---------- */
+.bawo-v3 .v3-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3.25rem;
+  padding: 0 1.75rem;
+  border-radius: 999px;
+  font-size: 1.02rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+}
+.bawo-v3 .v3-btn--lg { min-height: 3.75rem; padding: 0 2.25rem; font-size: 1.12rem; }
+.bawo-v3 .v3-btn--solid {
+  background: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 55%, #D99A1E 100%);
+  color: #07050B;
+  border: 0;
+  box-shadow: 0 14px 34px rgba(245, 184, 46, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+.bawo-v3 .v3-btn--light {
+  background: #F4ECDE;
+  color: #07050B;
+  border: 0;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+}
+.bawo-v3 .v3-btn--ghost {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--v3-ivory);
+  border: 1.5px solid rgba(244, 236, 222, 0.35);
+}
+@media (hover: hover) {
+  .bawo-v3 .v3-btn:hover { transform: translateY(-2px); }
+  .bawo-v3 .v3-btn--ghost:hover { border-color: var(--v3-gold); color: var(--v3-gold-hi); }
+}
+
+/* ---------- Spaces: photo cards with a Liquid Glass panel ---------- */
+.bawo-v3 .v3-spaces {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--v3-gap);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bawo-v3 .v3-space {
+  position: relative;
+  flex: 0 0 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 2rem;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--v3-plum);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+}
+@media (min-width: 700px) {
+  .bawo-v3 .v3-space { flex-basis: calc((100% - var(--v3-gap)) / 2); }
+}
+@media (min-width: 1100px) {
+  .bawo-v3 .v3-space { flex-basis: calc((100% - 2 * var(--v3-gap)) / 3); }
+}
+.bawo-v3 .v3-space__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (hover: hover) {
+  .bawo-v3 .v3-space:hover .v3-space__img { transform: scale(1.05); }
+}
+.bawo-v3 .v3-space__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 5, 11, 0) 40%, rgba(7, 5, 11, 0.55) 100%);
+}
+.bawo-v3 .v3-space__glass {
+  position: absolute;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.35rem 1.4rem 1.4rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.05) 45%, rgba(24, 11, 36, 0.35) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 18px 40px rgba(0, 0, 0, 0.35);
+  -webkit-backdrop-filter: blur(22px) saturate(170%);
+  backdrop-filter: blur(22px) saturate(170%);
+}
+.bawo-v3 .v3-space__title {
+  font-family: var(--font-display, inherit);
+  font-size: clamp(1.45rem, 2vw, 1.85rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #fff;
+}
+.bawo-v3 .bawo-page-shell section p.v3-space__line,
+.bawo-v3 .v3-space__line {
+  font-size: 1.02rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.9);
+}
+.bawo-v3 .v3-space__cta { align-self: flex-start; margin-top: 0.35rem; min-height: 2.9rem; font-size: 0.98rem; }
+
+/* ---------- App screens: bigger phones and type ---------- */
+.bawo-v3 #inside-bawosocial { min-height: 0; height: auto; }
+.bawo-v3 #inside-bawosocial > div {
+  max-width: 96rem;
+  padding-inline: var(--v3-gutter);
+  padding-block: clamp(5rem, 11vw, 9rem);
+}
+.bawo-v3 #inside-bawosocial > div > div:first-child { max-width: 52rem; margin-bottom: clamp(3rem, 6vw, 5rem); }
+.bawo-v3 .bawo-page-shell section h2#explore-phones-heading {
+  font-size: clamp(2.4rem, 5.6vw, 4.75rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+}
+.bawo-v3 .bawo-page-shell #inside-bawosocial > div > div:first-child > p {
+  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  margin-top: 1.25rem;
+}
+.bawo-v3 #inside-bawosocial > div > div:first-child > div:first-child {
+  font-size: 1rem;
+  padding: 0.4rem 1rem;
+}
+.bawo-v3 #inside-bawosocial .grid { gap: clamp(3.5rem, 5vw, 5rem); }
+.bawo-v3 #inside-bawosocial figure > div:first-child { max-width: 20rem; }
+.bawo-v3 #inside-bawosocial figcaption { padding-top: 1.75rem; text-align: center; }
+.bawo-v3 #inside-bawosocial figcaption h3 {
+  font-size: clamp(1.5rem, 2.1vw, 1.9rem);
+  font-weight: 800;
+  margin-top: 0.4rem;
+}
+.bawo-v3 .bawo-page-shell #inside-bawosocial figcaption p {
+  font-size: 1.08rem;
+  max-width: 24rem;
+  margin-inline: auto;
+}
+.bawo-v3 #inside-bawosocial figcaption span {
+  font-size: 0.85rem;
+  padding: 0.3rem 0.85rem;
+}
+
+/* ---------- Borough network: bigger circles, thick connected lines ---------- */
+.bawo-v3 .v3-net {
+  position: relative;
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  aspect-ratio: 0.82;
+  --v3-node: clamp(5.25rem, 14vw, 10rem);
+}
+@media (min-width: 640px) { .bawo-v3 .v3-net { aspect-ratio: 1.15; } }
+@media (min-width: 1024px) { .bawo-v3 .v3-net { aspect-ratio: 1.5; } }
+.bawo-v3 .v3-net__lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.bawo-v3 .v3-net__line {
+  stroke: url(#v3-net-gold);
+  stroke-width: 3px;
+  stroke-linecap: round;
+  opacity: 0.85;
+  filter: drop-shadow(0 0 6px rgba(245, 184, 46, 0.55));
+}
+@media (min-width: 1024px) {
+  .bawo-v3 .v3-net__line { stroke-width: 5px; }
+}
+.bawo-v3 .v3-net__node {
+  position: absolute;
+  width: var(--v3-node);
+  transform: translate(-50%, calc(var(--v3-node) / -2));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.bawo-v3 .v3-net__ring {
+  width: var(--v3-node);
+  height: var(--v3-node);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--v3-plum);
+  border: 4px solid var(--v3-gold);
+  box-shadow: 0 0 0 6px rgba(245, 184, 46, 0.16), 0 20px 50px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease;
+}
+@media (min-width: 1024px) {
+  .bawo-v3 .v3-net__ring { border-width: 5px; box-shadow: 0 0 0 10px rgba(245, 184, 46, 0.14), 0 24px 60px rgba(0, 0, 0, 0.6); }
+}
+@media (hover: hover) {
+  .bawo-v3 .v3-net__node:hover .v3-net__ring { transform: scale(1.05); }
+}
+.bawo-v3 .v3-net__ring img { width: 100%; height: 100%; object-fit: cover; }
+.bawo-v3 .v3-net__name {
+  margin-top: 0.85rem;
+  padding: 0.25rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(13, 7, 22, 0.88);
+  white-space: nowrap;
+  font-family: var(--font-display, inherit);
+  font-size: clamp(0.95rem, 1.8vw, 1.5rem);
+  font-weight: 800;
+  color: var(--v3-ivory);
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.7);
+}
+
+/* ---------- Mission pillars and features: no boxes ---------- */
+.bawo-v3 .v3-pillars,
+.bawo-v3 .v3-features {
+  display: grid;
+  gap: clamp(2.5rem, 4vw, 4rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 768px) {
+  .bawo-v3 .v3-pillars { grid-template-columns: repeat(3, 1fr); }
+  .bawo-v3 .v3-features { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1200px) {
+  .bawo-v3 .v3-features { grid-template-columns: repeat(4, 1fr); }
+}
+.bawo-v3 .v3-pillar,
+.bawo-v3 .v3-feature {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding-top: 1.75rem;
+  border-top: 2px solid rgba(245, 184, 46, 0.45);
+}
+.bawo-v3 .v3-feature__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 999px;
+  background: rgba(245, 184, 46, 0.14);
+  color: var(--v3-gold);
+}
+
+/* ---------- Partner: no box ---------- */
+.bawo-v3 .v3-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.5rem;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.bawo-v3 .v3-tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--v3-gold-hi);
+}
+.bawo-v3 .v3-tags svg { color: var(--v3-gold); }
+.bawo-v3 .v3-partner__actions {
+  margin-top: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem 1.75rem;
+}
+
+/* ---------- Why BawoSocial ---------- */
+.bawo-v3 .v3-why { margin-top: 2.5rem; display: grid; gap: 1.5rem; }
+.bawo-v3 .bawo-page-shell section .v3-why p {
+  font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+  line-height: 1.65;
+  color: rgba(244, 236, 222, 0.85);
+}
+
+/* ---------- Join ---------- */
+.bawo-v3 .v3-join__form { margin: 3rem auto 0; max-width: 40rem; text-align: left; }
+.bawo-v3 .v3-join__form button[type="submit"] {
+  background: linear-gradient(135deg, #FFE5A0 0%, #F5B82E 55%, #D99A1E 100%);
+  color: #07050B;
+  border: 0;
+}
+.bawo-v3 .v3-join__beta {
+  margin-top: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+.bawo-v3 .v3-join__partner {
+  margin-top: 4rem;
+  padding-top: 3rem;
+  border-top: 1px solid rgba(244, 236, 222, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+/* ---------- FAQ: plain list, two columns on desktop ---------- */
+.bawo-v3 .v3-faq { display: grid; gap: 3rem; }
+@media (min-width: 1024px) {
+  .bawo-v3 .v3-faq { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 6rem; align-items: start; }
+  .bawo-v3 .v3-faq__intro { position: sticky; top: calc(var(--bawo-header-height) + 2rem); }
+}
+.bawo-v3 .v3-faq__intro .v3-body { margin-top: 1.25rem; }
+.bawo-v3 .v3-faq__list { margin: 0; }
+.bawo-v3 .v3-faq__item { border-bottom: 1px solid rgba(244, 236, 222, 0.14); }
+.bawo-v3 .v3-faq__item:first-child { border-top: 1px solid rgba(244, 236, 222, 0.14); }
+.bawo-v3 .v3-faq__q {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.6rem 0;
+  background: none;
+  border: 0;
+  text-align: left;
+  font-family: var(--font-display, inherit);
+  font-size: clamp(1.15rem, 1.7vw, 1.45rem);
+  font-weight: 700;
+  color: var(--v3-ivory);
+  cursor: pointer;
+}
+.bawo-v3 .v3-faq__q:hover { color: var(--v3-gold-hi); }
+.bawo-v3 .v3-faq__icon {
+  flex-shrink: 0;
+  width: 1.6rem;
+  height: 1.6rem;
+  color: var(--v3-gold);
+  transition: transform 0.25s ease;
+}
+.bawo-v3 .v3-faq__item.is-open .v3-faq__icon { transform: rotate(45deg); }
+.bawo-v3 .v3-faq__a {
+  margin: 0;
+  padding: 0 3rem 1.75rem 0;
+  font-size: 1.075rem;
+  line-height: 1.65;
+  color: rgba(244, 236, 222, 0.75);
+}
+
+/* ---------- Footer: short and wide ---------- */
+.bawo-v3 .v3-footer {
+  position: relative;
+  z-index: 10;
+  border-top: 1px solid rgba(245, 184, 46, 0.18);
+  padding: 2.5rem var(--v3-gutter) 2rem;
+}
+.bawo-v3 .v3-footer__inner,
+.bawo-v3 .v3-footer__base {
+  max-width: 96rem;
+  margin-inline: auto;
+}
+.bawo-v3 .v3-footer__inner {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .bawo-v3 .v3-footer__inner { grid-template-columns: auto 1fr auto; gap: 3rem; }
+}
+.bawo-v3 .v3-footer__brand { display: flex; flex-direction: column; gap: 0.6rem; }
+.bawo-v3 .v3-footer__brand p { font-size: 0.95rem; color: rgba(244, 236, 222, 0.65); max-width: 24rem; }
+.bawo-v3 .v3-footer__links,
+.bawo-v3 .v3-footer__legal,
+.bawo-v3 .v3-footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+}
+@media (min-width: 1024px) {
+  .bawo-v3 .v3-footer__links { justify-content: center; }
+}
+.bawo-v3 .v3-footer a {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: rgba(244, 236, 222, 0.82);
+  text-decoration: none;
+  min-height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+}
+.bawo-v3 .v3-footer a:hover { color: var(--v3-gold); }
+.bawo-v3 .v3-footer__social a { color: var(--v3-gold-hi); }
+.bawo-v3 .v3-footer__base {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(244, 236, 222, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+}
+.bawo-v3 .v3-footer__legal a { font-size: 0.9rem; color: rgba(244, 236, 222, 0.62); }
+.bawo-v3 .v3-footer__fine { font-size: 0.85rem; color: rgba(244, 236, 222, 0.5); }
+@media (max-width: 639px) {
+  .bawo-v3 .v3-footer { padding-bottom: calc(var(--bawo-mobile-sticky-cta-height, 4.5rem) + 1.5rem); }
+}
+
+/* App screens: round every screenshot so no square corners or boxes show */
+.bawo-v3 #inside-bawosocial .bawo-app-screen,
+.bawo-v3 #inside-bawosocial .bawo-app-screen img {
+  border-radius: 14% / 6.6%;
+  overflow: hidden;
+  background: transparent;
+  border: 0;
+}
+.bawo-v3 #inside-bawosocial .bawo-app-screen {
+  box-shadow: 0 34px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(245, 184, 46, 0.2);
+}
+
+/* Dec 30: smaller Spaces cards (Alex: "a little bit too big") */
+.bawo-v3 .v3-spaces { gap: clamp(1.25rem, 2.4vw, 2rem); }
+.bawo-v3 .v3-space,
+.bawo-v3 .v3-space { flex: 0 0 min(100%, 20rem); aspect-ratio: 4 / 4.9; border-radius: 1.6rem; }
+@media (min-width: 700px) {
+  .bawo-v3 .v3-space { flex-basis: 18.5rem; }
+}
+@media (min-width: 1100px) {
+  .bawo-v3 .v3-space { flex-basis: 19.5rem; }
+}
+.bawo-v3 .v3-space__glass { left: 0.6rem; right: 0.6rem; bottom: 0.6rem; padding: 1rem 1.05rem 1.05rem; gap: 0.45rem; border-radius: 1.2rem; }
+.bawo-v3 .v3-space__title { font-size: 1.25rem; }
+.bawo-v3 .bawo-page-shell section p.v3-space__line,
+.bawo-v3 .v3-space__line { font-size: 0.92rem; line-height: 1.4; }
+.bawo-v3 .v3-space__cta { min-height: 2.5rem; padding: 0 1.15rem; font-size: 0.88rem; margin-top: 0.2rem; }
+
+/* Dec 30: moving sand and a soft light that follows the mouse */
+.bawo-v3 .v3-sand {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.bawo-v3 .v3-cursor-light {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  width: 46rem;
+  height: 46rem;
+  margin: -23rem 0 0 -23rem;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(closest-side, rgba(255, 229, 160, 0.13), rgba(245, 184, 46, 0.07) 40%, rgba(122, 52, 190, 0.05) 65%, transparent 100%);
+  mix-blend-mode: screen;
+  transition: opacity 0.4s ease;
+  will-change: transform;
+}
+@media (pointer: coarse) {
+  .bawo-v3 .v3-cursor-light { display: none; }
+}
+
+/* Dec 30: one Join button under all the Spaces cards */
+.bawo-v3 .v3-spaces__join {
+  margin-top: clamp(2.5rem, 5vw, 3.75rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
