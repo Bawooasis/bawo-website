@@ -51,7 +51,6 @@ export default function SpacesGallery() {
           <button type="button" className="v3-btn v3-btn--solid v3-btn--lg" onClick={scrollToWaitlist}>
             Join BawoSocial
           </button>
-          <p className="v3-fine">One sign-up gets you into every Space.</p>
         </div>
       </div>
     </section>
