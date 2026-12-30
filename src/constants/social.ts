@@ -9,7 +9,7 @@
  * not here.
  */
 
-export type SocialNetwork = "instagram" | "tiktok";
+export type SocialNetwork = "instagram" | "tiktok" | "linkedin" | "youtube";
 
 export type SocialLink = {
   id: SocialNetwork;
@@ -17,7 +17,11 @@ export type SocialLink = {
   href: string;
 };
 
-export const SOCIAL_LINKS: readonly SocialLink[] = [
+/**
+ * LinkedIn and YouTube: Alex asked for them (Dec 30). Leave href empty
+ * until he gives the real profile URLs; empty entries are not rendered.
+ */
+const ALL_SOCIAL_LINKS: readonly SocialLink[] = [
   {
     id: "instagram",
     label: "Instagram",
@@ -28,7 +32,13 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
     label: "TikTok",
     href: "https://www.tiktok.com/@bawosocial",
   },
+  { id: "linkedin", label: "LinkedIn", href: "" },
+  { id: "youtube", label: "YouTube", href: "" },
 ] as const;
+
+export const SOCIAL_LINKS: readonly SocialLink[] = ALL_SOCIAL_LINKS.filter(
+  (link) => link.href.length > 0,
+);
 
 export const SOCIAL_PROFILE_URLS: readonly string[] = SOCIAL_LINKS.map(
   (link) => link.href,
