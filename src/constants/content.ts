@@ -28,7 +28,7 @@ export const CONTENT = {
       {
         title: "Spaces with a purpose",
         description:
-          "New in Town, Safe Space for the Girls, Brotherhood, Food & Chop and Faith & Reflection. Each one says why it meets, who’s in it and when the next hang is.",
+          "New in Town, Safe Space for the Girls, Brotherhood, Food & Chop and Mental Wellness, Faith & Reflection. Each one says why it meets, who’s in it and when the next hang is.",
       },
     ],
   },
@@ -73,7 +73,7 @@ export const CONTENT = {
         image: IMAGES.showcase.explore,
         imageShot: IMAGES.showcase.exploreShot,
         imageAlt:
-          "BawoSocial Explore map of Brooklyn with category pins and a list of places nearby",
+          "BawoSocial Explore map with category pins and a list of places nearby",
         layout: "full-screen" as const,
       },
       {
@@ -118,7 +118,7 @@ export const CONTENT = {
         liveMetric: "Rooftops, supper clubs, founder mixers",
         highlights: [
           "Afrobeats and Alte nights near you",
-          "Supper clubs, suya pop-ups and holiday parties",
+          "Supper clubs, food pop-ups and holiday parties",
           "See who from your Space is going",
         ],
         description:
@@ -140,11 +140,11 @@ export const CONTENT = {
           "\"Which church, mosque, or networking mixer is near me?\"",
         ],
         description:
-          "Want proper party jollof, pounded yam or suya tonight? Need a caterer, a braider or a church nearby? Ask and get a local answer.",
+          "Craving jollof, jerk chicken or injera tonight? Need a caterer, a braider or a church nearby? Ask and get a local answer.",
         image: IMAGES.showcase.concierge,
         imageShot: IMAGES.showcase.askAiShot,
         imageAlt:
-          "BawoSocial Ask AI screen with suggestion cards for jollof, suya, groceries, and churches in NYC",
+          "BawoSocial Ask AI screen with suggestion cards for food, groceries and churches nearby",
         layout: "full-screen" as const,
       },
     ],
@@ -190,15 +190,15 @@ export const CONTENT = {
       {
         id: "afro-food-chop",
         short:
-          "Find the jollof, suya and groceries worth the trip, then eat together.",
+          "Find the jollof, jerk chicken and groceries worth the trip, then eat together.",
         badge: "Food & chop",
         title: "Food & Chop",
-        members: "Jollof, suya, groceries",
-        purpose: "Meet up for jollof and suya, and share the grocery store worth the trip.",
-        nextGathering: "Next hang: suya night",
+        members: "Jollof, jerk, groceries",
+        purpose: "Meet up over food from home and share the grocery store worth the trip.",
+        nextGathering: "Next hang: supper club",
         prompt: "Eat together and share your favorite spots.",
         description:
-          "Smoky party jollof, suya, pepper soup, efo riro and pounded yam. Food is the reason to meet.",
+          "Jollof, jerk chicken, injera, pepper soup and more. Food is the reason to meet.",
         image: IMAGES.groups.afroFoodChop,
         imagePosition: "object-center",
       },
@@ -319,7 +319,7 @@ export const CONTENT = {
       closing: "",
     },
     paragraphs: [
-      "We built this for people who want to get together on purpose. When someone asks where to find good jollof, or what’s on this weekend, we want the answer to be on BawoSocial.",
+      "We built this for people who want to get together on purpose. When someone asks where to find good jollof or jerk chicken, or what’s on this weekend, we want the answer to be on BawoSocial.",
       {
         highlight: "BawoSocial",
         text: " works with the communities that already exist. We’re not here to replace them.",
