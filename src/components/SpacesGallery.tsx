@@ -42,13 +42,17 @@ export default function SpacesGallery() {
               <div className="v3-space__glass">
                 <h3 className="v3-space__title">{space.title}</h3>
                 <p className="v3-space__line">{space.short}</p>
-                <button type="button" className="v3-btn v3-btn--solid v3-space__cta" onClick={scrollToWaitlist}>
-                  Join BawoSocial
-                </button>
               </div>
             </li>
           ))}
         </ul>
+
+        <div className="v3-spaces__join">
+          <button type="button" className="v3-btn v3-btn--solid v3-btn--lg" onClick={scrollToWaitlist}>
+            Join BawoSocial
+          </button>
+          <p className="v3-fine">One sign-up gets you into every Space.</p>
+        </div>
       </div>
     </section>
   );
