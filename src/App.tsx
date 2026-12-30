@@ -2,8 +2,8 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Building2, Sparkles } from "lucide-react";
 import { useEffect, useRef } from "react";
-import BoroughNetwork from "./components/BoroughNetwork";
 import { FaqV3, FeaturesV3, FooterV3, JoinV3, MissionV3, WhyV3 } from "./components/HomeLowerV3";
+import SandBackground from "./components/SandBackground";
 import SpacesGallery from "./components/SpacesGallery";
 import ExplorePhonesSection from "./components/ExplorePhonesSection";
 import FoundingMemberButton from "./components/FoundingMemberButton";
@@ -13,19 +13,10 @@ import HeroSecondaryBar from "./components/HeroSecondaryBar";
 import PartnerWithUsSection from "./components/PartnerWithUsSection";
 import SiteHeader from "./components/SiteHeader";
 import { CONTENT } from "./constants/content";
-import { IMAGES } from "./constants/images";
 import { scrollToWaitlist } from "./utils/scrollToWaitlist";
 import "./styles/refresh.css";
 import "./styles/v3.css";
 
-const BOROUGH_NODE_IMAGES = [
-  IMAGES.globalReach.brooklyn,
-  IMAGES.globalReach.harlem,
-  IMAGES.globalReach.queens,
-  IMAGES.globalReach.bronx,
-  IMAGES.globalReach.statenIsland,
-  IMAGES.globalReach.newJersey,
-] as const;
 
 // Register ScrollTrigger plugin
 gsap.registerPlugin(ScrollTrigger);
@@ -122,6 +113,7 @@ function App() {
   return (
     <div className="bawo-refresh bawo-v3 min-h-screen relative">
       <div className="fixed inset-0 z-0 bawo-page-bg-base" aria-hidden />
+      <SandBackground />
 
       <SiteHeader onJoinClick={scrollToWaitlist} />
 
@@ -177,7 +169,7 @@ function App() {
                   </a>
                 </div>
                 <ul className="bawo-hero-proof" aria-label="BawoSocial at a glance">
-                  {["140+ places we’ve checked", "Starting in NY + NJ", "Spaces with a purpose"].map((item) => (
+                  {["140+ places we’ve checked", "Free to join", "Spaces with a purpose"].map((item) => (
                     <li key={item} className="bawo-hero-proof__item">
                       <span className="bawo-hero-proof__dot" aria-hidden />
                       {item}
@@ -210,8 +202,6 @@ function App() {
         <SpacesGallery />
 
         <ExplorePhonesSection />
-
-        <BoroughNetwork images={BOROUGH_NODE_IMAGES} />
 
         <MissionV3 />
 

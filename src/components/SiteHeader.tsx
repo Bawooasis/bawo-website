@@ -19,7 +19,6 @@ import { CONTENT } from "../constants/content";
  */
 const PILL_LINKS = [
   { label: "Spaces", href: "#spaces" },
-  { label: "Network", href: "#building-the-network" },
   { label: "About", href: "#about" },
   { label: "Features", href: "#features" },
   { label: "Events", href: "/nyc#events" },

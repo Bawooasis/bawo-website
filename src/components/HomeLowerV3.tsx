@@ -104,8 +104,7 @@ export function JoinV3() {
           Join BawoSocial <span className="v3-gold">and find your people.</span>
         </h2>
         <p className="v3-lead">
-          Leave your email and we’ll tell you when new Spaces and events open near you. Starting in New York and New
-          Jersey, with more cities to come.
+          Leave your email and we’ll tell you when new Spaces and events open near you.
         </p>
 
         <MailchimpSignupRow className="v3-join__form" buttonLabel="Join BawoSocial" />

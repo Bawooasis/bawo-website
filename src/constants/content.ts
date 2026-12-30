@@ -28,7 +28,7 @@ export const CONTENT = {
       {
         title: "Spaces with a purpose",
         description:
-          "New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC and Faith & Reflection. Each one says why it meets, who’s in it and when the next hang is.",
+          "New in Town, Safe Space for the Girls, Brotherhood, Food & Chop and Faith & Reflection. Each one says why it meets, who’s in it and when the next hang is.",
       },
     ],
   },
@@ -62,7 +62,7 @@ export const CONTENT = {
         kicker: "Explore map",
         title: "Spots we’ve checked",
         badge: "140+ and counting",
-        liveMetric: "Starting in New York and New Jersey",
+        liveMetric: "Real places, checked by us",
         highlights: [
           "Pins for food, shops, salons and wellness",
           "Filter by Food, Shop, Resources and Services",
@@ -100,12 +100,12 @@ export const CONTENT = {
         badge: "People, plans, events",
         liveMetric: "Next gathering on the calendar",
         highlights: [
-          "Brotherhood NYC: goals, check-ins and events",
+          "Brotherhood: goals, check-ins and events",
           "See the next hang before you decide to go",
           "Friday Wins & Check-In with the brothers who show up",
         ],
         description:
-          "Open a Space like Brotherhood NYC to see why it meets, who’s in it and what’s next. Then show up.",
+          "Open a Space like Brotherhood to see why it meets, who’s in it and what’s next. Then show up.",
         image: IMAGES.inApp.community,
         imageAlt:
           "BawoSocial Spaces screen with a community lounge Space",
@@ -117,7 +117,7 @@ export const CONTENT = {
         badge: "New events every week",
         liveMetric: "Rooftops, supper clubs, founder mixers",
         highlights: [
-          "Afrobeats and Alte nights in Brooklyn and Lower Manhattan",
+          "Afrobeats and Alte nights near you",
           "Supper clubs, suya pop-ups and holiday parties",
           "See who from your Space is going",
         ],
@@ -162,10 +162,10 @@ export const CONTENT = {
         short:
           "Just moved here? Get help with apartments, the subway and meeting people who already figured it out.",
         badge: "New in the city",
-        title: "New to NYC",
+        title: "New in Town",
         members: "Newcomers to the city",
         purpose: "Meet your first people here and get a plan on the calendar.",
-        nextGathering: "Next hang: weekend borough walk",
+        nextGathering: "Next hang: weekend city walk",
         prompt: "For anyone still figuring out which train to take.",
         description:
           "Just moved here? Get help with apartments and the subway, and meet people who already figured it out.",
@@ -192,10 +192,10 @@ export const CONTENT = {
         short:
           "Find the jollof, suya and groceries worth the trip, then eat together.",
         badge: "Food & chop",
-        title: "Food & Chop NYC",
+        title: "Food & Chop",
         members: "Jollof, suya, groceries",
-        purpose: "Meet up for jollof and suya, and share the grocery store worth crossing boroughs for.",
-        nextGathering: "Next hang: suya night in Brooklyn",
+        purpose: "Meet up for jollof and suya, and share the grocery store worth the trip.",
+        nextGathering: "Next hang: suya night",
         prompt: "Eat together and share your favorite spots.",
         description:
           "Smoky party jollof, suya, pepper soup, efo riro and pounded yam. Food is the reason to meet.",
@@ -222,7 +222,7 @@ export const CONTENT = {
         short:
           "Goals, real talk and brothers who show up.",
         badge: "Brothers",
-        title: "Brotherhood NYC",
+        title: "Brotherhood",
         members: "Goals and real talk",
         purpose: "Career, faith and friendship with brothers who show up.",
         nextGathering: "Next hang: weekday goals check-in",
@@ -308,7 +308,7 @@ export const CONTENT = {
     ],
     cta: "Join BawoSocial",
     missionText:
-      "Starting in New York and New Jersey, with more cities to come.",
+      "For the Afro diaspora, wherever you are.",
   },
 
   // Origin Story Section
@@ -401,7 +401,7 @@ export const CONTENT = {
   inAppFeatureCaptions: [
     "Explore Map: Verified kitchens, markets, salons, and services near you.",
     "Ask AI: Instant recommendations for dining, nightlife and groceries near you.",
-    "Spaces: New to NYC, Safe Space for the Girls, Brotherhood NYC, Food & Chop NYC.",
+    "Spaces: New in Town, Safe Space for the Girls, Brotherhood, Food & Chop.",
     "Curated Events: Afrobeats nights, parties, supper clubs, and professional mixers.",
     "Partner with us: Claim your listing, update hours & photos, and reach the Afro diaspora on BawoSocial.",
   ],
@@ -421,7 +421,7 @@ export const CONTENT = {
       {
         question: "What is BawoSocial?",
         answer:
-          "An app for the Afro diaspora. It has Spaces, events, a map of verified spots and Ask AI. It starts in New York and New Jersey.",
+          "An app for the Afro diaspora. It has Spaces, events, a map of places we’ve checked and Ask AI.",
       },
       {
         question: "Who is BawoSocial for?",
@@ -441,7 +441,7 @@ export const CONTENT = {
       {
         question: "What businesses are on the BawoSocial Explore Map?",
         answer:
-          "Kitchens, markets, lounges, grocery stores, braiding salons, barbershops, churches, mosques, shipping and cargo companies, and legal and immigration services, starting in New York and New Jersey.",
+          "Kitchens, markets, lounges, grocery stores, braiding salons, barbershops, churches, mosques, shipping and cargo companies, and legal and immigration services.",
       },
       {
         question: "How is BawoSocial different from generic social apps or WhatsApp groups?",
@@ -462,8 +462,7 @@ export const CONTENT = {
         links: [
           { label: "Partner with us", href: "/businesses" },
           { label: "Spaces", href: "#spaces" },
-          { label: "Cities", href: "#building-the-network" },
-          { label: "About", href: "#about" },
+              { label: "About", href: "#about" },
           { label: "Features", href: "#features" },
           { label: "Events", href: "/nyc#events" },
           { label: "Join BawoSocial", href: "#join" },
