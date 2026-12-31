@@ -14,7 +14,7 @@ type DirectoryShellProps = {
 const NAV = [
   { id: "home", label: "Spaces", href: "/#spaces" },
   { id: "nyc", label: "Places & Events", href: "/nyc" },
-  { id: "partners", label: "For businesses", href: "/partners" },
+  { id: "partners", label: "For organizers", href: "/partners" },
   { id: "faq", label: "FAQ", href: "/#faq" },
 ] as const;
 
