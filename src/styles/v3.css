@@ -655,3 +655,9 @@
   align-items: center;
   gap: 0.85rem;
 }
+
+/* Dec 31: "Pull up. The culture's here." keeps the gold line on one line on desktop */
+@media (min-width: 1024px) {
+  .bawo-v3 .bawo-hero-cinematic__title { font-size: clamp(3rem, 6.3vw, 6.25rem); }
+  .bawo-v3 .bawo-hero-cinematic__title .bawo-hero-neon { white-space: nowrap; }
+}
