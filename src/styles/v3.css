@@ -724,3 +724,5 @@
 @media (prefers-reduced-motion: reduce) {
   .bawo-v3.v3-reveal-on .v3-reveal { opacity: 1; transform: none; transition: none; }
 }
+.bawo-v3 .bawo-scroll-anchor::before { display: none; }
+.bawo-v3 .bawo-hero-share-strip { border-top: 0; }
