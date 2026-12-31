@@ -4,7 +4,7 @@ export const CONTENT = {
   partnerWithUs: {
     headline: "Already bringing the community together?",
     body: "Run a Space, a church group, a promoter list or a business? List your events here so the community can find them. If you own a kitchen, salon, shop or service, sign in to claim your listing and keep your hours and photos current.",
-    ctaLabel: "Partner with us",
+    ctaLabel: "For businesses",
     inquiryEmail:
       import.meta.env.VITE_B2B_CONTACT_EMAIL || "Axadegbenro@gmail.com",
     emailSubject: "BawoSocial Business & Community Partner",
@@ -48,7 +48,7 @@ export const CONTENT = {
     testflightHref: "https://testflight.apple.com/join/RU883akC",
     testflightCta: "Get the iPhone beta",
     partnerHref: "/businesses",
-    partnerCta: "Partner with us",
+    partnerCta: "For businesses",
     shareWhatsApp:
       "Have you seen BawoSocial? It’s for the Afro diaspora, with spots, events and Spaces in one app: https://www.joinbawo.com?utm_source=whatsapp",
     shareLink: "https://www.joinbawo.com?utm_source=share",
@@ -298,7 +298,7 @@ export const CONTENT = {
       {
         title: "For business owners",
         description:
-          "Own a restaurant, lounge, salon, market or service? Sign in through Partner with us and manage your listing.",
+          "Own a restaurant, lounge, salon, market or service? Tap For businesses, sign in and manage your listing.",
       },
       {
         title: "Hear from us first",
@@ -403,14 +403,14 @@ export const CONTENT = {
     "Ask AI: Instant recommendations for dining, nightlife and groceries near you.",
     "Spaces: New in Town, Safe Space for the Girls, Brotherhood, Food & Chop.",
     "Curated Events: Afrobeats nights, parties, supper clubs, and professional mixers.",
-    "Partner with us: Claim your listing, update hours & photos, and reach the Afro diaspora on BawoSocial.",
+    "For businesses: Claim your listing, update hours & photos, and reach the Afro diaspora on BawoSocial.",
   ],
 
   // Final CTA Section
   finalCta: {
     title: "Join BawoSocial, or partner with us",
     subtitle:
-      "Join to see what’s on near you. Run a business? Partner with us to manage your listing.",
+      "Join to see what’s on near you. Run a business? Go to For businesses to manage your listing.",
     cta: "Join BawoSocial",
     ctaSecondary: "Join BawoSocial",
   },
@@ -431,7 +431,7 @@ export const CONTENT = {
       {
         question: "How do businesses partner with BawoSocial or claim their listing?",
         answer:
-          "Click Partner with us at the top of the page, or go to /businesses. Sign in with your BawoSocial account or make a business account, find your business in the directory, claim it, then update your details.",
+          "Click For businesses at the top of the page, or go to /businesses. Sign in with your BawoSocial account or make a business account, find your business in the directory, claim it, then update your details.",
       },
       {
         question: "How do I join BawoSocial?",
@@ -460,7 +460,7 @@ export const CONTENT = {
       quickLinks: {
         title: "Quick Links",
         links: [
-          { label: "Partner with us", href: "/businesses" },
+          { label: "For businesses", href: "/businesses" },
           { label: "Spaces", href: "#spaces" },
               { label: "About", href: "#about" },
           { label: "Features", href: "#features" },

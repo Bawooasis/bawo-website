@@ -164,11 +164,11 @@ function SiteHeader({ onJoinClick }: SiteHeaderProps) {
             <a
               href="/businesses"
               className="bawo-site-header__businesses-chip"
-              aria-label="Partner with us"
+              aria-label="For businesses"
               data-bawo-header-partner
             >
               <Building2 className="h-3 w-3 text-[#F5B82E] shrink-0" aria-hidden />
-              <span className="bawo-site-header__businesses-chip-label">Partner with us</span>
+              <span className="bawo-site-header__businesses-chip-label">For businesses</span>
             </a>
 
             <BawoPillButton

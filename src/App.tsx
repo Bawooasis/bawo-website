@@ -154,7 +154,7 @@ function App() {
               className="bawo-hero-cinematic__pill bawo-hero-cinematic__pill--business"
             >
               <Building2 className="h-3 w-3 text-[#F5B82E] shrink-0" aria-hidden />
-              <span>Partner with us</span>
+              <span>For businesses</span>
             </a>
             <button
               type="button"
@@ -181,14 +181,14 @@ function App() {
                 </p>
                 <div ref={ctaRef} className="bawo-hero-cinematic__footer-actions">
                   <a href="/nyc" className="bawo-hero-cinematic__pill">
-                    Browse businesses
+                    Find places
                   </a>
                   <a href="/nyc#events" className="bawo-hero-cinematic__pill">
                     See events
                   </a>
                   <a href="/businesses" className="bawo-hero-cinematic__pill bawo-hero-cinematic__pill--business">
                     <Building2 className="h-3 w-3 text-[#F5B82E]" aria-hidden />
-                    <span>Partner with us</span>
+                    <span>For businesses</span>
                   </a>
                 </div>
                 <ul className="bawo-hero-proof" aria-label="BawoSocial at a glance">

@@ -339,7 +339,7 @@ export default function NycDirectoryPage() {
               Grow with BawoSocial
             </p>
             <h2 className="mt-2 text-xl font-bold sm:text-2xl">
-              Partner with us — promoters, venues &amp; societies
+              For businesses and organizers — promoters, venues &amp; societies
             </h2>
             <p className="mt-1 max-w-xl text-sm text-[#F7F2EA]/65">
               Get a partner link, QR kit, and a path into the NYC directory after

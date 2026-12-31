@@ -121,7 +121,7 @@ export function JoinV3() {
           <p className="v3-body">Own a business or run a community?</p>
           <a href="/businesses" className="v3-btn v3-btn--ghost">
             <Building2 className="h-4 w-4" aria-hidden />
-            Partner with us
+            For businesses
             <ArrowRight className="h-4 w-4" aria-hidden />
           </a>
         </div>

@@ -13,7 +13,7 @@ type DirectoryShellProps = {
 const NAV = [
   { id: "home", label: "Spaces", href: "/#spaces" },
   { id: "nyc", label: "Places & Events", href: "/nyc" },
-  { id: "partners", label: "Partner with us", href: "/partners" },
+  { id: "partners", label: "For businesses", href: "/partners" },
   { id: "faq", label: "FAQ", href: "/#faq" },
 ] as const;
 
@@ -65,7 +65,7 @@ export default function DirectoryShell({
           </nav>
           <div className="dir-shell-actions">
             <a href="/businesses" className="dir-btn-secondary">
-              Partner with us
+              For businesses
             </a>
             <button type="button" className="dir-btn-primary" onClick={onJoin}>
               Join BawoSocial

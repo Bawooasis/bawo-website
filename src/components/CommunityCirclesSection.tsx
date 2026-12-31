@@ -142,7 +142,7 @@ export default function CommunityCirclesSection() {
                   className="bawo-cta-premium inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full min-h-12 px-7 text-sm font-bold no-underline transition-transform hover:-translate-y-0.5"
                 >
                   <Building2 className="w-4 h-4 shrink-0 text-[#07050B]" aria-hidden />
-                  <span>Partner with us</span>
+                  <span>For businesses</span>
                 </a>
                 <a
                   href={CONTENT.hero.joinHref}
