@@ -3909,7 +3909,8 @@ h3.font-display,
 @media (prefers-reduced-motion: reduce) {
   .bawo-canvas::before { animation: none; }
 }
-body:has(.bawo-canvas) { background-color: #05000b; }
+html:has(.bawo-canvas) { background-color: #05000b; }
+html:has(.bawo-canvas) body { background: transparent !important; }
 
 /* Pages that sit on the canvas drop their own flat backgrounds */
 .bawo-on-canvas,

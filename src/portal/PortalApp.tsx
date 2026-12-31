@@ -85,7 +85,7 @@ const BUSINESS_HIGHLIGHTS = [
   {
     icon: MapPin,
     title: "Put your business on the BawoSocial Explore Map",
-    body: "Help the Afro diaspora across all five boroughs of NYC find your restaurant, kitchen, lounge, salon, market, or service.",
+    body: "Help the Black and Afro diaspora near you find your restaurant, kitchen, lounge, salon, market or service.",
   },
   {
     icon: BadgeCheck,
@@ -95,14 +95,14 @@ const BUSINESS_HIGHLIGHTS = [
   {
     icon: TrendingUp,
     title: "Turn cultural discovery into real foot traffic",
-    body: "Connect directly with members searching for food, beauty, nightlife, faith spaces, and community services in NYC.",
+    body: "Reach people looking for food, beauty, nights out, faith spaces and community services near them.",
   },
 ];
 
 const BUSINESS_CATEGORIES = [
-  "Restaurants, Kitchens & Suya",
-  "Afrobeats Lounges & Event Spaces",
-  "Salons, Barbers, Gele & Fashion",
+  "Restaurants & Kitchens",
+  "Lounges, Promoters & Event Spaces",
+  "Salons, Barbers & Fashion",
   "African Food Markets & Groceries",
   "Churches, Mosques & Associations",
   "Legal, Immigration, Tax & Cargo",
@@ -318,7 +318,7 @@ export default function PortalApp({ mode }: PortalAppProps) {
           setPassword("");
           setActiveTab("listings");
           setNotice(
-            "Welcome — Partner with BawoSocial! Submit or claim your listing below.",
+            "Welcome to BawoSocial for businesses. Submit or claim your listing below.",
           );
         } else {
           setNotice(
@@ -767,19 +767,19 @@ export default function PortalApp({ mode }: PortalAppProps) {
           <div className="portal-business-auth-grid">
             <section
               className="portal-business-showcase"
-              aria-label="Partner with BawoSocial"
+              aria-label="BawoSocial for businesses"
             >
               <div className="portal-business-badge-row">
                 <span className="portal-kicker">
-                  <Compass size={14} /> The Afro diaspora · NYC
+                  <Compass size={14} /> For the Afro diaspora
                 </span>
               </div>
               <h1>Put your business on the map with BawoSocial.</h1>
               <p className="portal-business-lead">
-                From kitchens, suya spots, and Afrobeats lounges to markets,
-                salons, churches, mosques, and professional services across all
-                five boroughs of NYC. Sign in or create a business account to
-                claim and manage your official listing on{" "}
+                From kitchens, lounges and promoters to markets, salons,
+                churches, mosques and professional services, wherever the
+                community is. Sign in or create a business account to claim
+                and manage your official listing on{" "}
                 <strong>BawoSocial</strong>.
               </p>
 
@@ -875,7 +875,7 @@ export default function PortalApp({ mode }: PortalAppProps) {
                 </span>
                 <h2>
                   {authSubMode === "signin"
-                    ? "Sign in to Partner with BawoSocial"
+                    ? "Sign in to BawoSocial for businesses"
                     : authSubMode === "signup"
                       ? "Create your BawoSocial Business Account"
                       : "Reset your BawoSocial password"}
