@@ -37,6 +37,7 @@ export default function ExplorePhonesSection() {
   return (
     <section
       id="inside-bawosocial"
+      data-v3-flow
       className="relative bawo-scroll-anchor bawo-scene bawo-scene--phones bg-transparent section-contain"
       aria-labelledby="explore-phones-heading"
     >

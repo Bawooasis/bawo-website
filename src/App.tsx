@@ -30,6 +30,29 @@ function App() {
   const ctaRef = useRef(null);
   const mockupRef = useRef(null);
 
+  // Each part of the page rises in as it scrolls into view (Dec 31, v4 flow)
+  useEffect(() => {
+    const root = document.querySelector(".bawo-v3");
+    if (!root || typeof IntersectionObserver === "undefined") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const parts = Array.from(root.querySelectorAll<HTMLElement>(".v3-section, [data-v3-flow]"));
+    parts.forEach((el) => el.classList.add("v3-reveal"));
+    root.classList.add("v3-reveal-on");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-in");
+            observer.unobserve(entry.target);
+          }
+        }
+      },
+      { rootMargin: "0px 0px -12% 0px", threshold: 0.08 },
+    );
+    parts.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
+
   // Animation setup
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
@@ -184,7 +207,7 @@ function App() {
           </div>
         </section>
 
-        <section className="relative bg-transparent py-16 md:py-24 overflow-x-clip">
+        <section data-v3-flow className="relative bg-transparent py-16 md:py-24 overflow-x-clip">
           <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 max-w-screen-2xl w-full">
             <div className="w-full space-y-5 sm:space-y-6">
               <HeroNextPreview />

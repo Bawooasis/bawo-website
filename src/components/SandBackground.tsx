@@ -27,12 +27,12 @@ export default function SandBackground() {
     const colors = ["150,120,150", "120,94,124", "176,156,172", "98,74,102"];
 
     const seed = () => {
-      const count = Math.round(Math.min(1100, (width * height) / 1500));
+      const count = Math.round(Math.min(700, (width * height) / 2400));
       grains = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
         r: Math.random() * 1.1 + 0.35,
-        a: Math.random() * 0.45 + 0.12,
+        a: Math.random() * 0.28 + 0.06,
         hue: Math.random() < 0.08 ? 3 : Math.floor(Math.random() * 3),
         speed: Math.random() * 0.35 + 0.15,
       }));
