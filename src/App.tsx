@@ -151,6 +151,7 @@ function App() {
                 </div>
                 <h1 ref={headlineRef} className="bawo-hero-cinematic__title font-display">
                   {CONTENT.hero.title.lead}
+                  <br />
                   <span className="bawo-hero-neon">{CONTENT.hero.title.highlight}</span>
                 </h1>
                 <p ref={subheadlineRef} className="bawo-hero-cinematic__copy">
