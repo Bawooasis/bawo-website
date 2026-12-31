@@ -1,6 +1,6 @@
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Building2, Sparkles } from "lucide-react";
+import { Building2 } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { FaqV3, FeaturesV3, FooterV3, JoinV3, MissionV3, WhyV3 } from "./components/HomeLowerV3";
 import SandBackground from "./components/SandBackground";
@@ -146,8 +146,7 @@ function App() {
             <div className="bawo-hero-cinematic__main">
               <div className="bawo-hero-cinematic__copy-col">
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B82E]/40 bg-[#180B24]/75 px-3.5 py-1.5 text-sm font-bold tracking-wide text-[#FFE5A0] backdrop-blur-xl mb-1">
-                  <Sparkles className="h-3.5 w-3.5 text-[#F5B82E]" aria-hidden />
-                  <span>{CONTENT.hero.kicker}</span>
+                                    <span>{CONTENT.hero.kicker}</span>
                 </div>
                 <h1 ref={headlineRef} className="bawo-hero-cinematic__title font-display">
                   {CONTENT.hero.title.lead}

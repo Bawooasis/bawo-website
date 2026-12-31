@@ -2,8 +2,8 @@ import { IMAGES } from "./images";
 
 export const CONTENT = {
   partnerWithUs: {
-    headline: "Already bringing your people together?",
-    body: "Run a Space, a church group, a promoter list or a business? List your events here so your people can find them. If you own a kitchen, salon, shop or service, sign in to claim your listing and keep your hours and photos current.",
+    headline: "Already bringing the community together?",
+    body: "Run a Space, a church group, a promoter list or a business? List your events here so the community can find them. If you own a kitchen, salon, shop or service, sign in to claim your listing and keep your hours and photos current.",
     ctaLabel: "Partner with us",
     inquiryEmail:
       import.meta.env.VITE_B2B_CONTACT_EMAIL || "Axadegbenro@gmail.com",
@@ -287,7 +287,7 @@ export const CONTENT = {
   // Join BawoSocial — stay on joinbawo.com
   earlyAccess: {
     title: "Join BawoSocial",
-    titleHighlight: "and find your people.",
+    titleHighlight: "and pull up.",
     subtitle: "Spots, events and Spaces in one place",
     benefits: [
       {
@@ -410,7 +410,7 @@ export const CONTENT = {
   finalCta: {
     title: "Join BawoSocial, or partner with us",
     subtitle:
-      "Join to find your people. Run a business? Partner with us to manage your listing.",
+      "Join to see what’s on near you. Run a business? Partner with us to manage your listing.",
     cta: "Join BawoSocial",
     ctaSecondary: "Join BawoSocial",
   },

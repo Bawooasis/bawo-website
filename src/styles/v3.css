@@ -15,13 +15,12 @@
 
 /* ---------- Page canvas: more plum ---------- */
 .bawo-v3 .bawo-page-bg-base {
-  background-color: #0d0716;
+  background-color: #0e0b14;
   background-image:
-    radial-gradient(55% 40% at 82% 12%, rgba(245, 184, 46, 0.18) 0%, transparent 62%),
-    radial-gradient(70% 55% at 8% 6%, rgba(122, 52, 190, 0.42) 0%, transparent 62%),
-    radial-gradient(60% 45% at 100% 55%, rgba(91, 42, 134, 0.32) 0%, transparent 65%),
-    radial-gradient(70% 50% at 0% 85%, rgba(91, 42, 134, 0.26) 0%, transparent 65%),
-    linear-gradient(180deg, #170a26 0%, #0d0716 45%, #0b0612 100%);
+    radial-gradient(70% 55% at 8% 6%, rgba(72, 44, 76, 0.55) 0%, transparent 62%),
+    radial-gradient(60% 45% at 100% 55%, rgba(58, 36, 62, 0.4) 0%, transparent 65%),
+    radial-gradient(70% 50% at 0% 85%, rgba(52, 33, 56, 0.35) 0%, transparent 65%),
+    linear-gradient(180deg, #26192a 0%, #16101c 40%, #0e0b14 100%);
 }
 
 /* ---------- Header: bigger bar, bigger logo, room between buttons ---------- */
@@ -77,9 +76,9 @@
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(60% 70% at 18% 40%, rgba(122, 52, 190, 0.55) 0%, transparent 65%),
-    radial-gradient(45% 55% at 85% 45%, rgba(245, 184, 46, 0.2) 0%, transparent 70%),
-    linear-gradient(180deg, rgba(58, 24, 87, 0.55) 0%, rgba(13, 7, 22, 0) 85%);
+    radial-gradient(60% 70% at 18% 40%, rgba(78, 48, 82, 0.5) 0%, transparent 65%),
+    radial-gradient(45% 55% at 85% 45%, rgba(110, 74, 96, 0.18) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(38, 25, 42, 0.7) 0%, rgba(14, 11, 20, 0) 85%);
 }
 .bawo-v3 .bawo-hero-cinematic__shade { opacity: 0.35; }
 @media (min-width: 1024px) {
@@ -638,7 +637,7 @@
   border-radius: 50%;
   pointer-events: none;
   opacity: 0;
-  background: radial-gradient(closest-side, rgba(255, 229, 160, 0.13), rgba(245, 184, 46, 0.07) 40%, rgba(122, 52, 190, 0.05) 65%, transparent 100%);
+  background: radial-gradient(closest-side, rgba(214, 196, 208, 0.08), rgba(120, 88, 120, 0.05) 45%, transparent 100%);
   mix-blend-mode: screen;
   transition: opacity 0.4s ease;
   will-change: transform;
@@ -661,3 +660,6 @@
   .bawo-v3 .bawo-hero-cinematic__title { font-size: clamp(3rem, 6.3vw, 6.25rem); }
   .bawo-v3 .bawo-hero-cinematic__title .bawo-hero-neon { white-space: nowrap; }
 }
+
+/* Dec 31: calmer, sophisticated plum like the app; no star sparkle */
+.bawo-v3 .bawo-page-bg-base::after { display: none; }
