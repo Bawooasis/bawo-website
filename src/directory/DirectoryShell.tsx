@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import SiteLogo from "../components/SiteLogo";
 import { scrollToWaitlist } from "../utils/scrollToWaitlist";
 import "./directory.css";
+import SiteCanvas from "../components/SiteCanvas";
 
 type DirectoryShellProps = {
   children: ReactNode;
@@ -37,8 +38,9 @@ export default function DirectoryShell({
   };
 
   return (
-    <div className="dir-page">
-      <header className="dir-shell-header">
+    <div className="dir-page bawo-on-canvas">
+      <SiteCanvas />
+      <header className="dir-shell-header bawo-canvas-header">
         <div className="dir-shell-header__inner">
           <SiteLogo
             onClick={(event) => {

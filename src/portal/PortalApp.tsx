@@ -43,6 +43,7 @@ import type {
   VendorOverview,
 } from "./types";
 import "./portal.css";
+import SiteCanvas from "../components/SiteCanvas";
 
 type PortalAppProps = { mode: PortalMode };
 type AuthSubMode = "signin" | "signup" | "reset" | "set-password";
@@ -741,8 +742,9 @@ export default function PortalApp({ mode }: PortalAppProps) {
   if (!session) {
     if (mode === "business") {
       return (
-        <div className="portal-business-auth-page">
-          <header className="portal-business-auth-header">
+        <div className="portal-business-auth-page bawo-on-canvas">
+          <SiteCanvas />
+          <header className="portal-business-auth-header" style={{ borderBottom: 0 }}>
             <a
               className="portal-business-auth-logo"
               href="/"
@@ -751,7 +753,7 @@ export default function PortalApp({ mode }: PortalAppProps) {
               <img src="/bawo-logo.png?v=14" alt="" width={512} height={512} decoding="async" />
               <div>
                 <strong>BawoSocial</strong>
-                <span>Partner with BawoSocial</span>
+                <span>For businesses</span>
               </div>
             </a>
             <div className="portal-business-auth-header-actions">

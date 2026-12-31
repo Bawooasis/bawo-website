@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import SiteLogo from "./SiteLogo";
 import { AFFILIATE_DISCLOSURE_LINE } from "../constants/legal";
+import SiteCanvas from "./SiteCanvas";
 
 type LegalPageLayoutProps = {
   kicker?: string;
@@ -16,8 +17,9 @@ export default function LegalPageLayout({
   children,
 }: LegalPageLayoutProps) {
   return (
-    <div className="min-h-screen bg-[#07050B] text-[#F4ECDE]">
-      <header className="border-b border-[#F5B82E]/20">
+    <div className="min-h-screen text-[#F4ECDE] bawo-on-canvas">
+      <SiteCanvas />
+      <header className="bawo-canvas-header">
         <div className="container mx-auto flex items-center justify-between gap-4 px-6 py-5">
           <SiteLogo
             onClick={(event) => {
