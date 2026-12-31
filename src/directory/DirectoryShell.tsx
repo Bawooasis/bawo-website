@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import SiteLogo from "../components/SiteLogo";
 import { scrollToWaitlist } from "../utils/scrollToWaitlist";
 import "./directory.css";
+import SiteCanvas from "../components/SiteCanvas";
 
 type DirectoryShellProps = {
   children: ReactNode;
@@ -13,7 +14,7 @@ type DirectoryShellProps = {
 const NAV = [
   { id: "home", label: "Spaces", href: "/#spaces" },
   { id: "nyc", label: "Places & Events", href: "/nyc" },
-  { id: "partners", label: "Partner with us", href: "/partners" },
+  { id: "partners", label: "For organizers", href: "/partners" },
   { id: "faq", label: "FAQ", href: "/#faq" },
 ] as const;
 
@@ -37,8 +38,9 @@ export default function DirectoryShell({
   };
 
   return (
-    <div className="dir-page">
-      <header className="dir-shell-header">
+    <div className="dir-page bawo-on-canvas">
+      <SiteCanvas />
+      <header className="dir-shell-header bawo-canvas-header">
         <div className="dir-shell-header__inner">
           <SiteLogo
             onClick={(event) => {
@@ -65,7 +67,7 @@ export default function DirectoryShell({
           </nav>
           <div className="dir-shell-actions">
             <a href="/businesses" className="dir-btn-secondary">
-              Partner with us
+              For businesses
             </a>
             <button type="button" className="dir-btn-primary" onClick={onJoin}>
               Join BawoSocial

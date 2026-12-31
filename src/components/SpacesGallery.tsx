@@ -3,8 +3,9 @@ import { CONTENT } from "../constants/content";
 import { scrollToWaitlist } from "../utils/scrollToWaitlist";
 
 /**
- * Spaces as big photo cards with a Liquid Glass panel (same look as the app).
- * No carousel: every card is shown whole, 3 + 2 on desktop, one per row on phones.
+ * Spaces as big photo cards in the BawoSocial card style (same as the app's
+ * Featured card): full-bleed photo, a soft blur and shade rising from the
+ * bottom, and the text sitting right on the photo. 2 + 3 on desktop.
  */
 export default function SpacesGallery() {
   const { eyebrow, title, subtitle, items } = CONTENT.communityCircles;
@@ -38,8 +39,8 @@ export default function SpacesGallery() {
                 loading="lazy"
                 decoding="async"
               />
-              <div className="v3-space__shade" aria-hidden />
-              <div className="v3-space__glass">
+              <div className="v3-space__blur" aria-hidden />
+              <div className="v3-space__text">
                 <h3 className="v3-space__title">{space.title}</h3>
                 <p className="v3-space__line">{space.short}</p>
               </div>

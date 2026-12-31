@@ -3873,3 +3873,75 @@ h3.font-display,
 .bawo-site-logo__lockup { display: block; height: 2.6rem; width: auto; max-width: none; object-fit: contain; }
 @media (max-width: 479px) { .bawo-site-logo__lockup { height: 2.15rem; } }
 @media (min-width: 1024px) { .bawo-site-logo__lockup { height: 3rem; } }
+
+/* =====================================================================
+ * Site canvas (Dec 31): the homepage background on every page.
+ * ===================================================================== */
+.bawo-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background-color: #05000b;
+  background-image:
+    radial-gradient(90% 60% at 50% 120%, rgba(92, 28, 40, 0.55) 0%, rgba(63, 20, 31, 0.25) 35%, transparent 70%),
+    radial-gradient(75% 55% at 50% 45%, rgba(40, 6, 46, 0.55) 0%, transparent 70%),
+    linear-gradient(180deg, #05000b 0%, #0b0012 30%, #150019 65%, #1c0320 100%);
+}
+.bawo-canvas::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(32% 30% at 22% 30%, rgba(122, 58, 150, 0.32) 0%, transparent 70%),
+    radial-gradient(28% 26% at 80% 62%, rgba(150, 52, 120, 0.22) 0%, transparent 70%),
+    radial-gradient(24% 22% at 55% 18%, rgba(88, 40, 140, 0.22) 0%, transparent 70%);
+  filter: blur(30px);
+  animation: bawo-canvas-aurora 38s ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes bawo-canvas-aurora {
+  0% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+  50% { transform: translate3d(4%, 3%, 0) scale(1.08) rotate(4deg); }
+  100% { transform: translate3d(-3%, 5%, 0) scale(1.04) rotate(-3deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bawo-canvas::before { animation: none; }
+}
+html:has(.bawo-canvas) { background-color: #05000b; }
+html:has(.bawo-canvas) body { background: transparent !important; }
+
+/* Pages that sit on the canvas drop their own flat backgrounds */
+.bawo-on-canvas,
+.dir-page.bawo-on-canvas,
+.portal-business-auth-page.bawo-on-canvas,
+.portal-shell.bawo-on-canvas {
+  background: transparent !important;
+}
+
+/* Headers on the canvas: dark blur that fades out, no line under it */
+.bawo-canvas-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: 0 !important;
+  background: transparent !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  isolation: isolate;
+}
+.bawo-canvas-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -2.5rem 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(7, 2, 12, 0.86) 0%, rgba(7, 2, 12, 0.7) 55%, rgba(7, 2, 12, 0) 100%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 100%);
+}
+.portal-shell.bawo-on-canvas .portal-topbar { border-bottom: 0; background: none; }
+.dir-page.bawo-on-canvas .dir-footer { border-top: 0; }

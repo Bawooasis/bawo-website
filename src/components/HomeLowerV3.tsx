@@ -101,7 +101,7 @@ export function JoinV3() {
       <span id="early-access" aria-hidden="true" className="absolute top-0" />
       <div className="v3-wrap v3-wrap--narrow text-center">
         <h2 id="join-heading" className="v3-h2">
-          Join BawoSocial <span className="v3-gold">and find your people.</span>
+          Join BawoSocial <span className="v3-gold">and pull up.</span>
         </h2>
         <p className="v3-lead">
           Leave your email and we’ll tell you when new Spaces and events open near you.
@@ -121,7 +121,7 @@ export function JoinV3() {
           <p className="v3-body">Own a business or run a community?</p>
           <a href="/businesses" className="v3-btn v3-btn--ghost">
             <Building2 className="h-4 w-4" aria-hidden />
-            Partner with us
+            For businesses
             <ArrowRight className="h-4 w-4" aria-hidden />
           </a>
         </div>

@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import type { ReactNode } from "react";
 import type { PortalMode } from "./types";
+import SiteCanvas from "../components/SiteCanvas";
 
 export type PortalTab =
   | "overview"
@@ -95,7 +96,8 @@ export default function PortalLayout({
         ];
 
   return (
-    <div className="portal-shell">
+    <div className={mode === "business" ? "portal-shell bawo-on-canvas" : "portal-shell"}>
+      {mode === "business" ? <SiteCanvas /> : null}
       <aside className="portal-sidebar">
         <a href="/" className="portal-brand" aria-label="BawoSocial home">
           <img src="/bawo-logo.png?v=14" alt="" width={512} height={512} decoding="async" />

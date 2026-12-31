@@ -614,3 +614,21 @@
 }
 .dir-facts dd a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .dir-sticky-save .dir-btn-secondary { flex-shrink: 0; }
+
+/* Dec 31: directory nav matches the homepage, plain text links, no pill or dividers */
+.dir-page.bawo-on-canvas .dir-shell-nav {
+  gap: clamp(1.5rem, 2.4vw, 2.5rem);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.dir-page.bawo-on-canvas .dir-shell-nav a {
+  padding: 0.5rem 0;
+  border-radius: 0;
+  font-size: 1rem;
+  color: rgba(244, 236, 222, 0.82);
+  background: none;
+}
+.dir-page.bawo-on-canvas .dir-shell-nav a:hover,
+.dir-page.bawo-on-canvas .dir-shell-nav a.is-active { color: var(--dir-gold-l); background: none; }

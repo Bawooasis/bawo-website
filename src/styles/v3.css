@@ -15,13 +15,12 @@
 
 /* ---------- Page canvas: more plum ---------- */
 .bawo-v3 .bawo-page-bg-base {
-  background-color: #0d0716;
+  background-color: #0e0b14;
   background-image:
-    radial-gradient(55% 40% at 82% 12%, rgba(245, 184, 46, 0.18) 0%, transparent 62%),
-    radial-gradient(70% 55% at 8% 6%, rgba(122, 52, 190, 0.42) 0%, transparent 62%),
-    radial-gradient(60% 45% at 100% 55%, rgba(91, 42, 134, 0.32) 0%, transparent 65%),
-    radial-gradient(70% 50% at 0% 85%, rgba(91, 42, 134, 0.26) 0%, transparent 65%),
-    linear-gradient(180deg, #170a26 0%, #0d0716 45%, #0b0612 100%);
+    radial-gradient(70% 55% at 8% 6%, rgba(72, 44, 76, 0.55) 0%, transparent 62%),
+    radial-gradient(60% 45% at 100% 55%, rgba(58, 36, 62, 0.4) 0%, transparent 65%),
+    radial-gradient(70% 50% at 0% 85%, rgba(52, 33, 56, 0.35) 0%, transparent 65%),
+    linear-gradient(180deg, #26192a 0%, #16101c 40%, #0e0b14 100%);
 }
 
 /* ---------- Header: bigger bar, bigger logo, room between buttons ---------- */
@@ -77,9 +76,9 @@
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(60% 70% at 18% 40%, rgba(122, 52, 190, 0.55) 0%, transparent 65%),
-    radial-gradient(45% 55% at 85% 45%, rgba(245, 184, 46, 0.2) 0%, transparent 70%),
-    linear-gradient(180deg, rgba(58, 24, 87, 0.55) 0%, rgba(13, 7, 22, 0) 85%);
+    radial-gradient(60% 70% at 18% 40%, rgba(78, 48, 82, 0.5) 0%, transparent 65%),
+    radial-gradient(45% 55% at 85% 45%, rgba(110, 74, 96, 0.18) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(38, 25, 42, 0.7) 0%, rgba(14, 11, 20, 0) 85%);
 }
 .bawo-v3 .bawo-hero-cinematic__shade { opacity: 0.35; }
 @media (min-width: 1024px) {
@@ -638,7 +637,7 @@
   border-radius: 50%;
   pointer-events: none;
   opacity: 0;
-  background: radial-gradient(closest-side, rgba(255, 229, 160, 0.13), rgba(245, 184, 46, 0.07) 40%, rgba(122, 52, 190, 0.05) 65%, transparent 100%);
+  background: radial-gradient(closest-side, rgba(214, 196, 208, 0.08), rgba(120, 88, 120, 0.05) 45%, transparent 100%);
   mix-blend-mode: screen;
   transition: opacity 0.4s ease;
   will-change: transform;
@@ -654,4 +653,201 @@
   flex-direction: column;
   align-items: center;
   gap: 0.85rem;
+}
+
+/* Dec 31: "Pull up. The culture's here." keeps the gold line on one line on desktop */
+@media (min-width: 1024px) {
+  .bawo-v3 .bawo-hero-cinematic__title { font-size: clamp(3rem, 6.3vw, 6.25rem); }
+  .bawo-v3 .bawo-hero-cinematic__title .bawo-hero-neon { white-space: nowrap; }
+}
+
+/* Dec 31: calmer, sophisticated plum like the app; no star sparkle */
+.bawo-v3 .bawo-page-bg-base::after { display: none; }
+
+/* =====================================================================
+ * Dec 31 (v4): one canvas from top to bottom, taken from the app splash.
+ * Near-black violet at the top, deep aubergine through the middle and a
+ * low ember glow at the bottom, with slow plum light drifting behind it.
+ * The canvas is fixed, so the page never changes color between parts,
+ * and no part of the page is split off by a line.
+ * ===================================================================== */
+.bawo-v3 .bawo-page-bg-base {
+  background-color: #05000b;
+  background-image:
+    radial-gradient(90% 60% at 50% 120%, rgba(92, 28, 40, 0.55) 0%, rgba(63, 20, 31, 0.25) 35%, transparent 70%),
+    radial-gradient(75% 55% at 50% 45%, rgba(40, 6, 46, 0.55) 0%, transparent 70%),
+    linear-gradient(180deg, #05000b 0%, #0b0012 30%, #150019 65%, #1c0320 100%);
+}
+.bawo-v3 .bawo-page-bg-base::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  pointer-events: none;
+  background:
+    radial-gradient(32% 30% at 22% 30%, rgba(122, 58, 150, 0.32) 0%, transparent 70%),
+    radial-gradient(28% 26% at 80% 62%, rgba(150, 52, 120, 0.22) 0%, transparent 70%),
+    radial-gradient(24% 22% at 55% 18%, rgba(88, 40, 140, 0.22) 0%, transparent 70%);
+  filter: blur(30px);
+  animation: v3-aurora 38s ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes v3-aurora {
+  0% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+  50% { transform: translate3d(4%, 3%, 0) scale(1.08) rotate(4deg); }
+  100% { transform: translate3d(-3%, 5%, 0) scale(1.04) rotate(-3deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bawo-v3 .bawo-page-bg-base::before { animation: none; }
+}
+
+/* The hero sits on the same canvas: no band of its own */
+.bawo-v3 .bawo-hero-cinematic::before { background: none; }
+.bawo-v3 .bawo-hero-cinematic__shade { display: none; }
+
+/* No dividing lines anywhere on the page */
+.bawo-v3 .v3-pillar,
+.bawo-v3 .v3-feature { border-top: 0; padding-top: 0; }
+.bawo-v3 .v3-join__partner { border-top: 0; padding-top: 0; }
+.bawo-v3 .v3-faq__item,
+.bawo-v3 .v3-faq__item:first-child { border: 0; }
+.bawo-v3 .v3-faq__q { padding: 1.15rem 0; }
+.bawo-v3 .v3-footer { border-top: 0; }
+.bawo-v3 .v3-footer__base { border-top: 0; padding-top: 0; }
+
+/* Let each part rise in as you reach it */
+.bawo-v3.v3-reveal-on .v3-reveal {
+  opacity: 0;
+  transform: translate3d(0, 2.5rem, 0);
+  transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.bawo-v3.v3-reveal-on .v3-reveal.is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .bawo-v3.v3-reveal-on .v3-reveal { opacity: 1; transform: none; transition: none; }
+}
+.bawo-v3 .bawo-scroll-anchor::before { display: none; }
+.bawo-v3 .bawo-hero-share-strip { border-top: 0; }
+
+/* Header (Dec 31): dark blur on scroll with no line under it, and plain text
+ * nav links with no pill, no rounded corners and no dividers. */
+.bawo-v3 .bawo-site-header--scrolled,
+.bawo-v3 .bawo-site-header--menu-open {
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+.bawo-v3 .bawo-site-header__pill-track {
+  gap: clamp(1.75rem, 2.6vw, 2.75rem);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+.bawo-v3 .bawo-site-header__pill-divider { display: none; }
+.bawo-v3 .bawo-site-header__pill-item {
+  padding: 0.5rem 0;
+  border-radius: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  color: rgba(244, 236, 222, 0.82);
+  background: none;
+}
+@media (hover: hover) {
+  .bawo-v3 .bawo-site-header__pill-item:hover { color: var(--v3-gold-hi); background: none; }
+}
+.bawo-v3 .bawo-site-header__pill-item:focus-visible { outline-offset: 6px; border-radius: 4px; }
+.bawo-v3 .mobile-sticky-cta { border-top-width: 0 !important; }
+
+/* Header on scroll (Dec 31): the dark blur fades out at its bottom edge,
+ * so there is no hard cut, but the bar still reads as the header. */
+.bawo-v3 .bawo-site-header--scrolled,
+.bawo-v3 .bawo-site-header--menu-open {
+  background: transparent !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  isolation: isolate;
+}
+.bawo-v3 .bawo-site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -2.5rem 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(180deg, rgba(7, 2, 12, 0.86) 0%, rgba(7, 2, 12, 0.7) 55%, rgba(7, 2, 12, 0) 100%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 100%);
+  transition: opacity 0.25s ease-out;
+}
+.bawo-v3 .bawo-site-header--scrolled::before,
+.bawo-v3 .bawo-site-header--menu-open::before { opacity: 1; }
+
+/* =====================================================================
+ * BawoSocial photo card (Dec 31, the standard card style, see DESIGN.md):
+ * full-bleed real photo, a soft blur + plum shade rising from the bottom,
+ * title and one line sitting right on the photo. No boxed panel, no border.
+ * ===================================================================== */
+.bawo-v3 .v3-spaces {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1rem, 1.8vw, 1.5rem);
+  max-width: 88rem;
+  margin-inline: auto;
+}
+.bawo-v3 .v3-space {
+  flex: none;
+  aspect-ratio: 4 / 5;
+  border-radius: 1.75rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+@media (min-width: 700px) {
+  .bawo-v3 .v3-spaces { grid-template-columns: repeat(2, 1fr); }
+  .bawo-v3 .v3-space:first-child { grid-column: span 2; aspect-ratio: 16 / 9; }
+}
+@media (min-width: 1024px) {
+  .bawo-v3 .v3-spaces { grid-template-columns: repeat(6, 1fr); }
+  .bawo-v3 .v3-space { grid-column: span 2; aspect-ratio: 4 / 5; }
+  .bawo-v3 .v3-space:nth-child(-n + 2) { grid-column: span 3; aspect-ratio: 3 / 2; }
+}
+.bawo-v3 .v3-space__shade,
+.bawo-v3 .v3-space__glass { display: none; }
+.bawo-v3 .v3-space__blur {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 58%;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(20, 10, 26, 0) 0%, rgba(20, 10, 26, 0.45) 40%, rgba(16, 8, 22, 0.82) 100%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 45%, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 45%, #000 100%);
+}
+.bawo-v3 .v3-space__text {
+  position: absolute;
+  left: clamp(1.25rem, 2.2vw, 2rem);
+  right: clamp(1.25rem, 2.2vw, 2rem);
+  bottom: clamp(1.25rem, 2.2vw, 1.85rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+.bawo-v3 .v3-space__title {
+  font-size: clamp(1.6rem, 2.3vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+.bawo-v3 .v3-space:nth-child(-n + 2) .v3-space__title { font-size: clamp(1.8rem, 2.9vw, 2.75rem); }
+.bawo-v3 .bawo-page-shell section p.v3-space__line,
+.bawo-v3 .v3-space__line {
+  max-width: 34rem;
+  font-size: clamp(1rem, 1.15vw, 1.12rem);
+  line-height: 1.45;
+  color: rgba(244, 236, 222, 0.82);
 }

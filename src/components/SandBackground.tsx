@@ -23,15 +23,16 @@ export default function SandBackground() {
     type Grain = { x: number; y: number; r: number; a: number; hue: number; speed: number };
     let grains: Grain[] = [];
     const mouse = { x: -9999, y: -9999, active: false };
-    const colors = ["245,184,46", "255,229,160", "184,117,14", "214,168,255"];
+    // Dec 31: no gold sparkle. Soft dusty plum grains that match the app.
+    const colors = ["150,120,150", "120,94,124", "176,156,172", "98,74,102"];
 
     const seed = () => {
-      const count = Math.round(Math.min(1100, (width * height) / 1500));
+      const count = Math.round(Math.min(700, (width * height) / 2400));
       grains = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
         r: Math.random() * 1.1 + 0.35,
-        a: Math.random() * 0.45 + 0.12,
+        a: Math.random() * 0.28 + 0.06,
         hue: Math.random() < 0.08 ? 3 : Math.floor(Math.random() * 3),
         speed: Math.random() * 0.35 + 0.15,
       }));
@@ -73,7 +74,7 @@ export default function SandBackground() {
           if (g.y > height + 4) g.y = -4;
           if (g.y < -4) g.y = height + 4;
         }
-        const twinkle = reduceMotion ? 1 : 0.75 + Math.sin(t * 0.002 + g.x * 0.05) * 0.25;
+        const twinkle = 0.7;
         ctx.fillStyle = `rgba(${colors[g.hue]},${(g.a * twinkle).toFixed(3)})`;
         ctx.beginPath();
         ctx.arc(g.x, g.y, g.r, 0, Math.PI * 2);
