@@ -153,9 +153,9 @@ export const CONTENT = {
   // Spaces showcase (real cover photos)
   communityCircles: {
     eyebrow: "Spaces",
-    title: "Spaces that actually meet up",
+    title: "Spaces where we look out for each other",
     subtitle:
-      "Groups with a reason to meet, real people in them and a next hang on the calendar.",
+      "Real people helping each other settle in, find work, stay well and have a good time.",
     items: [
       {
         id: "new-to-nyc",
