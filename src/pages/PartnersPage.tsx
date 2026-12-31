@@ -162,16 +162,22 @@ export default function PartnersPage() {
     setNotice("");
     setError("");
     try {
-      // Prefer Business Portal claim path shape; fallback to Mailchimp subscribe.
+      // Saves to Mailchimp tagged "Partner"; details go in a note on the contact.
       const response = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           email: form.email,
-          name: `${form.name} · ${active.label} · ${form.organization} · ${house.code}`.slice(
-            0,
-            100,
-          ),
+          name: form.name,
+          source: "partner",
+          partner: {
+            type: active.label,
+            organization: form.organization,
+            city: form.city,
+            website: form.website,
+            message: form.message,
+            houseCode: house.code,
+          },
         }),
       });
       if (!response.ok) {
