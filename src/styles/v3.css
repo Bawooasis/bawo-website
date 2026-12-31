@@ -726,3 +726,35 @@
 }
 .bawo-v3 .bawo-scroll-anchor::before { display: none; }
 .bawo-v3 .bawo-hero-share-strip { border-top: 0; }
+
+/* Header (Dec 31): dark blur on scroll with no line under it, and plain text
+ * nav links with no pill, no rounded corners and no dividers. */
+.bawo-v3 .bawo-site-header--scrolled,
+.bawo-v3 .bawo-site-header--menu-open {
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+.bawo-v3 .bawo-site-header__pill-track {
+  gap: clamp(1.75rem, 2.6vw, 2.75rem);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+.bawo-v3 .bawo-site-header__pill-divider { display: none; }
+.bawo-v3 .bawo-site-header__pill-item {
+  padding: 0.5rem 0;
+  border-radius: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  color: rgba(244, 236, 222, 0.82);
+  background: none;
+}
+@media (hover: hover) {
+  .bawo-v3 .bawo-site-header__pill-item:hover { color: var(--v3-gold-hi); background: none; }
+}
+.bawo-v3 .bawo-site-header__pill-item:focus-visible { outline-offset: 6px; border-radius: 4px; }
