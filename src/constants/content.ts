@@ -13,7 +13,7 @@ export const CONTENT = {
   communityMission: {
     title: "What you’d usually ask the group chat for.",
     subtitle:
-      "BawoSocial is for the Afro diaspora, wherever you are. Find people to meet up with, places that feel like home, and what’s on this week, from Afrobeats nights to big family parties.",
+      "BawoSocial is for the Afro diaspora, wherever you are. Find people who have your back, places that feel like home, and what’s on this week, from Afrobeats and dancehall nights to big family parties.",
     pillars: [
       {
         title: "Spots people vouch for",
@@ -23,12 +23,12 @@ export const CONTENT = {
       {
         title: "Events worth leaving the house for",
         description:
-          "Afrobeats nights, parties, supper clubs and mixers near you.",
+          "Afrobeats, amapiano, dancehall and soca nights, parties, supper clubs and mixers near you.",
       },
       {
-        title: "Spaces with a purpose",
+        title: "Spaces that have your back",
         description:
-          "New in Town, Safe Space for the Girls, Brotherhood, Food & Chop and Mental Wellness, Faith & Reflection. Each one says why it meets, who’s in it and when the next hang is.",
+          "New in Town, Safe Space for the Girls, Brotherhood, Food & Chop and Mental Wellness, Faith & Reflection. Each one is people looking out for each other, online and in person.",
       },
     ],
   },
@@ -78,16 +78,16 @@ export const CONTENT = {
       },
       {
         kicker: "Spaces",
-        title: "Spaces with a purpose",
+        title: "Spaces that have your back",
         badge: "Start or join one",
         liveMetric: "Start one anywhere",
         highlights: [
           "New in the city, Sunday after church, Afrobeats nights",
           "Professional networking, faith and wellness, sisterhood",
-          "Every Space says why it meets. It’s not just another chat.",
+          "Every Space is people supporting each other. It’s not just another chat.",
         ],
         description:
-          "Start or join a Space around the reason you meet. There’s chat inside, but the point is getting together in person.",
+          "Join a Space for what you’re going through or building. Ask for help, give it back, and link up in person when it counts.",
         image: IMAGES.showcase.startCircle,
         imageShot: IMAGES.showcase.startCircleShot,
         imageAlt:
@@ -101,11 +101,11 @@ export const CONTENT = {
         liveMetric: "Next gathering on the calendar",
         highlights: [
           "Brotherhood: goals, check-ins and events",
-          "See the next hang before you decide to go",
+          "See who’s in it and how they help each other",
           "Friday Wins & Check-In with the brothers who show up",
         ],
         description:
-          "Open a Space like Brotherhood to see why it meets, who’s in it and what’s next. Then show up.",
+          "Open a Space like Brotherhood to see what it’s about, who’s in it and how they show up for each other.",
         image: IMAGES.inApp.community,
         imageAlt:
           "BawoSocial Spaces screen with a community lounge Space",
@@ -113,16 +113,16 @@ export const CONTENT = {
       },
       {
         kicker: "Events",
-        title: "Afrobeats nights and parties",
+        title: "Nights out and parties",
         badge: "New events every week",
         liveMetric: "Rooftops, supper clubs, founder mixers",
         highlights: [
-          "Afrobeats and Alte nights near you",
+          "Afrobeats, amapiano, dancehall and soca nights near you",
           "Supper clubs, food pop-ups and holiday parties",
           "See who from your Space is going",
         ],
         description:
-          "Afrobeats nights, parties, supper clubs, rooftop hangs and mixers near you.",
+          "Afrobeats, amapiano, dancehall and soca nights, parties, supper clubs and mixers near you.",
         image: IMAGES.showcase.events,
         imageShot: IMAGES.showcase.eventsShot,
         imageAlt:
@@ -236,7 +236,7 @@ export const CONTENT = {
     showcase: {
       kicker: "Where we started",
       title: "First stop: New York and New Jersey",
-      body: "Whether you just got here or grew up here, find Spaces that meet on purpose, plus the kitchens, markets and events near you.",
+      body: "Whether you just got here or grew up here, find Spaces where people look out for each other, plus the kitchens, markets and events near you.",
       tags: [
         "Brooklyn",
         "Harlem & Manhattan",
@@ -293,7 +293,7 @@ export const CONTENT = {
       {
         title: "Spots, events and Spaces",
         description:
-          "Places to eat and shop, Afrobeats nights and parties, Spaces and Ask AI, all in one app.",
+          "Places to eat and shop, nights out and parties, Spaces and Ask AI, all in one app.",
       },
       {
         title: "For business owners",
@@ -319,7 +319,7 @@ export const CONTENT = {
       closing: "",
     },
     paragraphs: [
-      "We built this for people who want to get together on purpose. When someone asks where to find good jollof or jerk chicken, or what’s on this weekend, we want the answer to be on BawoSocial.",
+      "We built this so we can find each other and hold each other down. When someone asks where to find good jollof or jerk chicken, or what’s on this weekend, we want the answer to be on BawoSocial.",
       {
         highlight: "BawoSocial",
         text: " works with the communities that already exist. We’re not here to replace them.",
@@ -344,7 +344,7 @@ export const CONTENT = {
       {
         title: "Spaces",
         description:
-          "Join or start a Space around why you meet: new in the city, faith, nightlife or work.",
+          "Join a Space for support and good company: settling in, faith, wellness or work.",
       },
       {
         title: "Ask AI",
@@ -426,7 +426,7 @@ export const CONTENT = {
       {
         question: "Who is BawoSocial for?",
         answer:
-          "Anyone in the Afro diaspora: Caribbean, East African, West African and Afro-Latin communities, and anyone who loves the culture. People come for friendship, faith, nightlife or work. BawoSocial is not a dating app. If you own a kitchen, lounge, salon or service people love, partner with us so they can find you.",
+          "Anyone in the Black and Afro diaspora: Africans from every country, African Americans, Caribbean and Afro-Latin communities, and anyone who loves the culture. People come for friendship, faith, nightlife or work. BawoSocial is not a dating app. If you own a kitchen, lounge, salon or service people love, partner with us so they can find you.",
       },
       {
         question: "How do businesses partner with BawoSocial or claim their listing?",
@@ -446,7 +446,7 @@ export const CONTENT = {
       {
         question: "How is BawoSocial different from generic social apps or WhatsApp groups?",
         answer:
-          "WhatsApp is for chatting. A Space on BawoSocial says why it meets, who’s coming and when the next hang is. You also get a map of verified spots and this week’s events, without scrolling back through group threads.",
+          "WhatsApp is for chatting. A Space on BawoSocial is people who show up for each other, with a clear reason to be there. You also get a map of verified spots and this week’s events, without scrolling back through group threads.",
       },
     ],
   },
