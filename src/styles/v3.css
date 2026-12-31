@@ -785,3 +785,69 @@
 }
 .bawo-v3 .bawo-site-header--scrolled::before,
 .bawo-v3 .bawo-site-header--menu-open::before { opacity: 1; }
+
+/* =====================================================================
+ * BawoSocial photo card (Dec 31, the standard card style, see DESIGN.md):
+ * full-bleed real photo, a soft blur + plum shade rising from the bottom,
+ * title and one line sitting right on the photo. No boxed panel, no border.
+ * ===================================================================== */
+.bawo-v3 .v3-spaces {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1rem, 1.8vw, 1.5rem);
+  max-width: 88rem;
+  margin-inline: auto;
+}
+.bawo-v3 .v3-space {
+  flex: none;
+  aspect-ratio: 4 / 5;
+  border-radius: 1.75rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+@media (min-width: 700px) {
+  .bawo-v3 .v3-spaces { grid-template-columns: repeat(2, 1fr); }
+  .bawo-v3 .v3-space:first-child { grid-column: span 2; aspect-ratio: 16 / 9; }
+}
+@media (min-width: 1024px) {
+  .bawo-v3 .v3-spaces { grid-template-columns: repeat(6, 1fr); }
+  .bawo-v3 .v3-space { grid-column: span 2; aspect-ratio: 4 / 5; }
+  .bawo-v3 .v3-space:nth-child(-n + 2) { grid-column: span 3; aspect-ratio: 3 / 2; }
+}
+.bawo-v3 .v3-space__shade,
+.bawo-v3 .v3-space__glass { display: none; }
+.bawo-v3 .v3-space__blur {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 58%;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(20, 10, 26, 0) 0%, rgba(20, 10, 26, 0.45) 40%, rgba(16, 8, 22, 0.82) 100%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 45%, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 45%, #000 100%);
+}
+.bawo-v3 .v3-space__text {
+  position: absolute;
+  left: clamp(1.25rem, 2.2vw, 2rem);
+  right: clamp(1.25rem, 2.2vw, 2rem);
+  bottom: clamp(1.25rem, 2.2vw, 1.85rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+.bawo-v3 .v3-space__title {
+  font-size: clamp(1.6rem, 2.3vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+.bawo-v3 .v3-space:nth-child(-n + 2) .v3-space__title { font-size: clamp(1.8rem, 2.9vw, 2.75rem); }
+.bawo-v3 .bawo-page-shell section p.v3-space__line,
+.bawo-v3 .v3-space__line {
+  max-width: 34rem;
+  font-size: clamp(1rem, 1.15vw, 1.12rem);
+  line-height: 1.45;
+  color: rgba(244, 236, 222, 0.82);
+}
