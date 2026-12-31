@@ -758,3 +758,4 @@
   .bawo-v3 .bawo-site-header__pill-item:hover { color: var(--v3-gold-hi); background: none; }
 }
 .bawo-v3 .bawo-site-header__pill-item:focus-visible { outline-offset: 6px; border-radius: 4px; }
+.bawo-v3 .mobile-sticky-cta { border-top-width: 0 !important; }
