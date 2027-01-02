@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import PartnerEventForm from "../components/PartnerEventForm";
 import DirectoryShell from "../directory/DirectoryShell";
 import { houseCodeFor } from "../directory/partnerCodes";
 import { partnerQrDataUrl, partnerRefUrl } from "../directory/qr";
@@ -370,6 +371,12 @@ export default function PartnersPage() {
               </p>
             </form>
           </div>
+        </div>
+      </section>
+
+      <section className="dir-section" id="partners-event">
+        <div className="mx-auto max-w-2xl">
+          <PartnerEventForm partnerType={active.label} />
         </div>
       </section>
 

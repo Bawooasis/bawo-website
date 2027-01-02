@@ -473,7 +473,7 @@ export default function AdminPortal({
             <EmptyState
               icon={Calendar}
               title="No submitted events waiting"
-              body="Community submissions and custom organizer events from the BawoSocial mobile app will appear here for review."
+              body="Community submissions, events created in the BawoSocial app, and partner events sent from the Partners page will appear here for review."
             />
           )}
           {submissions.map((ev) => (
@@ -481,7 +481,7 @@ export default function AdminPortal({
               <div className="portal-list-main">
                 <strong>{ev.title}</strong>
                 <span>
-                  {(ev.provider === "bawosocial" ? "Created Event" : "Community Tip")} · {ev.venue_name || ev.location || ev.city || "NYC"} · {formatDate(ev.starts_at)}
+                  {ev.provider === "partner" ? "Partner event" : ev.provider === "bawosocial" ? "Created Event" : "Community Tip"} · {ev.venue_name || ev.location || ev.city || "NYC"} · {formatDate(ev.starts_at)}
                 </span>
                 {(ev.promo_code || ev.affiliate_source || ev.promoter_ticket_url) && (
                   <span className="portal-event-affiliate-summary">
