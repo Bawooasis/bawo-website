@@ -179,7 +179,7 @@ export const TERMS_PAGE = {
       heading: "Tickets and payments",
       paragraphs: [
         "Some event tickets can be bought inside the BawoSocial app. These are tickets to in-person events, and the payment is processed by Stripe, not Apple In-App Purchase. Stripe handles your card details under its own terms and privacy policy, and BawoSocial does not store your full card number.",
-        "After a successful payment, your ticket appears under My tickets in the app. Each organizer sets their own refund policy, and it is shown on the event page before you buy. If an event is cancelled, you get a full refund to your original payment method through Stripe. Otherwise, refunds are up to the organizer and are processed once the organizer approves them. For help with an in-app ticket, email hello@joinbawo.com.",
+        "After a successful payment, your ticket appears under My tickets in the app. Each organizer sets their own refund policy. To ask about a refund for a ticket you bought in the app, email hello@joinbawo.com and we'll pass it to the organizer. If an event is cancelled, you get a full refund to your original payment method through Stripe. Otherwise, refunds are up to the organizer and are processed once the organizer approves them. For help with an in-app ticket, email hello@joinbawo.com.",
         "Other events link to third party ticketing sites. When you follow one of those links, the purchase is handled by the organizer or ticketing platform under their own terms and privacy policy.",
         AFFILIATE_DISCLOSURE_LINE,
         "Read the full Affiliate disclosure at joinbawo.com/affiliate-disclosure.",
