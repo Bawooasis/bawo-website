@@ -142,9 +142,9 @@ async function main() {
 
   const partnersHtml = withEmptyRoot(
     injectHead(indexHtml, {
-      title: "Partner with BawoSocial | NYC promoters, venues & societies",
+      title: "Partner with BawoSocial | Promoters, venues & societies",
       description:
-        "Partner kits for promoters, restaurants, salons, stores, and student societies across the NYC Afro diaspora.",
+        "Partner kits for promoters, restaurants, salons, stores, and student societies across the Afro diaspora.",
       url: `${SITE}/partners`,
       jsonLd: {
         "@context": "https://schema.org",

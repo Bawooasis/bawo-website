@@ -21,7 +21,7 @@ const TABS: PartnerTab[] = [
     benefits: [
       "Partner link + QR for flyers, stories, and door lists",
       "Event pages on joinbawo.com with ticket tracking",
-      "Feature consideration in This weekend in NYC",
+      "Feature consideration in our This weekend picks",
     ],
     steps: [
       "Apply with your nights and Instagram / TikTok",
@@ -46,7 +46,7 @@ const TABS: PartnerTab[] = [
     benefits: [
       "Claimed listing with accurate hours and photos",
       "Partner link for Instagram bio and table tents",
-      "Path into Places people save on /nyc",
+      "A spot on the BawoSocial map, where people save places",
     ],
     steps: [
       "Apply with your business details",
@@ -67,7 +67,7 @@ const TABS: PartnerTab[] = [
   {
     id: "student_society",
     label: "Student & alumni societies",
-    headline: "Give your members one home for events, food spots, and circles across NYC.",
+    headline: "Give your members one home for events, food spots, and Spaces.",
     benefits: [
       "Society partner link for welcome packets",
       "Co-hosted mixer / orientation event pages",
@@ -81,7 +81,7 @@ const TABS: PartnerTab[] = [
     faq: [
       {
         q: "Which schools are welcome?",
-        a: "Any NYC-area student or alumni society in the Afro diaspora. Start where your members already gather.",
+        a: "Any student or alumni society in the Afro diaspora. Start where your members already gather.",
       },
       {
         q: "Can multiple officers share the link?",
@@ -208,7 +208,7 @@ export default function PartnersPage() {
           Partner with BawoSocial
         </p>
         <h1>
-          Grow with the <span className="dir-gold-text">NYC Afro diaspora</span>{" "}
+          Grow with the <span className="dir-gold-text">Afro diaspora</span>{" "}
           community.
         </h1>
         <p>
